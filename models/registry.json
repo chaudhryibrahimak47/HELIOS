@@ -1,0 +1,185 @@
+{
+  "best_validation": "Logistic \u00b7 Unweighted",
+  "models": {
+    "Majority class": {
+      "file": "classifier_00.joblib",
+      "input_variant": 0,
+      "fit_windows": 129280,
+      "fit_positives": 2590,
+      "threshold": 0.5,
+      "hss_threshold": 0.5,
+      "fit_seconds": 0.8276981140006683,
+      "imbalance": "baseline",
+      "score_kind": "model score",
+      "calibrated": false
+    },
+    "Logistic regression": {
+      "file": "classifier_01.joblib",
+      "input_variant": 0,
+      "fit_windows": 129280,
+      "fit_positives": 2590,
+      "threshold": 0.5809577358600475,
+      "hss_threshold": 0.9418565968691817,
+      "fit_seconds": 1.9725400370007264,
+      "imbalance": "class weighting",
+      "score_kind": "model score",
+      "calibrated": true
+    },
+    "Logistic \u00b7 Unweighted": {
+      "file": "classifier_02.joblib",
+      "input_variant": 0,
+      "fit_windows": 129280,
+      "fit_positives": 2590,
+      "threshold": 0.04520334847559802,
+      "hss_threshold": 0.23932180701059408,
+      "fit_seconds": 1.9453605569997308,
+      "imbalance": "none",
+      "score_kind": "model score",
+      "calibrated": true
+    },
+    "Logistic \u00b7 Undersampled": {
+      "file": "classifier_03.joblib",
+      "input_variant": 0,
+      "fit_windows": 12950,
+      "fit_positives": 2590,
+      "threshold": 0.26103914095560293,
+      "hss_threshold": 0.7756583142215635,
+      "fit_seconds": 0.4240122320006776,
+      "imbalance": "1:4 training undersampling",
+      "score_kind": "model score",
+      "calibrated": true
+    },
+    "LDA": {
+      "file": "classifier_04.joblib",
+      "input_variant": 0,
+      "fit_windows": 129280,
+      "fit_positives": 2590,
+      "threshold": 0.07352410197744122,
+      "hss_threshold": 0.30237957186802955,
+      "fit_seconds": 1.4967430030010291,
+      "imbalance": "empirical priors",
+      "score_kind": "model score",
+      "calibrated": true
+    },
+    "KNN": {
+      "file": "classifier_05.joblib",
+      "input_variant": 0,
+      "fit_windows": 16096,
+      "fit_positives": 318,
+      "threshold": 0.03267473517923383,
+      "hss_threshold": 0.07472105161179757,
+      "fit_seconds": 0.37675977799881366,
+      "imbalance": "HARP-grouped subset",
+      "score_kind": "model score",
+      "calibrated": true
+    },
+    "Decision tree": {
+      "file": "classifier_06.joblib",
+      "input_variant": 0,
+      "fit_windows": 129280,
+      "fit_positives": 2590,
+      "threshold": 0.4343011895375499,
+      "hss_threshold": 0.975627101515789,
+      "fit_seconds": 2.0760455199997523,
+      "imbalance": "class weighting",
+      "score_kind": "model score",
+      "calibrated": true
+    },
+    "Random forest": {
+      "file": "classifier_07.joblib",
+      "input_variant": 0,
+      "fit_windows": 129280,
+      "fit_positives": 2590,
+      "threshold": 0.08107424323089438,
+      "hss_threshold": 0.7828809089020761,
+      "fit_seconds": 36.38078187800056,
+      "imbalance": "class weighting",
+      "score_kind": "model score",
+      "calibrated": true
+    },
+    "SVM": {
+      "file": "classifier_08.joblib",
+      "input_variant": 0,
+      "fit_windows": 16096,
+      "fit_positives": 318,
+      "threshold": -4.012296146921563,
+      "hss_threshold": 0.6264701346932009,
+      "fit_seconds": 1.343478935999883,
+      "imbalance": "class weighting + HARP-grouped subset",
+      "score_kind": "decision margin",
+      "calibrated": true
+    },
+    "XGBoost \u00b7 Unweighted": {
+      "file": "classifier_09.joblib",
+      "input_variant": 0,
+      "fit_windows": 129280,
+      "fit_positives": 2590,
+      "threshold": 0.015330139547586441,
+      "hss_threshold": 0.2295549213886261,
+      "fit_seconds": 4.783093815000029,
+      "imbalance": "none",
+      "score_kind": "model score",
+      "calibrated": true
+    },
+    "XGBoost \u00b7 Tuned": {
+      "file": "classifier_10.joblib",
+      "input_variant": 0,
+      "fit_windows": 129280,
+      "fit_positives": 2590,
+      "threshold": 0.12045973539352417,
+      "hss_threshold": 0.6653985381126404,
+      "fit_seconds": 4.299713383999915,
+      "imbalance": "scale_pos_weight=6.99",
+      "score_kind": "model score",
+      "calibrated": true
+    },
+    "Model A \u00b7 Conventional": {
+      "file": "classifier_11.joblib",
+      "input_variant": 0,
+      "fit_windows": 129280,
+      "fit_positives": 2590,
+      "threshold": 0.12045973539352417,
+      "hss_threshold": 0.6653985381126404,
+      "fit_seconds": 4.052687058998345,
+      "imbalance": "scale_pos_weight=6.99",
+      "score_kind": "model score",
+      "calibrated": true
+    },
+    "Model B \u00b7 Patterns": {
+      "file": "classifier_12.joblib",
+      "input_variant": 1,
+      "fit_windows": 129280,
+      "fit_positives": 2590,
+      "threshold": 0.07843412458896637,
+      "hss_threshold": 0.5723470449447632,
+      "fit_seconds": 5.805611494999539,
+      "imbalance": "scale_pos_weight=6.99",
+      "score_kind": "model score",
+      "calibrated": true
+    },
+    "Model C \u00b7 Integrated": {
+      "file": "classifier_13.joblib",
+      "input_variant": 2,
+      "fit_windows": 129280,
+      "fit_positives": 2590,
+      "threshold": 0.10549666732549667,
+      "hss_threshold": 0.5227276086807251,
+      "fit_seconds": 6.315909733999433,
+      "imbalance": "scale_pos_weight=6.99",
+      "score_kind": "model score",
+      "calibrated": true
+    }
+  },
+  "ablation": [
+    "Model A \u00b7 Conventional",
+    "Model B \u00b7 Patterns",
+    "Model C \u00b7 Integrated"
+  ],
+  "tuned_xgb_params": {
+    "weight": 6.99,
+    "max_depth": 3,
+    "min_child_weight": 25,
+    "reg_lambda": 15.0,
+    "colsample_bytree": 0.7
+  }
+}

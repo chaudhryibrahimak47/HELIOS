@@ -1,0 +1,27 @@
+test_data_filters_and_density_clusters (test_app.ApplicationTests.test_data_filters_and_density_clusters) ... 2026-12-01 20:46:22.063 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_explanation_case_and_validation_curve (test_app.ApplicationTests.test_explanation_case_and_validation_curve) ... 2026-12-01 20:46:24.868 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_rules_filter_and_inference_replay (test_app.ApplicationTests.test_rules_filter_and_inference_replay) ... 2026-12-01 20:46:26.103 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_startup_and_all_routes (test_app.ApplicationTests.test_startup_and_all_routes) ... 2026-12-01 20:46:27.301 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_empty_state (test_app.MissingArtifactTests.test_empty_state) ... 2026-12-01 20:46:29.079 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_archive_stream_and_path_handling (test_core.IngestionTests.test_archive_stream_and_path_handling) ... ok
+test_benchmark_label_and_cadence (test_core.IngestionTests.test_benchmark_label_and_cadence) ... ok
+test_schema_quality_and_window_deduplication (test_core.IngestionTests.test_schema_quality_and_window_deduplication) ... ok
+test_window_statistics_preserve_time_gaps (test_core.IngestionTests.test_window_statistics_preserve_time_gaps) ... ok
+test_frequent_sets_include_distinct_prefixes (test_core.MiningAndProtocolTests.test_frequent_sets_include_distinct_prefixes) ... ok
+test_information_boundary_and_region_purge (test_core.MiningAndProtocolTests.test_information_boundary_and_region_purge) ... ok
+test_prefixspan_skips_and_counts_once (test_core.MiningAndProtocolTests.test_prefixspan_skips_and_counts_once) ... ok
+test_rule_metrics (test_core.MiningAndProtocolTests.test_rule_metrics) ... ok
+test_threshold_and_input_validation (test_core.MiningAndProtocolTests.test_threshold_and_input_validation) ... ok
+test_frozen_inference_matches_test_prediction (test_core.TrainedIntegrationTests.test_frozen_inference_matches_test_prediction) ... ok
+test_integrity_and_retained_split (test_core.TrainedIntegrationTests.test_integrity_and_retained_split) ... ok
+test_shap_additivity (test_core.TrainedIntegrationTests.test_shap_additivity) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 7.317s
+
+OK

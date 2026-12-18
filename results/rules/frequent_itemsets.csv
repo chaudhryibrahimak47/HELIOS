@@ -1,0 +1,1035 @@
+algorithm,items,length,count,support
+Apriori,MEANJZD__volatility=Elevated,1,21788,0.29999862310160136
+Apriori,Outcome=Non-major,1,71465,0.9840004406074876
+Apriori,R_VALUE__min=Low,1,49910,0.6872099907747807
+Apriori,ABSNJZH__range=Low,1,36312,0.49997934652402
+Apriori,R_VALUE__max=Low,1,36312,0.49997934652402
+Apriori,Class=FQ,1,59462,0.818731325815468
+Apriori,R_VALUE__max=Elevated,1,21789,0.300012392085588
+Apriori,MEANJZD__volatility=High,1,10894,0.14999931155080068
+Apriori,MEANJZD__volatility=Low,1,36313,0.4999931155080067
+Apriori,R_VALUE__min=High,1,10895,0.15001308053478735
+Apriori,Class=B,1,5677,0.07816652209233481
+Apriori,ABSNJZH__range=Elevated,1,21789,0.300012392085588
+Apriori,R_VALUE__max=High,1,10891,0.14995800459884065
+Apriori,R_VALUE__min=Elevated,1,8190,0.1127679788508406
+Apriori,ABSNJZH__range=High,1,10894,0.14999931155080068
+Apriori,Class=C,1,6326,0.08710259269968469
+Apriori,Class=M,1,1043,0.014361050298098503
+Apriori,ABSNJZH__range=Extreme,1,3632,0.05000894983959134
+Apriori,Outcome=Major,1,1162,0.015999559392512425
+Apriori,MEANJZD__volatility=Extreme,1,3632,0.05000894983959134
+Apriori,R_VALUE__min=Extreme,1,3632,0.05000894983959134
+Apriori,R_VALUE__max=Extreme,1,3635,0.050050256791551354
+Apriori,ABSNJZH__range=Elevated + Class=B,2,2451,0.03374777975133215
+Apriori,ABSNJZH__range=Elevated + Class=C,2,1313,0.01807867597449984
+Apriori,ABSNJZH__range=Elevated + Class=FQ,2,17972,0.2474561802084624
+Apriori,ABSNJZH__range=Elevated + MEANJZD__volatility=Elevated,2,5043,0.069436986244785
+Apriori,ABSNJZH__range=Elevated + MEANJZD__volatility=High,2,550,0.007572941192669393
+Apriori,ABSNJZH__range=Elevated + MEANJZD__volatility=Low,2,16151,0.2223828603687334
+Apriori,ABSNJZH__range=Elevated + Outcome=Non-major,2,21736,0.2992826359342944
+Apriori,ABSNJZH__range=Elevated + R_VALUE__max=Elevated,2,12607,0.17358558111996916
+Apriori,ABSNJZH__range=Elevated + R_VALUE__max=High,2,3666,0.05047709529513817
+Apriori,ABSNJZH__range=Elevated + R_VALUE__max=Low,2,5372,0.07396698197639996
+Apriori,ABSNJZH__range=Elevated + R_VALUE__min=Elevated,2,4415,0.06079006430115522
+Apriori,ABSNJZH__range=Elevated + R_VALUE__min=Extreme,2,177,0.0024371101656408775
+Apriori,ABSNJZH__range=Elevated + R_VALUE__min=High,2,3894,0.053616423644099305
+Apriori,ABSNJZH__range=Elevated + R_VALUE__min=Low,2,13303,0.1831687939746926
+Apriori,ABSNJZH__range=Extreme + Class=B,2,352,0.004846682363308412
+Apriori,ABSNJZH__range=Extreme + Class=C,2,1814,0.024976936951822324
+Apriori,ABSNJZH__range=Extreme + Class=FQ,2,656,0.009032453495256585
+Apriori,ABSNJZH__range=Extreme + Class=M,2,710,0.009775978630536853
+Apriori,ABSNJZH__range=Extreme + MEANJZD__volatility=Low,2,3569,0.04914150384843102
+Apriori,ABSNJZH__range=Extreme + Outcome=Major,2,810,0.011152877029204014
+Apriori,ABSNJZH__range=Extreme + Outcome=Non-major,2,2822,0.03885607281038732
+Apriori,ABSNJZH__range=Extreme + R_VALUE__max=Elevated,2,234,0.00322194225288116
+Apriori,ABSNJZH__range=Extreme + R_VALUE__max=Extreme,2,1917,0.026395142302449503
+Apriori,ABSNJZH__range=Extreme + R_VALUE__max=High,2,1481,0.020391865284260676
+Apriori,ABSNJZH__range=Extreme + R_VALUE__min=Elevated,2,252,0.003469783964641249
+Apriori,ABSNJZH__range=Extreme + R_VALUE__min=Extreme,2,1854,0.02552769631128919
+Apriori,ABSNJZH__range=Extreme + R_VALUE__min=High,2,1467,0.020199099508447272
+Apriori,ABSNJZH__range=High + Class=B,2,2406,0.03312817547193193
+Apriori,ABSNJZH__range=High + Class=C,2,3098,0.04265631239070869
+Apriori,ABSNJZH__range=High + Class=FQ,2,5091,0.07009789747614524
+Apriori,ABSNJZH__range=High + Class=M,2,280,0.0038553155162680546
+Apriori,ABSNJZH__range=High + MEANJZD__volatility=Elevated,2,640,0.00881214975146984
+Apriori,ABSNJZH__range=High + MEANJZD__volatility=Low,2,10234,0.1409117821195974
+Apriori,ABSNJZH__range=High + Outcome=Major,2,299,0.004116926212014815
+Apriori,ABSNJZH__range=High + Outcome=Non-major,2,10595,0.14588238533878586
+Apriori,ABSNJZH__range=High + R_VALUE__max=Elevated,2,3850,0.05301058834868575
+Apriori,ABSNJZH__range=High + R_VALUE__max=Extreme,2,1573,0.021658611811034463
+Apriori,ABSNJZH__range=High + R_VALUE__max=High,2,5436,0.07484819695154694
+Apriori,ABSNJZH__range=High + R_VALUE__min=Elevated,2,2892,0.03981990168945433
+Apriori,ABSNJZH__range=High + R_VALUE__min=Extreme,2,1600,0.022030374378674597
+Apriori,ABSNJZH__range=High + R_VALUE__min=High,2,5156,0.07099288143527889
+Apriori,ABSNJZH__range=High + R_VALUE__min=Low,2,1246,0.017156154047392843
+Apriori,ABSNJZH__range=Low + Class=B,2,468,0.00644388450576232
+Apriori,ABSNJZH__range=Low + Class=FQ,2,35743,0.49214479463560384
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=Elevated,2,16043,0.22089581009817286
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=Extreme,2,3587,0.04938934556019112
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=High,2,10323,0.14213722169441118
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=Low,2,6359,0.08755696917124485
+Apriori,ABSNJZH__range=Low + Outcome=Non-major,2,36312,0.49997934652402
+Apriori,ABSNJZH__range=Low + R_VALUE__max=Elevated,2,5098,0.07019428036405194
+Apriori,ABSNJZH__range=Low + R_VALUE__max=High,2,308,0.00424084706789486
+Apriori,ABSNJZH__range=Low + R_VALUE__max=Low,2,30905,0.42553045010808654
+Apriori,ABSNJZH__range=Low + R_VALUE__min=Elevated,2,631,0.008688228895589794
+Apriori,ABSNJZH__range=Low + R_VALUE__min=High,2,378,0.005204675946961873
+Apriori,ABSNJZH__range=Low + R_VALUE__min=Low,2,35302,0.48607267269748167
+Apriori,Class=B + MEANJZD__volatility=Elevated,2,840,0.011565946548804164
+Apriori,Class=B + MEANJZD__volatility=Low,2,4698,0.06468668676938329
+Apriori,Class=B + Outcome=Non-major,2,5677,0.07816652209233481
+Apriori,Class=B + R_VALUE__max=Elevated,2,2848,0.039214066394040785
+Apriori,Class=B + R_VALUE__max=Extreme,2,394,0.00542497969074862
+Apriori,Class=B + R_VALUE__max=High,2,2168,0.029851157283104078
+Apriori,Class=B + R_VALUE__max=Low,2,267,0.0036763187244413234
+Apriori,Class=B + R_VALUE__min=Elevated,2,1600,0.022030374378674597
+Apriori,Class=B + R_VALUE__min=Extreme,2,394,0.00542497969074862
+Apriori,Class=B + R_VALUE__min=High,2,2015,0.02774450273314332
+Apriori,Class=B + R_VALUE__min=Low,2,1668,0.02296666528976827
+Apriori,Class=C + MEANJZD__volatility=Elevated,2,343,0.0047227615074283665
+Apriori,Class=C + MEANJZD__volatility=Low,2,5960,0.08206314456056288
+Apriori,Class=C + Outcome=Non-major,2,6326,0.08710259269968469
+Apriori,Class=C + R_VALUE__max=Elevated,2,1557,0.021438308067247717
+Apriori,Class=C + R_VALUE__max=Extreme,2,1813,0.024963167967835653
+Apriori,Class=C + R_VALUE__max=High,2,2805,0.038622000082613905
+Apriori,Class=C + R_VALUE__max=Low,2,151,0.002079116581987415
+Apriori,Class=C + R_VALUE__min=Elevated,2,1081,0.014884271689592025
+Apriori,Class=C + R_VALUE__min=Extreme,2,1771,0.024384870640395444
+Apriori,Class=C + R_VALUE__min=High,2,2717,0.0374103294917868
+Apriori,Class=C + R_VALUE__min=Low,2,757,0.010423120877910419
+Apriori,Class=FQ + MEANJZD__volatility=Elevated,2,20599,0.2836273011414488
+Apriori,Class=FQ + MEANJZD__volatility=Extreme,2,3628,0.04995387390364465
+Apriori,Class=FQ + MEANJZD__volatility=High,2,10735,0.1478100430969199
+Apriori,Class=FQ + MEANJZD__volatility=Low,2,24500,0.3373401076734548
+Apriori,Class=FQ + Outcome=Non-major,2,59462,0.818731325815468
+Apriori,Class=FQ + R_VALUE__max=Elevated,2,17342,0.2387817202968593
+Apriori,Class=FQ + R_VALUE__max=Extreme,2,701,0.009652057774656808
+Apriori,Class=FQ + R_VALUE__max=High,2,5525,0.07607363652636072
+Apriori,Class=FQ + R_VALUE__max=Low,2,35894,0.49422391121759124
+Apriori,Class=FQ + R_VALUE__min=Elevated,2,5447,0.07499965577540034
+Apriori,Class=FQ + R_VALUE__min=Extreme,2,763,0.010505734781830449
+Apriori,Class=FQ + R_VALUE__min=High,2,5772,0.07947457557106861
+Apriori,Class=FQ + R_VALUE__min=Low,2,47480,0.6537513596871687
+Apriori,Class=M + MEANJZD__volatility=Low,2,1036,0.014264667410191802
+Apriori,Class=M + Outcome=Major,2,1043,0.014361050298098503
+Apriori,Class=M + R_VALUE__max=Extreme,2,662,0.009115067399176615
+Apriori,Class=M + R_VALUE__max=High,2,339,0.00466768557148168
+Apriori,Class=M + R_VALUE__min=Extreme,2,647,0.00890853263937654
+Apriori,Class=M + R_VALUE__min=High,2,329,0.004529995731614964
+Apriori,MEANJZD__volatility=Elevated + Outcome=Non-major,2,21782,0.2999160091976813
+Apriori,MEANJZD__volatility=Elevated + R_VALUE__max=Elevated,2,5850,0.080548556322029
+Apriori,MEANJZD__volatility=Elevated + R_VALUE__max=High,2,207,0.0028501796852410262
+Apriori,MEANJZD__volatility=Elevated + R_VALUE__max=Low,2,15731,0.2165998870943313
+Apriori,MEANJZD__volatility=Elevated + R_VALUE__min=Elevated,2,1082,0.014898040673578696
+Apriori,MEANJZD__volatility=Elevated + R_VALUE__min=Low,2,20567,0.2831866936538753
+Apriori,MEANJZD__volatility=Extreme + Outcome=Non-major,2,3632,0.05000894983959134
+Apriori,MEANJZD__volatility=Extreme + R_VALUE__max=Elevated,2,175,0.0024095721976675343
+Apriori,MEANJZD__volatility=Extreme + R_VALUE__max=Low,2,3457,0.047599377641923804
+Apriori,MEANJZD__volatility=Extreme + R_VALUE__min=Low,2,3624,0.049898797967697965
+Apriori,MEANJZD__volatility=High + Outcome=Non-major,2,10893,0.14998554256681398
+Apriori,MEANJZD__volatility=High + R_VALUE__max=Elevated,2,958,0.013190686659231416
+Apriori,MEANJZD__volatility=High + R_VALUE__max=Low,2,9933,0.13676731793960922
+Apriori,MEANJZD__volatility=High + R_VALUE__min=Low,2,10811,0.1488564858799069
+Apriori,MEANJZD__volatility=Low + Outcome=Major,2,1155,0.015903176504605727
+Apriori,MEANJZD__volatility=Low + Outcome=Non-major,2,35158,0.4840899390034009
+Apriori,MEANJZD__volatility=Low + R_VALUE__max=Elevated,2,14806,0.20386357690666007
+Apriori,MEANJZD__volatility=Low + R_VALUE__max=Extreme,2,3635,0.050050256791551354
+Apriori,MEANJZD__volatility=Low + R_VALUE__max=High,2,10681,0.1470665179616396
+Apriori,MEANJZD__volatility=Low + R_VALUE__max=Low,2,7191,0.09901276384815565
+Apriori,MEANJZD__volatility=Low + R_VALUE__min=Elevated,2,7017,0.09661696063447478
+Apriori,MEANJZD__volatility=Low + R_VALUE__min=Extreme,2,3632,0.05000894983959134
+Apriori,MEANJZD__volatility=Low + R_VALUE__min=High,2,10756,0.14809919176064
+Apriori,MEANJZD__volatility=Low + R_VALUE__min=Low,2,14908,0.20526801327330058
+Apriori,Outcome=Major + R_VALUE__max=Extreme,2,727,0.010010051358310271
+Apriori,Outcome=Major + R_VALUE__max=High,2,393,0.005411210706761948
+Apriori,Outcome=Major + R_VALUE__min=Extreme,2,704,0.009693364726616823
+Apriori,Outcome=Major + R_VALUE__min=High,2,391,0.005383672738788605
+Apriori,Outcome=Non-major + R_VALUE__max=Elevated,2,21747,0.2994340947581478
+Apriori,Outcome=Non-major + R_VALUE__max=Extreme,2,2908,0.040040205433241084
+Apriori,Outcome=Non-major + R_VALUE__max=High,2,10498,0.1445467938920787
+Apriori,Outcome=Non-major + R_VALUE__max=Low,2,36312,0.49997934652402
+Apriori,Outcome=Non-major + R_VALUE__min=Elevated,2,8128,0.11191430184366695
+Apriori,Outcome=Non-major + R_VALUE__min=Extreme,2,2928,0.04031558511297451
+Apriori,Outcome=Non-major + R_VALUE__min=High,2,10504,0.14462940779599873
+Apriori,Outcome=Non-major + R_VALUE__min=Low,2,49905,0.6871411458548474
+Apriori,R_VALUE__max=Elevated + R_VALUE__min=Elevated,2,7159,0.09857215636058216
+Apriori,R_VALUE__max=Elevated + R_VALUE__min=High,2,1079,0.014856733721618682
+Apriori,R_VALUE__max=Elevated + R_VALUE__min=Low,2,13551,0.18658350200338716
+Apriori,R_VALUE__max=Extreme + R_VALUE__min=Extreme,2,3314,0.04563041293182976
+Apriori,R_VALUE__max=Extreme + R_VALUE__min=High,2,321,0.004419843859721591
+Apriori,R_VALUE__max=High + R_VALUE__min=Elevated,2,1024,0.014099439602351743
+Apriori,R_VALUE__max=High + R_VALUE__min=Extreme,2,318,0.0043785369077615766
+Apriori,R_VALUE__max=High + R_VALUE__min=High,2,9495,0.13073650295344708
+Apriori,R_VALUE__max=Low + R_VALUE__min=Low,2,36305,0.4998829636361133
+Apriori,ABSNJZH__range=Elevated + Class=B + MEANJZD__volatility=Elevated,3,429,0.0059068941302821264
+Apriori,ABSNJZH__range=Elevated + Class=B + MEANJZD__volatility=Low,3,1954,0.02690459470995635
+Apriori,ABSNJZH__range=Elevated + Class=B + Outcome=Non-major,3,2451,0.03374777975133215
+Apriori,ABSNJZH__range=Elevated + Class=B + R_VALUE__max=Elevated,3,1611,0.022181833202527985
+Apriori,ABSNJZH__range=Elevated + Class=B + R_VALUE__max=High,3,720,0.009913668470403569
+Apriori,ABSNJZH__range=Elevated + Class=B + R_VALUE__min=Elevated,3,765,0.010533272749803792
+Apriori,ABSNJZH__range=Elevated + Class=B + R_VALUE__min=High,3,651,0.008963608575323226
+Apriori,ABSNJZH__range=Elevated + Class=B + R_VALUE__min=Low,3,999,0.013755215002684952
+Apriori,ABSNJZH__range=Elevated + Class=C + MEANJZD__volatility=Elevated,3,178,0.002450879149627549
+Apriori,ABSNJZH__range=Elevated + Class=C + MEANJZD__volatility=Low,3,1128,0.015531413936965591
+Apriori,ABSNJZH__range=Elevated + Class=C + Outcome=Non-major,3,1313,0.01807867597449984
+Apriori,ABSNJZH__range=Elevated + Class=C + R_VALUE__max=Elevated,3,796,0.010960111253390612
+Apriori,ABSNJZH__range=Elevated + Class=C + R_VALUE__max=High,3,401,0.005521362578655321
+Apriori,ABSNJZH__range=Elevated + Class=C + R_VALUE__min=Elevated,3,381,0.005245982898921889
+Apriori,ABSNJZH__range=Elevated + Class=C + R_VALUE__min=High,3,419,0.0057692042904154105
+Apriori,ABSNJZH__range=Elevated + Class=C + R_VALUE__min=Low,3,478,0.006581574345629036
+Apriori,ABSNJZH__range=Elevated + Class=FQ + MEANJZD__volatility=Elevated,3,4436,0.06107921296487532
+Apriori,ABSNJZH__range=Elevated + Class=FQ + MEANJZD__volatility=High,3,475,0.006540267393669021
+Apriori,ABSNJZH__range=Elevated + Class=FQ + MEANJZD__volatility=Low,3,13016,0.17921709557051785
+Apriori,ABSNJZH__range=Elevated + Class=FQ + Outcome=Non-major,3,17972,0.2474561802084624
+Apriori,ABSNJZH__range=Elevated + Class=FQ + R_VALUE__max=Elevated,3,10178,0.14014071901634378
+Apriori,ABSNJZH__range=Elevated + Class=FQ + R_VALUE__max=High,3,2514,0.03461522574249246
+Apriori,ABSNJZH__range=Elevated + Class=FQ + R_VALUE__max=Low,3,5186,0.07140595095487903
+Apriori,ABSNJZH__range=Elevated + Class=FQ + R_VALUE__min=Elevated,3,3263,0.04492819474850951
+Apriori,ABSNJZH__range=Elevated + Class=FQ + R_VALUE__min=High,3,2780,0.03827777548294711
+Apriori,ABSNJZH__range=Elevated + Class=FQ + R_VALUE__min=Low,3,11823,0.16279069767441862
+Apriori,ABSNJZH__range=Elevated + MEANJZD__volatility=Elevated + Outcome=Non-major,3,5043,0.069436986244785
+Apriori,ABSNJZH__range=Elevated + MEANJZD__volatility=Elevated + R_VALUE__max=Elevated,3,3025,0.04165117655968166
+Apriori,ABSNJZH__range=Elevated + MEANJZD__volatility=Elevated + R_VALUE__max=Low,3,1961,0.027000977597863053
+Apriori,ABSNJZH__range=Elevated + MEANJZD__volatility=Elevated + R_VALUE__min=Elevated,3,597,0.00822008344004296
+Apriori,ABSNJZH__range=Elevated + MEANJZD__volatility=Elevated + R_VALUE__min=Low,3,4408,0.06069368141324852
+Apriori,ABSNJZH__range=Elevated + MEANJZD__volatility=High + Outcome=Non-major,3,550,0.007572941192669393
+Apriori,ABSNJZH__range=Elevated + MEANJZD__volatility=High + R_VALUE__max=Elevated,3,353,0.004860451347295083
+Apriori,ABSNJZH__range=Elevated + MEANJZD__volatility=High + R_VALUE__max=Low,3,197,0.00271248984537431
+Apriori,ABSNJZH__range=Elevated + MEANJZD__volatility=High + R_VALUE__min=Low,3,518,0.007132333705095901
+Apriori,ABSNJZH__range=Elevated + MEANJZD__volatility=Low + Outcome=Non-major,3,16098,0.2216531042174398
+Apriori,ABSNJZH__range=Elevated + MEANJZD__volatility=Low + R_VALUE__max=Elevated,3,9206,0.12675726658129896
+Apriori,ABSNJZH__range=Elevated + MEANJZD__volatility=Low + R_VALUE__max=High,3,3609,0.04969226320789789
+Apriori,ABSNJZH__range=Elevated + MEANJZD__volatility=Low + R_VALUE__max=Low,3,3192,0.04395059688545582
+Apriori,ABSNJZH__range=Elevated + MEANJZD__volatility=Low + R_VALUE__min=Elevated,3,3782,0.05207429743759208
+Apriori,ABSNJZH__range=Elevated + MEANJZD__volatility=Low + R_VALUE__min=Extreme,3,177,0.0024371101656408775
+Apriori,ABSNJZH__range=Elevated + MEANJZD__volatility=Low + R_VALUE__min=High,3,3856,0.05309320225260578
+Apriori,ABSNJZH__range=Elevated + MEANJZD__volatility=Low + R_VALUE__min=Low,3,8336,0.11477825051289466
+Apriori,ABSNJZH__range=Elevated + Outcome=Non-major + R_VALUE__max=Elevated,3,12585,0.17328266347226237
+Apriori,ABSNJZH__range=Elevated + Outcome=Non-major + R_VALUE__max=High,3,3635,0.050050256791551354
+Apriori,ABSNJZH__range=Elevated + Outcome=Non-major + R_VALUE__max=Low,3,5372,0.07396698197639996
+Apriori,ABSNJZH__range=Elevated + Outcome=Non-major + R_VALUE__min=Elevated,3,4409,0.060707450397235185
+Apriori,ABSNJZH__range=Elevated + Outcome=Non-major + R_VALUE__min=Extreme,3,177,0.0024371101656408775
+Apriori,ABSNJZH__range=Elevated + Outcome=Non-major + R_VALUE__min=High,3,3850,0.05301058834868575
+Apriori,ABSNJZH__range=Elevated + Outcome=Non-major + R_VALUE__min=Low,3,13300,0.1831274870227326
+Apriori,ABSNJZH__range=Elevated + R_VALUE__max=Elevated + R_VALUE__min=Elevated,3,4011,0.05522739477053988
+Apriori,ABSNJZH__range=Elevated + R_VALUE__max=Elevated + R_VALUE__min=High,3,677,0.00932160215897669
+Apriori,ABSNJZH__range=Elevated + R_VALUE__max=Elevated + R_VALUE__min=Low,3,7919,0.10903658419045259
+Apriori,ABSNJZH__range=Elevated + R_VALUE__max=High + R_VALUE__min=Elevated,3,399,0.005493824610681978
+Apriori,ABSNJZH__range=Elevated + R_VALUE__max=High + R_VALUE__min=High,3,3198,0.04403321078937585
+Apriori,ABSNJZH__range=Elevated + R_VALUE__max=Low + R_VALUE__min=Low,3,5367,0.0738981370564666
+Apriori,ABSNJZH__range=Extreme + Class=B + MEANJZD__volatility=Low,3,352,0.004846682363308412
+Apriori,ABSNJZH__range=Extreme + Class=B + Outcome=Non-major,3,352,0.004846682363308412
+Apriori,ABSNJZH__range=Extreme + Class=B + R_VALUE__max=High,3,175,0.0024095721976675343
+Apriori,ABSNJZH__range=Extreme + Class=B + R_VALUE__min=High,3,184,0.0025334930535475786
+Apriori,ABSNJZH__range=Extreme + Class=C + MEANJZD__volatility=Low,3,1785,0.02457763641620885
+Apriori,ABSNJZH__range=Extreme + Class=C + Outcome=Non-major,3,1814,0.024976936951822324
+Apriori,ABSNJZH__range=Extreme + Class=C + R_VALUE__max=Extreme,3,1025,0.014113208586338414
+Apriori,ABSNJZH__range=Extreme + Class=C + R_VALUE__max=High,3,706,0.009720902694590167
+Apriori,ABSNJZH__range=Extreme + Class=C + R_VALUE__min=Extreme,3,989,0.013617525162818236
+Apriori,ABSNJZH__range=Extreme + Class=C + R_VALUE__min=High,3,682,0.009390447078910047
+Apriori,ABSNJZH__range=Extreme + Class=FQ + MEANJZD__volatility=Low,3,626,0.008619383975656437
+Apriori,ABSNJZH__range=Extreme + Class=FQ + Outcome=Non-major,3,656,0.009032453495256585
+Apriori,ABSNJZH__range=Extreme + Class=FQ + R_VALUE__max=Extreme,3,161,0.0022168064218541315
+Apriori,ABSNJZH__range=Extreme + Class=FQ + R_VALUE__max=High,3,425,0.00585181819433544
+Apriori,ABSNJZH__range=Extreme + Class=FQ + R_VALUE__min=Extreme,3,156,0.002147961501920773
+Apriori,ABSNJZH__range=Extreme + Class=FQ + R_VALUE__min=High,3,443,0.006099659906095529
+Apriori,ABSNJZH__range=Extreme + Class=M + MEANJZD__volatility=Low,3,706,0.009720902694590167
+Apriori,ABSNJZH__range=Extreme + Class=M + Outcome=Major,3,710,0.009775978630536853
+Apriori,ABSNJZH__range=Extreme + Class=M + R_VALUE__max=Extreme,3,567,0.00780701392044281
+Apriori,ABSNJZH__range=Extreme + Class=M + R_VALUE__min=Extreme,3,559,0.0076968620485494375
+Apriori,ABSNJZH__range=Extreme + MEANJZD__volatility=Low + Outcome=Major,3,806,0.011097801093257328
+Apriori,ABSNJZH__range=Extreme + MEANJZD__volatility=Low + Outcome=Non-major,3,2763,0.03804370275517369
+Apriori,ABSNJZH__range=Extreme + MEANJZD__volatility=Low + R_VALUE__max=Elevated,3,212,0.0029190246051743842
+Apriori,ABSNJZH__range=Extreme + MEANJZD__volatility=Low + R_VALUE__max=Extreme,3,1917,0.026395142302449503
+Apriori,ABSNJZH__range=Extreme + MEANJZD__volatility=Low + R_VALUE__max=High,3,1440,0.019827336940807138
+Apriori,ABSNJZH__range=Extreme + MEANJZD__volatility=Low + R_VALUE__min=Elevated,3,228,0.00313932834896113
+Apriori,ABSNJZH__range=Extreme + MEANJZD__volatility=Low + R_VALUE__min=Extreme,3,1854,0.02552769631128919
+Apriori,ABSNJZH__range=Extreme + MEANJZD__volatility=Low + R_VALUE__min=High,3,1443,0.019868643892767154
+Apriori,ABSNJZH__range=Extreme + Outcome=Major + R_VALUE__max=Extreme,3,627,0.008633152959643108
+Apriori,ABSNJZH__range=Extreme + Outcome=Major + R_VALUE__max=High,3,175,0.0024095721976675343
+Apriori,ABSNJZH__range=Extreme + Outcome=Major + R_VALUE__min=Extreme,3,611,0.008412849215856362
+Apriori,ABSNJZH__range=Extreme + Outcome=Major + R_VALUE__min=High,3,158,0.0021754994698941167
+Apriori,ABSNJZH__range=Extreme + Outcome=Non-major + R_VALUE__max=Elevated,3,226,0.003111790380987787
+Apriori,ABSNJZH__range=Extreme + Outcome=Non-major + R_VALUE__max=Extreme,3,1290,0.017761989342806393
+Apriori,ABSNJZH__range=Extreme + Outcome=Non-major + R_VALUE__max=High,3,1306,0.01798229308659314
+Apriori,ABSNJZH__range=Extreme + Outcome=Non-major + R_VALUE__min=Elevated,3,211,0.0029052556211877126
+Apriori,ABSNJZH__range=Extreme + Outcome=Non-major + R_VALUE__min=Extreme,3,1243,0.017114847095432827
+Apriori,ABSNJZH__range=Extreme + Outcome=Non-major + R_VALUE__min=High,3,1309,0.018023600038553154
+Apriori,ABSNJZH__range=Extreme + R_VALUE__max=Elevated + R_VALUE__min=Elevated,3,159,0.0021892684538807883
+Apriori,ABSNJZH__range=Extreme + R_VALUE__max=Extreme + R_VALUE__min=Extreme,3,1790,0.024646481336142206
+Apriori,ABSNJZH__range=Extreme + R_VALUE__max=High + R_VALUE__min=High,3,1311,0.0180511380065265
+Apriori,ABSNJZH__range=High + Class=B + MEANJZD__volatility=Low,3,2261,0.03113167279386454
+Apriori,ABSNJZH__range=High + Class=B + Outcome=Non-major,3,2406,0.03312817547193193
+Apriori,ABSNJZH__range=High + Class=B + R_VALUE__max=Elevated,3,909,0.012516006443884505
+Apriori,ABSNJZH__range=High + Class=B + R_VALUE__max=Extreme,3,277,0.0038140085643080398
+Apriori,ABSNJZH__range=High + Class=B + R_VALUE__max=High,3,1210,0.016660470623872665
+Apriori,ABSNJZH__range=High + Class=B + R_VALUE__min=Elevated,3,749,0.010312969006017046
+Apriori,ABSNJZH__range=High + Class=B + R_VALUE__min=Extreme,3,260,0.003579935836534622
+Apriori,ABSNJZH__range=High + Class=B + R_VALUE__min=High,3,1119,0.015407493081085548
+Apriori,ABSNJZH__range=High + Class=B + R_VALUE__min=Low,3,278,0.0038277775482947114
+Apriori,ABSNJZH__range=High + Class=C + MEANJZD__volatility=Low,3,2998,0.041279413992041526
+Apriori,ABSNJZH__range=High + Class=C + Outcome=Non-major,3,3098,0.04265631239070869
+Apriori,ABSNJZH__range=High + Class=C + R_VALUE__max=Elevated,3,647,0.00890853263937654
+Apriori,ABSNJZH__range=High + Class=C + R_VALUE__max=Extreme,3,751,0.01034050697399039
+Apriori,ABSNJZH__range=High + Class=C + R_VALUE__max=High,3,1696,0.023352196841395074
+Apriori,ABSNJZH__range=High + Class=C + R_VALUE__min=Elevated,3,581,0.007999779696256213
+Apriori,ABSNJZH__range=High + Class=C + R_VALUE__min=Extreme,3,747,0.010285431038043703
+Apriori,ABSNJZH__range=High + Class=C + R_VALUE__min=High,3,1614,0.022223140154488
+Apriori,ABSNJZH__range=High + Class=C + R_VALUE__min=Low,3,156,0.002147961501920773
+Apriori,ABSNJZH__range=High + Class=FQ + MEANJZD__volatility=Elevated,3,394,0.00542497969074862
+Apriori,ABSNJZH__range=High + Class=FQ + MEANJZD__volatility=Low,3,4679,0.06442507607363653
+Apriori,ABSNJZH__range=High + Class=FQ + Outcome=Non-major,3,5091,0.07009789747614524
+Apriori,ABSNJZH__range=High + Class=FQ + R_VALUE__max=Elevated,3,2282,0.031420821457584645
+Apriori,ABSNJZH__range=High + Class=FQ + R_VALUE__max=Extreme,3,445,0.006127197874068873
+Apriori,ABSNJZH__range=High + Class=FQ + R_VALUE__max=High,3,2343,0.03226072948077161
+Apriori,ABSNJZH__range=High + Class=FQ + R_VALUE__min=Elevated,3,1547,0.021300618227381003
+Apriori,ABSNJZH__range=High + Class=FQ + R_VALUE__min=Extreme,3,500,0.006884491993335812
+Apriori,ABSNJZH__range=High + Class=FQ + R_VALUE__min=High,3,2234,0.030759910226224405
+Apriori,ABSNJZH__range=High + Class=FQ + R_VALUE__min=Low,3,810,0.011152877029204014
+Apriori,ABSNJZH__range=High + Class=M + MEANJZD__volatility=Low,3,277,0.0038140085643080398
+Apriori,ABSNJZH__range=High + Class=M + Outcome=Major,3,280,0.0038553155162680546
+Apriori,ABSNJZH__range=High + Class=M + R_VALUE__max=High,3,173,0.002382034229694191
+Apriori,ABSNJZH__range=High + Class=M + R_VALUE__min=High,3,175,0.0024095721976675343
+Apriori,ABSNJZH__range=High + MEANJZD__volatility=Elevated + Outcome=Non-major,3,638,0.008784611783496496
+Apriori,ABSNJZH__range=High + MEANJZD__volatility=Elevated + R_VALUE__max=Elevated,3,531,0.007311330496922632
+Apriori,ABSNJZH__range=High + MEANJZD__volatility=Elevated + R_VALUE__min=Elevated,3,318,0.0043785369077615766
+Apriori,ABSNJZH__range=High + MEANJZD__volatility=Elevated + R_VALUE__min=Low,3,249,0.003428477012681234
+Apriori,ABSNJZH__range=High + MEANJZD__volatility=Low + Outcome=Major,3,296,0.0040756192600548006
+Apriori,ABSNJZH__range=High + MEANJZD__volatility=Low + Outcome=Non-major,3,9938,0.1368361628595426
+Apriori,ABSNJZH__range=High + MEANJZD__volatility=Low + R_VALUE__max=Elevated,3,3302,0.0454651851239897
+Apriori,ABSNJZH__range=High + MEANJZD__volatility=Low + R_VALUE__max=Extreme,3,1573,0.021658611811034463
+Apriori,ABSNJZH__range=High + MEANJZD__volatility=Low + R_VALUE__max=High,3,5325,0.07331983972902639
+Apriori,ABSNJZH__range=High + MEANJZD__volatility=Low + R_VALUE__min=Elevated,3,2567,0.03534498189378606
+Apriori,ABSNJZH__range=High + MEANJZD__volatility=Low + R_VALUE__min=Extreme,3,1600,0.022030374378674597
+Apriori,ABSNJZH__range=High + MEANJZD__volatility=Low + R_VALUE__min=High,3,5083,0.06998774560425186
+Apriori,ABSNJZH__range=High + MEANJZD__volatility=Low + R_VALUE__min=Low,3,984,0.013548680242884878
+Apriori,ABSNJZH__range=High + Outcome=Major + R_VALUE__max=High,3,187,0.0025748000055075934
+Apriori,ABSNJZH__range=High + Outcome=Major + R_VALUE__min=High,3,189,0.0026023379734809366
+Apriori,ABSNJZH__range=High + Outcome=Non-major + R_VALUE__max=Elevated,3,3838,0.05284536054084569
+Apriori,ABSNJZH__range=High + Outcome=Non-major + R_VALUE__max=Extreme,3,1473,0.0202817134123673
+Apriori,ABSNJZH__range=High + Outcome=Non-major + R_VALUE__max=High,3,5249,0.07227339694603935
+Apriori,ABSNJZH__range=High + Outcome=Non-major + R_VALUE__min=Elevated,3,2877,0.03961336692965426
+Apriori,ABSNJZH__range=High + Outcome=Non-major + R_VALUE__min=Extreme,3,1507,0.020749858867914136
+Apriori,ABSNJZH__range=High + Outcome=Non-major + R_VALUE__min=High,3,4967,0.06839054346179796
+Apriori,ABSNJZH__range=High + Outcome=Non-major + R_VALUE__min=Low,3,1244,0.017128616079419498
+Apriori,ABSNJZH__range=High + R_VALUE__max=Elevated + R_VALUE__min=Elevated,3,2382,0.03279771985625181
+Apriori,ABSNJZH__range=High + R_VALUE__max=Elevated + R_VALUE__min=High,3,281,0.003869084500254726
+Apriori,ABSNJZH__range=High + R_VALUE__max=Elevated + R_VALUE__min=Low,3,1187,0.016343783992179218
+Apriori,ABSNJZH__range=High + R_VALUE__max=Extreme + R_VALUE__min=Extreme,3,1398,0.01924903961336693
+Apriori,ABSNJZH__range=High + R_VALUE__max=Extreme + R_VALUE__min=High,3,175,0.0024095721976675343
+Apriori,ABSNJZH__range=High + R_VALUE__max=High + R_VALUE__min=Elevated,3,510,0.007022181833202528
+Apriori,ABSNJZH__range=High + R_VALUE__max=High + R_VALUE__min=Extreme,3,202,0.002781334765307668
+Apriori,ABSNJZH__range=High + R_VALUE__max=High + R_VALUE__min=High,3,4700,0.06471422473735663
+Apriori,ABSNJZH__range=Low + Class=B + MEANJZD__volatility=Elevated,3,266,0.0036625497404546518
+Apriori,ABSNJZH__range=Low + Class=B + Outcome=Non-major,3,468,0.00644388450576232
+Apriori,ABSNJZH__range=Low + Class=B + R_VALUE__max=Elevated,3,255,0.003511090916601264
+Apriori,ABSNJZH__range=Low + Class=B + R_VALUE__max=Low,3,150,0.0020653475980007435
+Apriori,ABSNJZH__range=Low + Class=B + R_VALUE__min=Low,3,366,0.005039448139121814
+Apriori,ABSNJZH__range=Low + Class=FQ + MEANJZD__volatility=Elevated,3,15740,0.21672380795021134
+Apriori,ABSNJZH__range=Low + Class=FQ + MEANJZD__volatility=Extreme,3,3583,0.04933426962424443
+Apriori,ABSNJZH__range=Low + Class=FQ + MEANJZD__volatility=High,3,10241,0.1410081650075041
+Apriori,ABSNJZH__range=Low + Class=FQ + MEANJZD__volatility=Low,3,6179,0.08507855205364397
+Apriori,ABSNJZH__range=Low + Class=FQ + Outcome=Non-major,3,35743,0.49214479463560384
+Apriori,ABSNJZH__range=Low + Class=FQ + R_VALUE__max=Elevated,3,4812,0.06625635094386385
+Apriori,ABSNJZH__range=Low + Class=FQ + R_VALUE__max=High,3,243,0.0033458631087612046
+Apriori,ABSNJZH__range=Low + Class=FQ + R_VALUE__max=Low,3,30687,0.42252881159899214
+Apriori,ABSNJZH__range=Low + Class=FQ + R_VALUE__min=Elevated,3,590,0.008123700552136258
+Apriori,ABSNJZH__range=Low + Class=FQ + R_VALUE__min=High,3,315,0.004337229955801562
+Apriori,ABSNJZH__range=Low + Class=FQ + R_VALUE__min=Low,3,34837,0.47967009514367936
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=Elevated + Outcome=Non-major,3,16043,0.22089581009817286
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=Elevated + R_VALUE__max=Elevated,3,2272,0.03128313161771793
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=Elevated + R_VALUE__max=Low,3,13770,0.18959890949646827
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=Elevated + R_VALUE__min=Low,3,15895,0.21885800046814546
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=Extreme + Outcome=Non-major,3,3587,0.04938934556019112
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=Extreme + R_VALUE__max=Elevated,3,152,0.0020928855659740867
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=Extreme + R_VALUE__max=Low,3,3435,0.04729645999421703
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=Extreme + R_VALUE__min=Low,3,3583,0.04933426962424443
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=High + Outcome=Non-major,3,10323,0.14213722169441118
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=High + R_VALUE__max=Elevated,3,588,0.008096162584162915
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=High + R_VALUE__max=Low,3,9735,0.13404105911024825
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=High + R_VALUE__min=Low,3,10280,0.1415451553829843
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=Low + Outcome=Non-major,3,6359,0.08755696917124485
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=Low + R_VALUE__max=Elevated,3,2086,0.028722100596197005
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=Low + R_VALUE__max=High,3,307,0.004227078083908188
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=Low + R_VALUE__max=Low,3,3965,0.054594021507152986
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=Low + R_VALUE__min=Elevated,3,440,0.006058352954135514
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=Low + R_VALUE__min=High,3,374,0.005149600011015187
+Apriori,ABSNJZH__range=Low + MEANJZD__volatility=Low + R_VALUE__min=Low,3,5544,0.07633524722210748
+Apriori,ABSNJZH__range=Low + Outcome=Non-major + R_VALUE__max=Elevated,3,5098,0.07019428036405194
+Apriori,ABSNJZH__range=Low + Outcome=Non-major + R_VALUE__max=High,3,308,0.00424084706789486
+Apriori,ABSNJZH__range=Low + Outcome=Non-major + R_VALUE__max=Low,3,30905,0.42553045010808654
+Apriori,ABSNJZH__range=Low + Outcome=Non-major + R_VALUE__min=Elevated,3,631,0.008688228895589794
+Apriori,ABSNJZH__range=Low + Outcome=Non-major + R_VALUE__min=High,3,378,0.005204675946961873
+Apriori,ABSNJZH__range=Low + Outcome=Non-major + R_VALUE__min=Low,3,35302,0.48607267269748167
+Apriori,ABSNJZH__range=Low + R_VALUE__max=Elevated + R_VALUE__min=Elevated,3,607,0.008357773279909676
+Apriori,ABSNJZH__range=Low + R_VALUE__max=Elevated + R_VALUE__min=Low,3,4399,0.06056976055736847
+Apriori,ABSNJZH__range=Low + R_VALUE__max=High + R_VALUE__min=High,3,286,0.003937929420188085
+Apriori,ABSNJZH__range=Low + R_VALUE__max=Low + R_VALUE__min=Low,3,30903,0.42550291214011315
+Apriori,Class=B + MEANJZD__volatility=Elevated + Outcome=Non-major,3,840,0.011565946548804164
+Apriori,Class=B + MEANJZD__volatility=Elevated + R_VALUE__max=Elevated,3,667,0.009183912319109973
+Apriori,Class=B + MEANJZD__volatility=Elevated + R_VALUE__min=Elevated,3,200,0.0027537967973343246
+Apriori,Class=B + MEANJZD__volatility=Elevated + R_VALUE__min=Low,3,626,0.008619383975656437
+Apriori,Class=B + MEANJZD__volatility=Low + Outcome=Non-major,3,4698,0.06468668676938329
+Apriori,Class=B + MEANJZD__volatility=Low + R_VALUE__max=Elevated,3,2081,0.028653255676263648
+Apriori,Class=B + MEANJZD__volatility=Low + R_VALUE__max=Extreme,3,394,0.00542497969074862
+Apriori,Class=B + MEANJZD__volatility=Low + R_VALUE__max=High,3,2121,0.029204015035730512
+Apriori,Class=B + MEANJZD__volatility=Low + R_VALUE__min=Elevated,3,1390,0.019138887741473556
+Apriori,Class=B + MEANJZD__volatility=Low + R_VALUE__min=Extreme,3,394,0.00542497969074862
+Apriori,Class=B + MEANJZD__volatility=Low + R_VALUE__min=High,3,2001,0.027551736957329917
+Apriori,Class=B + MEANJZD__volatility=Low + R_VALUE__min=Low,3,913,0.012571082379831192
+Apriori,Class=B + Outcome=Non-major + R_VALUE__max=Elevated,3,2848,0.039214066394040785
+Apriori,Class=B + Outcome=Non-major + R_VALUE__max=Extreme,3,394,0.00542497969074862
+Apriori,Class=B + Outcome=Non-major + R_VALUE__max=High,3,2168,0.029851157283104078
+Apriori,Class=B + Outcome=Non-major + R_VALUE__max=Low,3,267,0.0036763187244413234
+Apriori,Class=B + Outcome=Non-major + R_VALUE__min=Elevated,3,1600,0.022030374378674597
+Apriori,Class=B + Outcome=Non-major + R_VALUE__min=Extreme,3,394,0.00542497969074862
+Apriori,Class=B + Outcome=Non-major + R_VALUE__min=High,3,2015,0.02774450273314332
+Apriori,Class=B + Outcome=Non-major + R_VALUE__min=Low,3,1668,0.02296666528976827
+Apriori,Class=B + R_VALUE__max=Elevated + R_VALUE__min=Elevated,3,1342,0.01847797651011332
+Apriori,Class=B + R_VALUE__max=Elevated + R_VALUE__min=Low,3,1390,0.019138887741473556
+Apriori,Class=B + R_VALUE__max=Extreme + R_VALUE__min=Extreme,3,336,0.004626378619521665
+Apriori,Class=B + R_VALUE__max=High + R_VALUE__min=Elevated,3,258,0.003552397868561279
+Apriori,Class=B + R_VALUE__max=High + R_VALUE__min=High,3,1841,0.025348699519462458
+Apriori,Class=B + R_VALUE__max=Low + R_VALUE__min=Low,3,267,0.0036763187244413234
+Apriori,Class=C + MEANJZD__volatility=Elevated + Outcome=Non-major,3,343,0.0047227615074283665
+Apriori,Class=C + MEANJZD__volatility=Elevated + R_VALUE__max=Elevated,3,248,0.0034147080286945626
+Apriori,Class=C + MEANJZD__volatility=Elevated + R_VALUE__min=Low,3,203,0.0027951037492943394
+Apriori,Class=C + MEANJZD__volatility=Low + Outcome=Non-major,3,5960,0.08206314456056288
+Apriori,Class=C + MEANJZD__volatility=Low + R_VALUE__max=Elevated,3,1301,0.01791344816665978
+Apriori,Class=C + MEANJZD__volatility=Low + R_VALUE__max=Extreme,3,1813,0.024963167967835653
+Apriori,Class=C + MEANJZD__volatility=Low + R_VALUE__max=High,3,2736,0.03767194018753356
+Apriori,Class=C + MEANJZD__volatility=Low + R_VALUE__min=Elevated,3,986,0.01357621821085822
+Apriori,Class=C + MEANJZD__volatility=Low + R_VALUE__min=Extreme,3,1771,0.024384870640395444
+Apriori,Class=C + MEANJZD__volatility=Low + R_VALUE__min=High,3,2670,0.036763187244413235
+Apriori,Class=C + MEANJZD__volatility=Low + R_VALUE__min=Low,3,533,0.007338868464895975
+Apriori,Class=C + Outcome=Non-major + R_VALUE__max=Elevated,3,1557,0.021438308067247717
+Apriori,Class=C + Outcome=Non-major + R_VALUE__max=Extreme,3,1813,0.024963167967835653
+Apriori,Class=C + Outcome=Non-major + R_VALUE__max=High,3,2805,0.038622000082613905
+Apriori,Class=C + Outcome=Non-major + R_VALUE__max=Low,3,151,0.002079116581987415
+Apriori,Class=C + Outcome=Non-major + R_VALUE__min=Elevated,3,1081,0.014884271689592025
+Apriori,Class=C + Outcome=Non-major + R_VALUE__min=Extreme,3,1771,0.024384870640395444
+Apriori,Class=C + Outcome=Non-major + R_VALUE__min=High,3,2717,0.0374103294917868
+Apriori,Class=C + Outcome=Non-major + R_VALUE__min=Low,3,757,0.010423120877910419
+Apriori,Class=C + R_VALUE__max=Elevated + R_VALUE__min=Elevated,3,858,0.011813788260564253
+Apriori,Class=C + R_VALUE__max=Elevated + R_VALUE__min=Low,3,582,0.008013548680242885
+Apriori,Class=C + R_VALUE__max=Extreme + R_VALUE__min=Extreme,3,1661,0.022870282401861567
+Apriori,Class=C + R_VALUE__max=Extreme + R_VALUE__min=High,3,152,0.0020928855659740867
+Apriori,Class=C + R_VALUE__max=High + R_VALUE__min=Elevated,3,223,0.0030704834290277722
+Apriori,Class=C + R_VALUE__max=High + R_VALUE__min=High,3,2448,0.03370647279937213
+Apriori,Class=C + R_VALUE__max=Low + R_VALUE__min=Low,3,151,0.002079116581987415
+Apriori,Class=FQ + MEANJZD__volatility=Elevated + Outcome=Non-major,3,20599,0.2836273011414488
+Apriori,Class=FQ + MEANJZD__volatility=Elevated + R_VALUE__max=Elevated,3,4935,0.06794993597422447
+Apriori,Class=FQ + MEANJZD__volatility=Elevated + R_VALUE__max=Low,3,15578,0.21449323254437055
+Apriori,Class=FQ + MEANJZD__volatility=Elevated + R_VALUE__min=Elevated,3,783,0.01078111446156388
+Apriori,Class=FQ + MEANJZD__volatility=Elevated + R_VALUE__min=Low,3,19738,0.2717722059289245
+Apriori,Class=FQ + MEANJZD__volatility=Extreme + Outcome=Non-major,3,3628,0.04995387390364465
+Apriori,Class=FQ + MEANJZD__volatility=Extreme + R_VALUE__max=Elevated,3,175,0.0024095721976675343
+Apriori,Class=FQ + MEANJZD__volatility=Extreme + R_VALUE__max=Low,3,3453,0.047544301705977114
+Apriori,Class=FQ + MEANJZD__volatility=Extreme + R_VALUE__min=Low,3,3620,0.049843722031751275
+Apriori,Class=FQ + MEANJZD__volatility=High + Outcome=Non-major,3,10735,0.1478100430969199
+Apriori,Class=FQ + MEANJZD__volatility=High + R_VALUE__max=Elevated,3,850,0.01170363638867088
+Apriori,Class=FQ + MEANJZD__volatility=High + R_VALUE__max=Low,3,9884,0.13609263772426233
+Apriori,Class=FQ + MEANJZD__volatility=High + R_VALUE__min=Low,3,10665,0.14684621421785288
+Apriori,Class=FQ + MEANJZD__volatility=Low + Outcome=Non-major,3,24500,0.3373401076734548
+Apriori,Class=FQ + MEANJZD__volatility=Low + R_VALUE__max=Elevated,3,11382,0.1567185757362964
+Apriori,Class=FQ + MEANJZD__volatility=Low + R_VALUE__max=Extreme,3,701,0.009652057774656808
+Apriori,Class=FQ + MEANJZD__volatility=Low + R_VALUE__max=High,3,5438,0.07487573491952029
+Apriori,Class=FQ + MEANJZD__volatility=Low + R_VALUE__max=Low,3,6979,0.09609373924298126
+Apriori,Class=FQ + MEANJZD__volatility=Low + R_VALUE__min=Elevated,3,4586,0.06314456056287607
+Apriori,Class=FQ + MEANJZD__volatility=Low + R_VALUE__min=Extreme,3,763,0.010505734781830449
+Apriori,Class=FQ + MEANJZD__volatility=Low + R_VALUE__min=High,3,5694,0.07840059482010822
+Apriori,Class=FQ + MEANJZD__volatility=Low + R_VALUE__min=Low,3,13457,0.18528921750864003
+Apriori,Class=FQ + Outcome=Non-major + R_VALUE__max=Elevated,3,17342,0.2387817202968593
+Apriori,Class=FQ + Outcome=Non-major + R_VALUE__max=Extreme,3,701,0.009652057774656808
+Apriori,Class=FQ + Outcome=Non-major + R_VALUE__max=High,3,5525,0.07607363652636072
+Apriori,Class=FQ + Outcome=Non-major + R_VALUE__max=Low,3,35894,0.49422391121759124
+Apriori,Class=FQ + Outcome=Non-major + R_VALUE__min=Elevated,3,5447,0.07499965577540034
+Apriori,Class=FQ + Outcome=Non-major + R_VALUE__min=Extreme,3,763,0.010505734781830449
+Apriori,Class=FQ + Outcome=Non-major + R_VALUE__min=High,3,5772,0.07947457557106861
+Apriori,Class=FQ + Outcome=Non-major + R_VALUE__min=Low,3,47480,0.6537513596871687
+Apriori,Class=FQ + R_VALUE__max=Elevated + R_VALUE__min=Elevated,3,4944,0.0680738568301045
+Apriori,Class=FQ + R_VALUE__max=Elevated + R_VALUE__min=High,3,824,0.011345642805017419
+Apriori,Class=FQ + R_VALUE__max=Elevated + R_VALUE__min=Low,3,11574,0.15936222066173736
+Apriori,Class=FQ + R_VALUE__max=Extreme + R_VALUE__min=Extreme,3,635,0.00874330483153648
+Apriori,Class=FQ + R_VALUE__max=High + R_VALUE__min=Elevated,3,496,0.006829416057389125
+Apriori,Class=FQ + R_VALUE__max=High + R_VALUE__min=High,3,4882,0.06722017982293087
+Apriori,Class=FQ + R_VALUE__max=Low + R_VALUE__min=Low,3,35887,0.49412752832968454
+Apriori,Class=M + MEANJZD__volatility=Low + Outcome=Major,3,1036,0.014264667410191802
+Apriori,Class=M + MEANJZD__volatility=Low + R_VALUE__max=Extreme,3,662,0.009115067399176615
+Apriori,Class=M + MEANJZD__volatility=Low + R_VALUE__max=High,3,332,0.004571302683574979
+Apriori,Class=M + MEANJZD__volatility=Low + R_VALUE__min=Extreme,3,647,0.00890853263937654
+Apriori,Class=M + MEANJZD__volatility=Low + R_VALUE__min=High,3,329,0.004529995731614964
+Apriori,Class=M + Outcome=Major + R_VALUE__max=Extreme,3,662,0.009115067399176615
+Apriori,Class=M + Outcome=Major + R_VALUE__max=High,3,339,0.00466768557148168
+Apriori,Class=M + Outcome=Major + R_VALUE__min=Extreme,3,647,0.00890853263937654
+Apriori,Class=M + Outcome=Major + R_VALUE__min=High,3,329,0.004529995731614964
+Apriori,Class=M + R_VALUE__max=Extreme + R_VALUE__min=Extreme,3,625,0.008605614991669765
+Apriori,Class=M + R_VALUE__max=High + R_VALUE__min=High,3,270,0.003717625676401338
+Apriori,MEANJZD__volatility=Elevated + Outcome=Non-major + R_VALUE__max=Elevated,3,5850,0.080548556322029
+Apriori,MEANJZD__volatility=Elevated + Outcome=Non-major + R_VALUE__max=High,3,201,0.0027675657813209962
+Apriori,MEANJZD__volatility=Elevated + Outcome=Non-major + R_VALUE__max=Low,3,15731,0.2165998870943313
+Apriori,MEANJZD__volatility=Elevated + Outcome=Non-major + R_VALUE__min=Elevated,3,1076,0.014815426769658666
+Apriori,MEANJZD__volatility=Elevated + Outcome=Non-major + R_VALUE__min=Low,3,20567,0.2831866936538753
+Apriori,MEANJZD__volatility=Elevated + R_VALUE__max=Elevated + R_VALUE__min=Elevated,3,1010,0.013906673826538339
+Apriori,MEANJZD__volatility=Elevated + R_VALUE__max=Elevated + R_VALUE__min=Low,3,4815,0.06629765789582387
+Apriori,MEANJZD__volatility=Elevated + R_VALUE__max=Low + R_VALUE__min=Low,3,15731,0.2165998870943313
+Apriori,MEANJZD__volatility=Extreme + Outcome=Non-major + R_VALUE__max=Elevated,3,175,0.0024095721976675343
+Apriori,MEANJZD__volatility=Extreme + Outcome=Non-major + R_VALUE__max=Low,3,3457,0.047599377641923804
+Apriori,MEANJZD__volatility=Extreme + Outcome=Non-major + R_VALUE__min=Low,3,3624,0.049898797967697965
+Apriori,MEANJZD__volatility=Extreme + R_VALUE__max=Elevated + R_VALUE__min=Low,3,167,0.002299420325774161
+Apriori,MEANJZD__volatility=Extreme + R_VALUE__max=Low + R_VALUE__min=Low,3,3457,0.047599377641923804
+Apriori,MEANJZD__volatility=High + Outcome=Non-major + R_VALUE__max=Elevated,3,958,0.013190686659231416
+Apriori,MEANJZD__volatility=High + Outcome=Non-major + R_VALUE__max=Low,3,9933,0.13676731793960922
+Apriori,MEANJZD__volatility=High + Outcome=Non-major + R_VALUE__min=Low,3,10811,0.1488564858799069
+Apriori,MEANJZD__volatility=High + R_VALUE__max=Elevated + R_VALUE__min=Low,3,880,0.012116705908271028
+Apriori,MEANJZD__volatility=High + R_VALUE__max=Low + R_VALUE__min=Low,3,9931,0.1367397799716359
+Apriori,MEANJZD__volatility=Low + Outcome=Major + R_VALUE__max=Extreme,3,727,0.010010051358310271
+Apriori,MEANJZD__volatility=Low + Outcome=Major + R_VALUE__max=High,3,386,0.005314827818855247
+Apriori,MEANJZD__volatility=Low + Outcome=Major + R_VALUE__min=Extreme,3,704,0.009693364726616823
+Apriori,MEANJZD__volatility=Low + Outcome=Major + R_VALUE__min=High,3,391,0.005383672738788605
+Apriori,MEANJZD__volatility=Low + Outcome=Non-major + R_VALUE__max=Elevated,3,14764,0.20328527957921985
+Apriori,MEANJZD__volatility=Low + Outcome=Non-major + R_VALUE__max=Extreme,3,2908,0.040040205433241084
+Apriori,MEANJZD__volatility=Low + Outcome=Non-major + R_VALUE__max=High,3,10295,0.14175169014278435
+Apriori,MEANJZD__volatility=Low + Outcome=Non-major + R_VALUE__max=Low,3,7191,0.09901276384815565
+Apriori,MEANJZD__volatility=Low + Outcome=Non-major + R_VALUE__min=Elevated,3,6962,0.09585966651520784
+Apriori,MEANJZD__volatility=Low + Outcome=Non-major + R_VALUE__min=Extreme,3,2928,0.04031558511297451
+Apriori,MEANJZD__volatility=Low + Outcome=Non-major + R_VALUE__min=High,3,10365,0.14271551902185137
+Apriori,MEANJZD__volatility=Low + Outcome=Non-major + R_VALUE__min=Low,3,14903,0.2051991683533672
+Apriori,MEANJZD__volatility=Low + R_VALUE__max=Elevated + R_VALUE__min=Elevated,3,6063,0.08348134991119005
+Apriori,MEANJZD__volatility=Low + R_VALUE__max=Elevated + R_VALUE__min=High,3,1054,0.014512509121951891
+Apriori,MEANJZD__volatility=Low + R_VALUE__max=Elevated + R_VALUE__min=Low,3,7689,0.10586971787351811
+Apriori,MEANJZD__volatility=Low + R_VALUE__max=Extreme + R_VALUE__min=Extreme,3,3314,0.04563041293182976
+Apriori,MEANJZD__volatility=Low + R_VALUE__max=Extreme + R_VALUE__min=High,3,321,0.004419843859721591
+Apriori,MEANJZD__volatility=Low + R_VALUE__max=High + R_VALUE__min=Elevated,3,949,0.01306676580335137
+Apriori,MEANJZD__volatility=Low + R_VALUE__max=High + R_VALUE__min=Extreme,3,318,0.0043785369077615766
+Apriori,MEANJZD__volatility=Low + R_VALUE__max=High + R_VALUE__min=High,3,9381,0.1291668387789665
+Apriori,MEANJZD__volatility=Low + R_VALUE__max=Low + R_VALUE__min=Low,3,7186,0.09894391892822228
+Apriori,Outcome=Major + R_VALUE__max=Extreme + R_VALUE__min=Extreme,3,682,0.009390447078910047
+Apriori,Outcome=Major + R_VALUE__max=High + R_VALUE__min=High,3,324,0.004461150811681606
+Apriori,Outcome=Non-major + R_VALUE__max=Elevated + R_VALUE__min=Elevated,3,7144,0.09836562160078208
+Apriori,Outcome=Non-major + R_VALUE__max=Elevated + R_VALUE__min=High,3,1057,0.014553816073911907
+Apriori,Outcome=Non-major + R_VALUE__max=Elevated + R_VALUE__min=Low,3,13546,0.1865146570834538
+Apriori,Outcome=Non-major + R_VALUE__max=Extreme + R_VALUE__min=Extreme,3,2632,0.03623996585291971
+Apriori,Outcome=Non-major + R_VALUE__max=Extreme + R_VALUE__min=High,3,276,0.003800239580321368
+Apriori,Outcome=Non-major + R_VALUE__max=High + R_VALUE__min=Elevated,3,977,0.013452297354978176
+Apriori,Outcome=Non-major + R_VALUE__max=High + R_VALUE__min=Extreme,3,296,0.0040756192600548006
+Apriori,Outcome=Non-major + R_VALUE__max=High + R_VALUE__min=High,3,9171,0.12627535214176547
+Apriori,Outcome=Non-major + R_VALUE__max=Low + R_VALUE__min=Low,3,36305,0.4998829636361133
+FP-Growth,Class=M,1,1043,0.014361050298098503
+FP-Growth,ABSNJZH__range=High + Class=M,2,280,0.0038553155162680546
+FP-Growth,ABSNJZH__range=High + Class=M + R_VALUE__max=High,3,173,0.002382034229694191
+FP-Growth,ABSNJZH__range=High + Class=M + R_VALUE__min=High,3,175,0.0024095721976675343
+FP-Growth,ABSNJZH__range=High + Class=M + MEANJZD__volatility=Low,3,277,0.0038140085643080398
+FP-Growth,ABSNJZH__range=High + Class=M + Outcome=Major,3,280,0.0038553155162680546
+FP-Growth,Class=M + R_VALUE__min=High,2,329,0.004529995731614964
+FP-Growth,Class=M + R_VALUE__max=High + R_VALUE__min=High,3,270,0.003717625676401338
+FP-Growth,Class=M + MEANJZD__volatility=Low + R_VALUE__min=High,3,329,0.004529995731614964
+FP-Growth,Class=M + Outcome=Major + R_VALUE__min=High,3,329,0.004529995731614964
+FP-Growth,Class=M + R_VALUE__max=High,2,339,0.00466768557148168
+FP-Growth,Class=M + MEANJZD__volatility=Low + R_VALUE__max=High,3,332,0.004571302683574979
+FP-Growth,Class=M + Outcome=Major + R_VALUE__max=High,3,339,0.00466768557148168
+FP-Growth,Class=M + R_VALUE__min=Extreme,2,647,0.00890853263937654
+FP-Growth,ABSNJZH__range=Extreme + Class=M + R_VALUE__min=Extreme,3,559,0.0076968620485494375
+FP-Growth,Class=M + R_VALUE__max=Extreme + R_VALUE__min=Extreme,3,625,0.008605614991669765
+FP-Growth,Class=M + MEANJZD__volatility=Low + R_VALUE__min=Extreme,3,647,0.00890853263937654
+FP-Growth,Class=M + Outcome=Major + R_VALUE__min=Extreme,3,647,0.00890853263937654
+FP-Growth,Class=M + R_VALUE__max=Extreme,2,662,0.009115067399176615
+FP-Growth,ABSNJZH__range=Extreme + Class=M + R_VALUE__max=Extreme,3,567,0.00780701392044281
+FP-Growth,Class=M + MEANJZD__volatility=Low + R_VALUE__max=Extreme,3,662,0.009115067399176615
+FP-Growth,Class=M + Outcome=Major + R_VALUE__max=Extreme,3,662,0.009115067399176615
+FP-Growth,ABSNJZH__range=Extreme + Class=M,2,710,0.009775978630536853
+FP-Growth,ABSNJZH__range=Extreme + Class=M + MEANJZD__volatility=Low,3,706,0.009720902694590167
+FP-Growth,ABSNJZH__range=Extreme + Class=M + Outcome=Major,3,710,0.009775978630536853
+FP-Growth,Class=M + MEANJZD__volatility=Low,2,1036,0.014264667410191802
+FP-Growth,Class=M + MEANJZD__volatility=Low + Outcome=Major,3,1036,0.014264667410191802
+FP-Growth,Class=M + Outcome=Major,2,1043,0.014361050298098503
+FP-Growth,Outcome=Major,1,1162,0.015999559392512425
+FP-Growth,ABSNJZH__range=High + Outcome=Major,2,299,0.004116926212014815
+FP-Growth,ABSNJZH__range=High + Outcome=Major + R_VALUE__max=High,3,187,0.0025748000055075934
+FP-Growth,ABSNJZH__range=High + Outcome=Major + R_VALUE__min=High,3,189,0.0026023379734809366
+FP-Growth,ABSNJZH__range=High + MEANJZD__volatility=Low + Outcome=Major,3,296,0.0040756192600548006
+FP-Growth,Outcome=Major + R_VALUE__min=High,2,391,0.005383672738788605
+FP-Growth,ABSNJZH__range=Extreme + Outcome=Major + R_VALUE__min=High,3,158,0.0021754994698941167
+FP-Growth,Outcome=Major + R_VALUE__max=High + R_VALUE__min=High,3,324,0.004461150811681606
+FP-Growth,MEANJZD__volatility=Low + Outcome=Major + R_VALUE__min=High,3,391,0.005383672738788605
+FP-Growth,Outcome=Major + R_VALUE__max=High,2,393,0.005411210706761948
+FP-Growth,ABSNJZH__range=Extreme + Outcome=Major + R_VALUE__max=High,3,175,0.0024095721976675343
+FP-Growth,MEANJZD__volatility=Low + Outcome=Major + R_VALUE__max=High,3,386,0.005314827818855247
+FP-Growth,Outcome=Major + R_VALUE__min=Extreme,2,704,0.009693364726616823
+FP-Growth,ABSNJZH__range=Extreme + Outcome=Major + R_VALUE__min=Extreme,3,611,0.008412849215856362
+FP-Growth,Outcome=Major + R_VALUE__max=Extreme + R_VALUE__min=Extreme,3,682,0.009390447078910047
+FP-Growth,MEANJZD__volatility=Low + Outcome=Major + R_VALUE__min=Extreme,3,704,0.009693364726616823
+FP-Growth,Outcome=Major + R_VALUE__max=Extreme,2,727,0.010010051358310271
+FP-Growth,ABSNJZH__range=Extreme + Outcome=Major + R_VALUE__max=Extreme,3,627,0.008633152959643108
+FP-Growth,MEANJZD__volatility=Low + Outcome=Major + R_VALUE__max=Extreme,3,727,0.010010051358310271
+FP-Growth,ABSNJZH__range=Extreme + Outcome=Major,2,810,0.011152877029204014
+FP-Growth,ABSNJZH__range=Extreme + MEANJZD__volatility=Low + Outcome=Major,3,806,0.011097801093257328
+FP-Growth,MEANJZD__volatility=Low + Outcome=Major,2,1155,0.015903176504605727
+FP-Growth,ABSNJZH__range=Extreme,1,3632,0.05000894983959134
+FP-Growth,ABSNJZH__range=Extreme + R_VALUE__max=Elevated,2,234,0.00322194225288116
+FP-Growth,ABSNJZH__range=Extreme + R_VALUE__max=Elevated + R_VALUE__min=Elevated,3,159,0.0021892684538807883
+FP-Growth,ABSNJZH__range=Extreme + MEANJZD__volatility=Low + R_VALUE__max=Elevated,3,212,0.0029190246051743842
+FP-Growth,ABSNJZH__range=Extreme + Outcome=Non-major + R_VALUE__max=Elevated,3,226,0.003111790380987787
+FP-Growth,ABSNJZH__range=Extreme + R_VALUE__min=Elevated,2,252,0.003469783964641249
+FP-Growth,ABSNJZH__range=Extreme + Outcome=Non-major + R_VALUE__min=Elevated,3,211,0.0029052556211877126
+FP-Growth,ABSNJZH__range=Extreme + MEANJZD__volatility=Low + R_VALUE__min=Elevated,3,228,0.00313932834896113
+FP-Growth,ABSNJZH__range=Extreme + Class=B,2,352,0.004846682363308412
+FP-Growth,ABSNJZH__range=Extreme + Class=B + R_VALUE__max=High,3,175,0.0024095721976675343
+FP-Growth,ABSNJZH__range=Extreme + Class=B + R_VALUE__min=High,3,184,0.0025334930535475786
+FP-Growth,ABSNJZH__range=Extreme + Class=B + MEANJZD__volatility=Low,3,352,0.004846682363308412
+FP-Growth,ABSNJZH__range=Extreme + Class=B + Outcome=Non-major,3,352,0.004846682363308412
+FP-Growth,ABSNJZH__range=Extreme + Class=FQ,2,656,0.009032453495256585
+FP-Growth,ABSNJZH__range=Extreme + Class=FQ + R_VALUE__max=Extreme,3,161,0.0022168064218541315
+FP-Growth,ABSNJZH__range=Extreme + Class=FQ + R_VALUE__max=High,3,425,0.00585181819433544
+FP-Growth,ABSNJZH__range=Extreme + Class=FQ + R_VALUE__min=High,3,443,0.006099659906095529
+FP-Growth,ABSNJZH__range=Extreme + Class=FQ + MEANJZD__volatility=Low,3,626,0.008619383975656437
+FP-Growth,ABSNJZH__range=Extreme + Class=FQ + Outcome=Non-major,3,656,0.009032453495256585
+FP-Growth,ABSNJZH__range=Extreme + R_VALUE__min=High,2,1467,0.020199099508447272
+FP-Growth,ABSNJZH__range=Extreme + Class=C + R_VALUE__min=High,3,682,0.009390447078910047
+FP-Growth,ABSNJZH__range=Extreme + Outcome=Non-major + R_VALUE__min=High,3,1309,0.018023600038553154
+FP-Growth,ABSNJZH__range=Extreme + R_VALUE__max=High + R_VALUE__min=High,3,1311,0.0180511380065265
+FP-Growth,ABSNJZH__range=Extreme + MEANJZD__volatility=Low + R_VALUE__min=High,3,1443,0.019868643892767154
+FP-Growth,ABSNJZH__range=Extreme + R_VALUE__max=High,2,1481,0.020391865284260676
+FP-Growth,ABSNJZH__range=Extreme + Class=C + R_VALUE__max=High,3,706,0.009720902694590167
+FP-Growth,ABSNJZH__range=Extreme + Outcome=Non-major + R_VALUE__max=High,3,1306,0.01798229308659314
+FP-Growth,ABSNJZH__range=Extreme + MEANJZD__volatility=Low + R_VALUE__max=High,3,1440,0.019827336940807138
+FP-Growth,ABSNJZH__range=Extreme + Class=C,2,1814,0.024976936951822324
+FP-Growth,ABSNJZH__range=Extreme + Class=C + R_VALUE__max=Extreme,3,1025,0.014113208586338414
+FP-Growth,ABSNJZH__range=Extreme + Class=C + MEANJZD__volatility=Low,3,1785,0.02457763641620885
+FP-Growth,ABSNJZH__range=Extreme + Class=C + Outcome=Non-major,3,1814,0.024976936951822324
+FP-Growth,ABSNJZH__range=Extreme + R_VALUE__max=Extreme,2,1917,0.026395142302449503
+FP-Growth,ABSNJZH__range=Extreme + Outcome=Non-major + R_VALUE__max=Extreme,3,1290,0.017761989342806393
+FP-Growth,ABSNJZH__range=Extreme + MEANJZD__volatility=Low + R_VALUE__max=Extreme,3,1917,0.026395142302449503
+FP-Growth,ABSNJZH__range=Extreme + Outcome=Non-major,2,2822,0.03885607281038732
+FP-Growth,ABSNJZH__range=Extreme + MEANJZD__volatility=Low + Outcome=Non-major,3,2763,0.03804370275517369
+FP-Growth,ABSNJZH__range=Extreme + MEANJZD__volatility=Low,2,3569,0.04914150384843102
+FP-Growth,MEANJZD__volatility=Extreme,1,3632,0.05000894983959134
+FP-Growth,MEANJZD__volatility=Extreme + R_VALUE__max=Elevated,2,175,0.0024095721976675343
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=Extreme + R_VALUE__max=Elevated,3,152,0.0020928855659740867
+FP-Growth,MEANJZD__volatility=Extreme + R_VALUE__max=Elevated + R_VALUE__min=Low,3,167,0.002299420325774161
+FP-Growth,Class=FQ + MEANJZD__volatility=Extreme + R_VALUE__max=Elevated,3,175,0.0024095721976675343
+FP-Growth,MEANJZD__volatility=Extreme + Outcome=Non-major + R_VALUE__max=Elevated,3,175,0.0024095721976675343
+FP-Growth,MEANJZD__volatility=Extreme + R_VALUE__max=Low,2,3457,0.047599377641923804
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=Extreme + R_VALUE__max=Low,3,3435,0.04729645999421703
+FP-Growth,Class=FQ + MEANJZD__volatility=Extreme + R_VALUE__max=Low,3,3453,0.047544301705977114
+FP-Growth,MEANJZD__volatility=Extreme + Outcome=Non-major + R_VALUE__max=Low,3,3457,0.047599377641923804
+FP-Growth,MEANJZD__volatility=Extreme + R_VALUE__max=Low + R_VALUE__min=Low,3,3457,0.047599377641923804
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=Extreme,2,3587,0.04938934556019112
+FP-Growth,ABSNJZH__range=Low + Class=FQ + MEANJZD__volatility=Extreme,3,3583,0.04933426962424443
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=Extreme + R_VALUE__min=Low,3,3583,0.04933426962424443
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=Extreme + Outcome=Non-major,3,3587,0.04938934556019112
+FP-Growth,MEANJZD__volatility=Extreme + R_VALUE__min=Low,2,3624,0.049898797967697965
+FP-Growth,Class=FQ + MEANJZD__volatility=Extreme + R_VALUE__min=Low,3,3620,0.049843722031751275
+FP-Growth,MEANJZD__volatility=Extreme + Outcome=Non-major + R_VALUE__min=Low,3,3624,0.049898797967697965
+FP-Growth,Class=FQ + MEANJZD__volatility=Extreme,2,3628,0.04995387390364465
+FP-Growth,Class=FQ + MEANJZD__volatility=Extreme + Outcome=Non-major,3,3628,0.04995387390364465
+FP-Growth,MEANJZD__volatility=Extreme + Outcome=Non-major,2,3632,0.05000894983959134
+FP-Growth,R_VALUE__min=Extreme,1,3632,0.05000894983959134
+FP-Growth,ABSNJZH__range=Elevated + R_VALUE__min=Extreme,2,177,0.0024371101656408775
+FP-Growth,ABSNJZH__range=Elevated + MEANJZD__volatility=Low + R_VALUE__min=Extreme,3,177,0.0024371101656408775
+FP-Growth,ABSNJZH__range=Elevated + Outcome=Non-major + R_VALUE__min=Extreme,3,177,0.0024371101656408775
+FP-Growth,R_VALUE__max=High + R_VALUE__min=Extreme,2,318,0.0043785369077615766
+FP-Growth,ABSNJZH__range=High + R_VALUE__max=High + R_VALUE__min=Extreme,3,202,0.002781334765307668
+FP-Growth,Outcome=Non-major + R_VALUE__max=High + R_VALUE__min=Extreme,3,296,0.0040756192600548006
+FP-Growth,MEANJZD__volatility=Low + R_VALUE__max=High + R_VALUE__min=Extreme,3,318,0.0043785369077615766
+FP-Growth,Class=B + R_VALUE__min=Extreme,2,394,0.00542497969074862
+FP-Growth,ABSNJZH__range=High + Class=B + R_VALUE__min=Extreme,3,260,0.003579935836534622
+FP-Growth,Class=B + R_VALUE__max=Extreme + R_VALUE__min=Extreme,3,336,0.004626378619521665
+FP-Growth,Class=B + MEANJZD__volatility=Low + R_VALUE__min=Extreme,3,394,0.00542497969074862
+FP-Growth,Class=B + Outcome=Non-major + R_VALUE__min=Extreme,3,394,0.00542497969074862
+FP-Growth,Class=FQ + R_VALUE__min=Extreme,2,763,0.010505734781830449
+FP-Growth,ABSNJZH__range=Extreme + Class=FQ + R_VALUE__min=Extreme,3,156,0.002147961501920773
+FP-Growth,ABSNJZH__range=High + Class=FQ + R_VALUE__min=Extreme,3,500,0.006884491993335812
+FP-Growth,Class=FQ + R_VALUE__max=Extreme + R_VALUE__min=Extreme,3,635,0.00874330483153648
+FP-Growth,Class=FQ + MEANJZD__volatility=Low + R_VALUE__min=Extreme,3,763,0.010505734781830449
+FP-Growth,Class=FQ + Outcome=Non-major + R_VALUE__min=Extreme,3,763,0.010505734781830449
+FP-Growth,ABSNJZH__range=High + R_VALUE__min=Extreme,2,1600,0.022030374378674597
+FP-Growth,ABSNJZH__range=High + Class=C + R_VALUE__min=Extreme,3,747,0.010285431038043703
+FP-Growth,ABSNJZH__range=High + R_VALUE__max=Extreme + R_VALUE__min=Extreme,3,1398,0.01924903961336693
+FP-Growth,ABSNJZH__range=High + Outcome=Non-major + R_VALUE__min=Extreme,3,1507,0.020749858867914136
+FP-Growth,ABSNJZH__range=High + MEANJZD__volatility=Low + R_VALUE__min=Extreme,3,1600,0.022030374378674597
+FP-Growth,Class=C + R_VALUE__min=Extreme,2,1771,0.024384870640395444
+FP-Growth,ABSNJZH__range=Extreme + Class=C + R_VALUE__min=Extreme,3,989,0.013617525162818236
+FP-Growth,Class=C + R_VALUE__max=Extreme + R_VALUE__min=Extreme,3,1661,0.022870282401861567
+FP-Growth,Class=C + MEANJZD__volatility=Low + R_VALUE__min=Extreme,3,1771,0.024384870640395444
+FP-Growth,Class=C + Outcome=Non-major + R_VALUE__min=Extreme,3,1771,0.024384870640395444
+FP-Growth,ABSNJZH__range=Extreme + R_VALUE__min=Extreme,2,1854,0.02552769631128919
+FP-Growth,ABSNJZH__range=Extreme + Outcome=Non-major + R_VALUE__min=Extreme,3,1243,0.017114847095432827
+FP-Growth,ABSNJZH__range=Extreme + R_VALUE__max=Extreme + R_VALUE__min=Extreme,3,1790,0.024646481336142206
+FP-Growth,ABSNJZH__range=Extreme + MEANJZD__volatility=Low + R_VALUE__min=Extreme,3,1854,0.02552769631128919
+FP-Growth,Outcome=Non-major + R_VALUE__min=Extreme,2,2928,0.04031558511297451
+FP-Growth,Outcome=Non-major + R_VALUE__max=Extreme + R_VALUE__min=Extreme,3,2632,0.03623996585291971
+FP-Growth,MEANJZD__volatility=Low + Outcome=Non-major + R_VALUE__min=Extreme,3,2928,0.04031558511297451
+FP-Growth,R_VALUE__max=Extreme + R_VALUE__min=Extreme,2,3314,0.04563041293182976
+FP-Growth,MEANJZD__volatility=Low + R_VALUE__max=Extreme + R_VALUE__min=Extreme,3,3314,0.04563041293182976
+FP-Growth,MEANJZD__volatility=Low + R_VALUE__min=Extreme,2,3632,0.05000894983959134
+FP-Growth,R_VALUE__max=Extreme,1,3635,0.050050256791551354
+FP-Growth,R_VALUE__max=Extreme + R_VALUE__min=High,2,321,0.004419843859721591
+FP-Growth,Class=C + R_VALUE__max=Extreme + R_VALUE__min=High,3,152,0.0020928855659740867
+FP-Growth,ABSNJZH__range=High + R_VALUE__max=Extreme + R_VALUE__min=High,3,175,0.0024095721976675343
+FP-Growth,Outcome=Non-major + R_VALUE__max=Extreme + R_VALUE__min=High,3,276,0.003800239580321368
+FP-Growth,MEANJZD__volatility=Low + R_VALUE__max=Extreme + R_VALUE__min=High,3,321,0.004419843859721591
+FP-Growth,Class=B + R_VALUE__max=Extreme,2,394,0.00542497969074862
+FP-Growth,ABSNJZH__range=High + Class=B + R_VALUE__max=Extreme,3,277,0.0038140085643080398
+FP-Growth,Class=B + MEANJZD__volatility=Low + R_VALUE__max=Extreme,3,394,0.00542497969074862
+FP-Growth,Class=B + Outcome=Non-major + R_VALUE__max=Extreme,3,394,0.00542497969074862
+FP-Growth,Class=FQ + R_VALUE__max=Extreme,2,701,0.009652057774656808
+FP-Growth,ABSNJZH__range=High + Class=FQ + R_VALUE__max=Extreme,3,445,0.006127197874068873
+FP-Growth,Class=FQ + MEANJZD__volatility=Low + R_VALUE__max=Extreme,3,701,0.009652057774656808
+FP-Growth,Class=FQ + Outcome=Non-major + R_VALUE__max=Extreme,3,701,0.009652057774656808
+FP-Growth,ABSNJZH__range=High + R_VALUE__max=Extreme,2,1573,0.021658611811034463
+FP-Growth,ABSNJZH__range=High + Class=C + R_VALUE__max=Extreme,3,751,0.01034050697399039
+FP-Growth,ABSNJZH__range=High + Outcome=Non-major + R_VALUE__max=Extreme,3,1473,0.0202817134123673
+FP-Growth,ABSNJZH__range=High + MEANJZD__volatility=Low + R_VALUE__max=Extreme,3,1573,0.021658611811034463
+FP-Growth,Class=C + R_VALUE__max=Extreme,2,1813,0.024963167967835653
+FP-Growth,Class=C + MEANJZD__volatility=Low + R_VALUE__max=Extreme,3,1813,0.024963167967835653
+FP-Growth,Class=C + Outcome=Non-major + R_VALUE__max=Extreme,3,1813,0.024963167967835653
+FP-Growth,Outcome=Non-major + R_VALUE__max=Extreme,2,2908,0.040040205433241084
+FP-Growth,MEANJZD__volatility=Low + Outcome=Non-major + R_VALUE__max=Extreme,3,2908,0.040040205433241084
+FP-Growth,MEANJZD__volatility=Low + R_VALUE__max=Extreme,2,3635,0.050050256791551354
+FP-Growth,Class=B,1,5677,0.07816652209233481
+FP-Growth,Class=B + R_VALUE__max=Low,2,267,0.0036763187244413234
+FP-Growth,ABSNJZH__range=Low + Class=B + R_VALUE__max=Low,3,150,0.0020653475980007435
+FP-Growth,Class=B + Outcome=Non-major + R_VALUE__max=Low,3,267,0.0036763187244413234
+FP-Growth,Class=B + R_VALUE__max=Low + R_VALUE__min=Low,3,267,0.0036763187244413234
+FP-Growth,ABSNJZH__range=Low + Class=B,2,468,0.00644388450576232
+FP-Growth,ABSNJZH__range=Low + Class=B + R_VALUE__max=Elevated,3,255,0.003511090916601264
+FP-Growth,ABSNJZH__range=Low + Class=B + MEANJZD__volatility=Elevated,3,266,0.0036625497404546518
+FP-Growth,ABSNJZH__range=Low + Class=B + R_VALUE__min=Low,3,366,0.005039448139121814
+FP-Growth,ABSNJZH__range=Low + Class=B + Outcome=Non-major,3,468,0.00644388450576232
+FP-Growth,Class=B + MEANJZD__volatility=Elevated,2,840,0.011565946548804164
+FP-Growth,Class=B + MEANJZD__volatility=Elevated + R_VALUE__min=Elevated,3,200,0.0027537967973343246
+FP-Growth,ABSNJZH__range=Elevated + Class=B + MEANJZD__volatility=Elevated,3,429,0.0059068941302821264
+FP-Growth,Class=B + MEANJZD__volatility=Elevated + R_VALUE__min=Low,3,626,0.008619383975656437
+FP-Growth,Class=B + MEANJZD__volatility=Elevated + R_VALUE__max=Elevated,3,667,0.009183912319109973
+FP-Growth,Class=B + MEANJZD__volatility=Elevated + Outcome=Non-major,3,840,0.011565946548804164
+FP-Growth,Class=B + R_VALUE__min=Elevated,2,1600,0.022030374378674597
+FP-Growth,Class=B + R_VALUE__max=High + R_VALUE__min=Elevated,3,258,0.003552397868561279
+FP-Growth,ABSNJZH__range=High + Class=B + R_VALUE__min=Elevated,3,749,0.010312969006017046
+FP-Growth,ABSNJZH__range=Elevated + Class=B + R_VALUE__min=Elevated,3,765,0.010533272749803792
+FP-Growth,Class=B + R_VALUE__max=Elevated + R_VALUE__min=Elevated,3,1342,0.01847797651011332
+FP-Growth,Class=B + MEANJZD__volatility=Low + R_VALUE__min=Elevated,3,1390,0.019138887741473556
+FP-Growth,Class=B + Outcome=Non-major + R_VALUE__min=Elevated,3,1600,0.022030374378674597
+FP-Growth,Class=B + R_VALUE__min=Low,2,1668,0.02296666528976827
+FP-Growth,ABSNJZH__range=High + Class=B + R_VALUE__min=Low,3,278,0.0038277775482947114
+FP-Growth,Class=B + MEANJZD__volatility=Low + R_VALUE__min=Low,3,913,0.012571082379831192
+FP-Growth,ABSNJZH__range=Elevated + Class=B + R_VALUE__min=Low,3,999,0.013755215002684952
+FP-Growth,Class=B + R_VALUE__max=Elevated + R_VALUE__min=Low,3,1390,0.019138887741473556
+FP-Growth,Class=B + Outcome=Non-major + R_VALUE__min=Low,3,1668,0.02296666528976827
+FP-Growth,Class=B + R_VALUE__min=High,2,2015,0.02774450273314332
+FP-Growth,ABSNJZH__range=Elevated + Class=B + R_VALUE__min=High,3,651,0.008963608575323226
+FP-Growth,ABSNJZH__range=High + Class=B + R_VALUE__min=High,3,1119,0.015407493081085548
+FP-Growth,Class=B + R_VALUE__max=High + R_VALUE__min=High,3,1841,0.025348699519462458
+FP-Growth,Class=B + MEANJZD__volatility=Low + R_VALUE__min=High,3,2001,0.027551736957329917
+FP-Growth,Class=B + Outcome=Non-major + R_VALUE__min=High,3,2015,0.02774450273314332
+FP-Growth,Class=B + R_VALUE__max=High,2,2168,0.029851157283104078
+FP-Growth,ABSNJZH__range=Elevated + Class=B + R_VALUE__max=High,3,720,0.009913668470403569
+FP-Growth,ABSNJZH__range=High + Class=B + R_VALUE__max=High,3,1210,0.016660470623872665
+FP-Growth,Class=B + MEANJZD__volatility=Low + R_VALUE__max=High,3,2121,0.029204015035730512
+FP-Growth,Class=B + Outcome=Non-major + R_VALUE__max=High,3,2168,0.029851157283104078
+FP-Growth,ABSNJZH__range=High + Class=B,2,2406,0.03312817547193193
+FP-Growth,ABSNJZH__range=High + Class=B + R_VALUE__max=Elevated,3,909,0.012516006443884505
+FP-Growth,ABSNJZH__range=High + Class=B + MEANJZD__volatility=Low,3,2261,0.03113167279386454
+FP-Growth,ABSNJZH__range=High + Class=B + Outcome=Non-major,3,2406,0.03312817547193193
+FP-Growth,ABSNJZH__range=Elevated + Class=B,2,2451,0.03374777975133215
+FP-Growth,ABSNJZH__range=Elevated + Class=B + R_VALUE__max=Elevated,3,1611,0.022181833202527985
+FP-Growth,ABSNJZH__range=Elevated + Class=B + MEANJZD__volatility=Low,3,1954,0.02690459470995635
+FP-Growth,ABSNJZH__range=Elevated + Class=B + Outcome=Non-major,3,2451,0.03374777975133215
+FP-Growth,Class=B + R_VALUE__max=Elevated,2,2848,0.039214066394040785
+FP-Growth,Class=B + MEANJZD__volatility=Low + R_VALUE__max=Elevated,3,2081,0.028653255676263648
+FP-Growth,Class=B + Outcome=Non-major + R_VALUE__max=Elevated,3,2848,0.039214066394040785
+FP-Growth,Class=B + MEANJZD__volatility=Low,2,4698,0.06468668676938329
+FP-Growth,Class=B + MEANJZD__volatility=Low + Outcome=Non-major,3,4698,0.06468668676938329
+FP-Growth,Class=B + Outcome=Non-major,2,5677,0.07816652209233481
+FP-Growth,Class=C,1,6326,0.08710259269968469
+FP-Growth,Class=C + R_VALUE__max=Low,2,151,0.002079116581987415
+FP-Growth,Class=C + Outcome=Non-major + R_VALUE__max=Low,3,151,0.002079116581987415
+FP-Growth,Class=C + R_VALUE__max=Low + R_VALUE__min=Low,3,151,0.002079116581987415
+FP-Growth,Class=C + MEANJZD__volatility=Elevated,2,343,0.0047227615074283665
+FP-Growth,ABSNJZH__range=Elevated + Class=C + MEANJZD__volatility=Elevated,3,178,0.002450879149627549
+FP-Growth,Class=C + MEANJZD__volatility=Elevated + R_VALUE__min=Low,3,203,0.0027951037492943394
+FP-Growth,Class=C + MEANJZD__volatility=Elevated + R_VALUE__max=Elevated,3,248,0.0034147080286945626
+FP-Growth,Class=C + MEANJZD__volatility=Elevated + Outcome=Non-major,3,343,0.0047227615074283665
+FP-Growth,Class=C + R_VALUE__min=Low,2,757,0.010423120877910419
+FP-Growth,ABSNJZH__range=High + Class=C + R_VALUE__min=Low,3,156,0.002147961501920773
+FP-Growth,ABSNJZH__range=Elevated + Class=C + R_VALUE__min=Low,3,478,0.006581574345629036
+FP-Growth,Class=C + MEANJZD__volatility=Low + R_VALUE__min=Low,3,533,0.007338868464895975
+FP-Growth,Class=C + R_VALUE__max=Elevated + R_VALUE__min=Low,3,582,0.008013548680242885
+FP-Growth,Class=C + Outcome=Non-major + R_VALUE__min=Low,3,757,0.010423120877910419
+FP-Growth,Class=C + R_VALUE__min=Elevated,2,1081,0.014884271689592025
+FP-Growth,Class=C + R_VALUE__max=High + R_VALUE__min=Elevated,3,223,0.0030704834290277722
+FP-Growth,ABSNJZH__range=Elevated + Class=C + R_VALUE__min=Elevated,3,381,0.005245982898921889
+FP-Growth,ABSNJZH__range=High + Class=C + R_VALUE__min=Elevated,3,581,0.007999779696256213
+FP-Growth,Class=C + R_VALUE__max=Elevated + R_VALUE__min=Elevated,3,858,0.011813788260564253
+FP-Growth,Class=C + MEANJZD__volatility=Low + R_VALUE__min=Elevated,3,986,0.01357621821085822
+FP-Growth,Class=C + Outcome=Non-major + R_VALUE__min=Elevated,3,1081,0.014884271689592025
+FP-Growth,ABSNJZH__range=Elevated + Class=C,2,1313,0.01807867597449984
+FP-Growth,ABSNJZH__range=Elevated + Class=C + R_VALUE__max=High,3,401,0.005521362578655321
+FP-Growth,ABSNJZH__range=Elevated + Class=C + R_VALUE__min=High,3,419,0.0057692042904154105
+FP-Growth,ABSNJZH__range=Elevated + Class=C + R_VALUE__max=Elevated,3,796,0.010960111253390612
+FP-Growth,ABSNJZH__range=Elevated + Class=C + MEANJZD__volatility=Low,3,1128,0.015531413936965591
+FP-Growth,ABSNJZH__range=Elevated + Class=C + Outcome=Non-major,3,1313,0.01807867597449984
+FP-Growth,Class=C + R_VALUE__max=Elevated,2,1557,0.021438308067247717
+FP-Growth,ABSNJZH__range=High + Class=C + R_VALUE__max=Elevated,3,647,0.00890853263937654
+FP-Growth,Class=C + MEANJZD__volatility=Low + R_VALUE__max=Elevated,3,1301,0.01791344816665978
+FP-Growth,Class=C + Outcome=Non-major + R_VALUE__max=Elevated,3,1557,0.021438308067247717
+FP-Growth,Class=C + R_VALUE__min=High,2,2717,0.0374103294917868
+FP-Growth,ABSNJZH__range=High + Class=C + R_VALUE__min=High,3,1614,0.022223140154488
+FP-Growth,Class=C + R_VALUE__max=High + R_VALUE__min=High,3,2448,0.03370647279937213
+FP-Growth,Class=C + MEANJZD__volatility=Low + R_VALUE__min=High,3,2670,0.036763187244413235
+FP-Growth,Class=C + Outcome=Non-major + R_VALUE__min=High,3,2717,0.0374103294917868
+FP-Growth,Class=C + R_VALUE__max=High,2,2805,0.038622000082613905
+FP-Growth,ABSNJZH__range=High + Class=C + R_VALUE__max=High,3,1696,0.023352196841395074
+FP-Growth,Class=C + MEANJZD__volatility=Low + R_VALUE__max=High,3,2736,0.03767194018753356
+FP-Growth,Class=C + Outcome=Non-major + R_VALUE__max=High,3,2805,0.038622000082613905
+FP-Growth,ABSNJZH__range=High + Class=C,2,3098,0.04265631239070869
+FP-Growth,ABSNJZH__range=High + Class=C + MEANJZD__volatility=Low,3,2998,0.041279413992041526
+FP-Growth,ABSNJZH__range=High + Class=C + Outcome=Non-major,3,3098,0.04265631239070869
+FP-Growth,Class=C + MEANJZD__volatility=Low,2,5960,0.08206314456056288
+FP-Growth,Class=C + MEANJZD__volatility=Low + Outcome=Non-major,3,5960,0.08206314456056288
+FP-Growth,Class=C + Outcome=Non-major,2,6326,0.08710259269968469
+FP-Growth,R_VALUE__min=Elevated,1,8190,0.1127679788508406
+FP-Growth,ABSNJZH__range=Low + R_VALUE__min=Elevated,2,631,0.008688228895589794
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=Low + R_VALUE__min=Elevated,3,440,0.006058352954135514
+FP-Growth,ABSNJZH__range=Low + Class=FQ + R_VALUE__min=Elevated,3,590,0.008123700552136258
+FP-Growth,ABSNJZH__range=Low + R_VALUE__max=Elevated + R_VALUE__min=Elevated,3,607,0.008357773279909676
+FP-Growth,ABSNJZH__range=Low + Outcome=Non-major + R_VALUE__min=Elevated,3,631,0.008688228895589794
+FP-Growth,R_VALUE__max=High + R_VALUE__min=Elevated,2,1024,0.014099439602351743
+FP-Growth,ABSNJZH__range=Elevated + R_VALUE__max=High + R_VALUE__min=Elevated,3,399,0.005493824610681978
+FP-Growth,Class=FQ + R_VALUE__max=High + R_VALUE__min=Elevated,3,496,0.006829416057389125
+FP-Growth,ABSNJZH__range=High + R_VALUE__max=High + R_VALUE__min=Elevated,3,510,0.007022181833202528
+FP-Growth,MEANJZD__volatility=Low + R_VALUE__max=High + R_VALUE__min=Elevated,3,949,0.01306676580335137
+FP-Growth,Outcome=Non-major + R_VALUE__max=High + R_VALUE__min=Elevated,3,977,0.013452297354978176
+FP-Growth,MEANJZD__volatility=Elevated + R_VALUE__min=Elevated,2,1082,0.014898040673578696
+FP-Growth,ABSNJZH__range=High + MEANJZD__volatility=Elevated + R_VALUE__min=Elevated,3,318,0.0043785369077615766
+FP-Growth,ABSNJZH__range=Elevated + MEANJZD__volatility=Elevated + R_VALUE__min=Elevated,3,597,0.00822008344004296
+FP-Growth,Class=FQ + MEANJZD__volatility=Elevated + R_VALUE__min=Elevated,3,783,0.01078111446156388
+FP-Growth,MEANJZD__volatility=Elevated + R_VALUE__max=Elevated + R_VALUE__min=Elevated,3,1010,0.013906673826538339
+FP-Growth,MEANJZD__volatility=Elevated + Outcome=Non-major + R_VALUE__min=Elevated,3,1076,0.014815426769658666
+FP-Growth,ABSNJZH__range=High + R_VALUE__min=Elevated,2,2892,0.03981990168945433
+FP-Growth,ABSNJZH__range=High + Class=FQ + R_VALUE__min=Elevated,3,1547,0.021300618227381003
+FP-Growth,ABSNJZH__range=High + R_VALUE__max=Elevated + R_VALUE__min=Elevated,3,2382,0.03279771985625181
+FP-Growth,ABSNJZH__range=High + MEANJZD__volatility=Low + R_VALUE__min=Elevated,3,2567,0.03534498189378606
+FP-Growth,ABSNJZH__range=High + Outcome=Non-major + R_VALUE__min=Elevated,3,2877,0.03961336692965426
+FP-Growth,ABSNJZH__range=Elevated + R_VALUE__min=Elevated,2,4415,0.06079006430115522
+FP-Growth,ABSNJZH__range=Elevated + Class=FQ + R_VALUE__min=Elevated,3,3263,0.04492819474850951
+FP-Growth,ABSNJZH__range=Elevated + MEANJZD__volatility=Low + R_VALUE__min=Elevated,3,3782,0.05207429743759208
+FP-Growth,ABSNJZH__range=Elevated + R_VALUE__max=Elevated + R_VALUE__min=Elevated,3,4011,0.05522739477053988
+FP-Growth,ABSNJZH__range=Elevated + Outcome=Non-major + R_VALUE__min=Elevated,3,4409,0.060707450397235185
+FP-Growth,Class=FQ + R_VALUE__min=Elevated,2,5447,0.07499965577540034
+FP-Growth,Class=FQ + MEANJZD__volatility=Low + R_VALUE__min=Elevated,3,4586,0.06314456056287607
+FP-Growth,Class=FQ + R_VALUE__max=Elevated + R_VALUE__min=Elevated,3,4944,0.0680738568301045
+FP-Growth,Class=FQ + Outcome=Non-major + R_VALUE__min=Elevated,3,5447,0.07499965577540034
+FP-Growth,MEANJZD__volatility=Low + R_VALUE__min=Elevated,2,7017,0.09661696063447478
+FP-Growth,MEANJZD__volatility=Low + R_VALUE__max=Elevated + R_VALUE__min=Elevated,3,6063,0.08348134991119005
+FP-Growth,MEANJZD__volatility=Low + Outcome=Non-major + R_VALUE__min=Elevated,3,6962,0.09585966651520784
+FP-Growth,R_VALUE__max=Elevated + R_VALUE__min=Elevated,2,7159,0.09857215636058216
+FP-Growth,Outcome=Non-major + R_VALUE__max=Elevated + R_VALUE__min=Elevated,3,7144,0.09836562160078208
+FP-Growth,Outcome=Non-major + R_VALUE__min=Elevated,2,8128,0.11191430184366695
+FP-Growth,R_VALUE__max=High,1,10891,0.14995800459884065
+FP-Growth,MEANJZD__volatility=Elevated + R_VALUE__max=High,2,207,0.0028501796852410262
+FP-Growth,MEANJZD__volatility=Elevated + Outcome=Non-major + R_VALUE__max=High,3,201,0.0027675657813209962
+FP-Growth,ABSNJZH__range=Low + R_VALUE__max=High,2,308,0.00424084706789486
+FP-Growth,ABSNJZH__range=Low + Class=FQ + R_VALUE__max=High,3,243,0.0033458631087612046
+FP-Growth,ABSNJZH__range=Low + R_VALUE__max=High + R_VALUE__min=High,3,286,0.003937929420188085
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=Low + R_VALUE__max=High,3,307,0.004227078083908188
+FP-Growth,ABSNJZH__range=Low + Outcome=Non-major + R_VALUE__max=High,3,308,0.00424084706789486
+FP-Growth,ABSNJZH__range=Elevated + R_VALUE__max=High,2,3666,0.05047709529513817
+FP-Growth,ABSNJZH__range=Elevated + Class=FQ + R_VALUE__max=High,3,2514,0.03461522574249246
+FP-Growth,ABSNJZH__range=Elevated + R_VALUE__max=High + R_VALUE__min=High,3,3198,0.04403321078937585
+FP-Growth,ABSNJZH__range=Elevated + MEANJZD__volatility=Low + R_VALUE__max=High,3,3609,0.04969226320789789
+FP-Growth,ABSNJZH__range=Elevated + Outcome=Non-major + R_VALUE__max=High,3,3635,0.050050256791551354
+FP-Growth,ABSNJZH__range=High + R_VALUE__max=High,2,5436,0.07484819695154694
+FP-Growth,ABSNJZH__range=High + Class=FQ + R_VALUE__max=High,3,2343,0.03226072948077161
+FP-Growth,ABSNJZH__range=High + R_VALUE__max=High + R_VALUE__min=High,3,4700,0.06471422473735663
+FP-Growth,ABSNJZH__range=High + Outcome=Non-major + R_VALUE__max=High,3,5249,0.07227339694603935
+FP-Growth,ABSNJZH__range=High + MEANJZD__volatility=Low + R_VALUE__max=High,3,5325,0.07331983972902639
+FP-Growth,Class=FQ + R_VALUE__max=High,2,5525,0.07607363652636072
+FP-Growth,Class=FQ + R_VALUE__max=High + R_VALUE__min=High,3,4882,0.06722017982293087
+FP-Growth,Class=FQ + MEANJZD__volatility=Low + R_VALUE__max=High,3,5438,0.07487573491952029
+FP-Growth,Class=FQ + Outcome=Non-major + R_VALUE__max=High,3,5525,0.07607363652636072
+FP-Growth,R_VALUE__max=High + R_VALUE__min=High,2,9495,0.13073650295344708
+FP-Growth,Outcome=Non-major + R_VALUE__max=High + R_VALUE__min=High,3,9171,0.12627535214176547
+FP-Growth,MEANJZD__volatility=Low + R_VALUE__max=High + R_VALUE__min=High,3,9381,0.1291668387789665
+FP-Growth,Outcome=Non-major + R_VALUE__max=High,2,10498,0.1445467938920787
+FP-Growth,MEANJZD__volatility=Low + Outcome=Non-major + R_VALUE__max=High,3,10295,0.14175169014278435
+FP-Growth,MEANJZD__volatility=Low + R_VALUE__max=High,2,10681,0.1470665179616396
+FP-Growth,ABSNJZH__range=High,1,10894,0.14999931155080068
+FP-Growth,ABSNJZH__range=High + MEANJZD__volatility=Elevated,2,640,0.00881214975146984
+FP-Growth,ABSNJZH__range=High + MEANJZD__volatility=Elevated + R_VALUE__min=Low,3,249,0.003428477012681234
+FP-Growth,ABSNJZH__range=High + Class=FQ + MEANJZD__volatility=Elevated,3,394,0.00542497969074862
+FP-Growth,ABSNJZH__range=High + MEANJZD__volatility=Elevated + R_VALUE__max=Elevated,3,531,0.007311330496922632
+FP-Growth,ABSNJZH__range=High + MEANJZD__volatility=Elevated + Outcome=Non-major,3,638,0.008784611783496496
+FP-Growth,ABSNJZH__range=High + R_VALUE__min=Low,2,1246,0.017156154047392843
+FP-Growth,ABSNJZH__range=High + Class=FQ + R_VALUE__min=Low,3,810,0.011152877029204014
+FP-Growth,ABSNJZH__range=High + MEANJZD__volatility=Low + R_VALUE__min=Low,3,984,0.013548680242884878
+FP-Growth,ABSNJZH__range=High + R_VALUE__max=Elevated + R_VALUE__min=Low,3,1187,0.016343783992179218
+FP-Growth,ABSNJZH__range=High + Outcome=Non-major + R_VALUE__min=Low,3,1244,0.017128616079419498
+FP-Growth,ABSNJZH__range=High + R_VALUE__max=Elevated,2,3850,0.05301058834868575
+FP-Growth,ABSNJZH__range=High + R_VALUE__max=Elevated + R_VALUE__min=High,3,281,0.003869084500254726
+FP-Growth,ABSNJZH__range=High + Class=FQ + R_VALUE__max=Elevated,3,2282,0.031420821457584645
+FP-Growth,ABSNJZH__range=High + MEANJZD__volatility=Low + R_VALUE__max=Elevated,3,3302,0.0454651851239897
+FP-Growth,ABSNJZH__range=High + Outcome=Non-major + R_VALUE__max=Elevated,3,3838,0.05284536054084569
+FP-Growth,ABSNJZH__range=High + Class=FQ,2,5091,0.07009789747614524
+FP-Growth,ABSNJZH__range=High + Class=FQ + R_VALUE__min=High,3,2234,0.030759910226224405
+FP-Growth,ABSNJZH__range=High + Class=FQ + MEANJZD__volatility=Low,3,4679,0.06442507607363653
+FP-Growth,ABSNJZH__range=High + Class=FQ + Outcome=Non-major,3,5091,0.07009789747614524
+FP-Growth,ABSNJZH__range=High + R_VALUE__min=High,2,5156,0.07099288143527889
+FP-Growth,ABSNJZH__range=High + Outcome=Non-major + R_VALUE__min=High,3,4967,0.06839054346179796
+FP-Growth,ABSNJZH__range=High + MEANJZD__volatility=Low + R_VALUE__min=High,3,5083,0.06998774560425186
+FP-Growth,ABSNJZH__range=High + MEANJZD__volatility=Low,2,10234,0.1409117821195974
+FP-Growth,ABSNJZH__range=High + MEANJZD__volatility=Low + Outcome=Non-major,3,9938,0.1368361628595426
+FP-Growth,ABSNJZH__range=High + Outcome=Non-major,2,10595,0.14588238533878586
+FP-Growth,MEANJZD__volatility=High,1,10894,0.14999931155080068
+FP-Growth,ABSNJZH__range=Elevated + MEANJZD__volatility=High,2,550,0.007572941192669393
+FP-Growth,ABSNJZH__range=Elevated + MEANJZD__volatility=High + R_VALUE__max=Low,3,197,0.00271248984537431
+FP-Growth,ABSNJZH__range=Elevated + MEANJZD__volatility=High + R_VALUE__max=Elevated,3,353,0.004860451347295083
+FP-Growth,ABSNJZH__range=Elevated + Class=FQ + MEANJZD__volatility=High,3,475,0.006540267393669021
+FP-Growth,ABSNJZH__range=Elevated + MEANJZD__volatility=High + R_VALUE__min=Low,3,518,0.007132333705095901
+FP-Growth,ABSNJZH__range=Elevated + MEANJZD__volatility=High + Outcome=Non-major,3,550,0.007572941192669393
+FP-Growth,MEANJZD__volatility=High + R_VALUE__max=Elevated,2,958,0.013190686659231416
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=High + R_VALUE__max=Elevated,3,588,0.008096162584162915
+FP-Growth,Class=FQ + MEANJZD__volatility=High + R_VALUE__max=Elevated,3,850,0.01170363638867088
+FP-Growth,MEANJZD__volatility=High + R_VALUE__max=Elevated + R_VALUE__min=Low,3,880,0.012116705908271028
+FP-Growth,MEANJZD__volatility=High + Outcome=Non-major + R_VALUE__max=Elevated,3,958,0.013190686659231416
+FP-Growth,MEANJZD__volatility=High + R_VALUE__max=Low,2,9933,0.13676731793960922
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=High + R_VALUE__max=Low,3,9735,0.13404105911024825
+FP-Growth,Class=FQ + MEANJZD__volatility=High + R_VALUE__max=Low,3,9884,0.13609263772426233
+FP-Growth,MEANJZD__volatility=High + R_VALUE__max=Low + R_VALUE__min=Low,3,9931,0.1367397799716359
+FP-Growth,MEANJZD__volatility=High + Outcome=Non-major + R_VALUE__max=Low,3,9933,0.13676731793960922
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=High,2,10323,0.14213722169441118
+FP-Growth,ABSNJZH__range=Low + Class=FQ + MEANJZD__volatility=High,3,10241,0.1410081650075041
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=High + R_VALUE__min=Low,3,10280,0.1415451553829843
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=High + Outcome=Non-major,3,10323,0.14213722169441118
+FP-Growth,Class=FQ + MEANJZD__volatility=High,2,10735,0.1478100430969199
+FP-Growth,Class=FQ + MEANJZD__volatility=High + R_VALUE__min=Low,3,10665,0.14684621421785288
+FP-Growth,Class=FQ + MEANJZD__volatility=High + Outcome=Non-major,3,10735,0.1478100430969199
+FP-Growth,MEANJZD__volatility=High + R_VALUE__min=Low,2,10811,0.1488564858799069
+FP-Growth,MEANJZD__volatility=High + Outcome=Non-major + R_VALUE__min=Low,3,10811,0.1488564858799069
+FP-Growth,MEANJZD__volatility=High + Outcome=Non-major,2,10893,0.14998554256681398
+FP-Growth,R_VALUE__min=High,1,10895,0.15001308053478735
+FP-Growth,ABSNJZH__range=Low + R_VALUE__min=High,2,378,0.005204675946961873
+FP-Growth,ABSNJZH__range=Low + Class=FQ + R_VALUE__min=High,3,315,0.004337229955801562
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=Low + R_VALUE__min=High,3,374,0.005149600011015187
+FP-Growth,ABSNJZH__range=Low + Outcome=Non-major + R_VALUE__min=High,3,378,0.005204675946961873
+FP-Growth,R_VALUE__max=Elevated + R_VALUE__min=High,2,1079,0.014856733721618682
+FP-Growth,ABSNJZH__range=Elevated + R_VALUE__max=Elevated + R_VALUE__min=High,3,677,0.00932160215897669
+FP-Growth,Class=FQ + R_VALUE__max=Elevated + R_VALUE__min=High,3,824,0.011345642805017419
+FP-Growth,MEANJZD__volatility=Low + R_VALUE__max=Elevated + R_VALUE__min=High,3,1054,0.014512509121951891
+FP-Growth,Outcome=Non-major + R_VALUE__max=Elevated + R_VALUE__min=High,3,1057,0.014553816073911907
+FP-Growth,ABSNJZH__range=Elevated + R_VALUE__min=High,2,3894,0.053616423644099305
+FP-Growth,ABSNJZH__range=Elevated + Class=FQ + R_VALUE__min=High,3,2780,0.03827777548294711
+FP-Growth,ABSNJZH__range=Elevated + Outcome=Non-major + R_VALUE__min=High,3,3850,0.05301058834868575
+FP-Growth,ABSNJZH__range=Elevated + MEANJZD__volatility=Low + R_VALUE__min=High,3,3856,0.05309320225260578
+FP-Growth,Class=FQ + R_VALUE__min=High,2,5772,0.07947457557106861
+FP-Growth,Class=FQ + MEANJZD__volatility=Low + R_VALUE__min=High,3,5694,0.07840059482010822
+FP-Growth,Class=FQ + Outcome=Non-major + R_VALUE__min=High,3,5772,0.07947457557106861
+FP-Growth,Outcome=Non-major + R_VALUE__min=High,2,10504,0.14462940779599873
+FP-Growth,MEANJZD__volatility=Low + Outcome=Non-major + R_VALUE__min=High,3,10365,0.14271551902185137
+FP-Growth,MEANJZD__volatility=Low + R_VALUE__min=High,2,10756,0.14809919176064
+FP-Growth,MEANJZD__volatility=Elevated,1,21788,0.29999862310160136
+FP-Growth,ABSNJZH__range=Elevated + MEANJZD__volatility=Elevated,2,5043,0.069436986244785
+FP-Growth,ABSNJZH__range=Elevated + MEANJZD__volatility=Elevated + R_VALUE__max=Low,3,1961,0.027000977597863053
+FP-Growth,ABSNJZH__range=Elevated + MEANJZD__volatility=Elevated + R_VALUE__max=Elevated,3,3025,0.04165117655968166
+FP-Growth,ABSNJZH__range=Elevated + MEANJZD__volatility=Elevated + R_VALUE__min=Low,3,4408,0.06069368141324852
+FP-Growth,ABSNJZH__range=Elevated + Class=FQ + MEANJZD__volatility=Elevated,3,4436,0.06107921296487532
+FP-Growth,ABSNJZH__range=Elevated + MEANJZD__volatility=Elevated + Outcome=Non-major,3,5043,0.069436986244785
+FP-Growth,MEANJZD__volatility=Elevated + R_VALUE__max=Elevated,2,5850,0.080548556322029
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=Elevated + R_VALUE__max=Elevated,3,2272,0.03128313161771793
+FP-Growth,MEANJZD__volatility=Elevated + R_VALUE__max=Elevated + R_VALUE__min=Low,3,4815,0.06629765789582387
+FP-Growth,Class=FQ + MEANJZD__volatility=Elevated + R_VALUE__max=Elevated,3,4935,0.06794993597422447
+FP-Growth,MEANJZD__volatility=Elevated + Outcome=Non-major + R_VALUE__max=Elevated,3,5850,0.080548556322029
+FP-Growth,MEANJZD__volatility=Elevated + R_VALUE__max=Low,2,15731,0.2165998870943313
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=Elevated + R_VALUE__max=Low,3,13770,0.18959890949646827
+FP-Growth,Class=FQ + MEANJZD__volatility=Elevated + R_VALUE__max=Low,3,15578,0.21449323254437055
+FP-Growth,MEANJZD__volatility=Elevated + Outcome=Non-major + R_VALUE__max=Low,3,15731,0.2165998870943313
+FP-Growth,MEANJZD__volatility=Elevated + R_VALUE__max=Low + R_VALUE__min=Low,3,15731,0.2165998870943313
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=Elevated,2,16043,0.22089581009817286
+FP-Growth,ABSNJZH__range=Low + Class=FQ + MEANJZD__volatility=Elevated,3,15740,0.21672380795021134
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=Elevated + R_VALUE__min=Low,3,15895,0.21885800046814546
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=Elevated + Outcome=Non-major,3,16043,0.22089581009817286
+FP-Growth,MEANJZD__volatility=Elevated + R_VALUE__min=Low,2,20567,0.2831866936538753
+FP-Growth,Class=FQ + MEANJZD__volatility=Elevated + R_VALUE__min=Low,3,19738,0.2717722059289245
+FP-Growth,MEANJZD__volatility=Elevated + Outcome=Non-major + R_VALUE__min=Low,3,20567,0.2831866936538753
+FP-Growth,Class=FQ + MEANJZD__volatility=Elevated,2,20599,0.2836273011414488
+FP-Growth,Class=FQ + MEANJZD__volatility=Elevated + Outcome=Non-major,3,20599,0.2836273011414488
+FP-Growth,MEANJZD__volatility=Elevated + Outcome=Non-major,2,21782,0.2999160091976813
+FP-Growth,ABSNJZH__range=Elevated,1,21789,0.300012392085588
+FP-Growth,ABSNJZH__range=Elevated + R_VALUE__max=Low,2,5372,0.07396698197639996
+FP-Growth,ABSNJZH__range=Elevated + MEANJZD__volatility=Low + R_VALUE__max=Low,3,3192,0.04395059688545582
+FP-Growth,ABSNJZH__range=Elevated + Class=FQ + R_VALUE__max=Low,3,5186,0.07140595095487903
+FP-Growth,ABSNJZH__range=Elevated + R_VALUE__max=Low + R_VALUE__min=Low,3,5367,0.0738981370564666
+FP-Growth,ABSNJZH__range=Elevated + Outcome=Non-major + R_VALUE__max=Low,3,5372,0.07396698197639996
+FP-Growth,ABSNJZH__range=Elevated + R_VALUE__min=Low,2,13303,0.1831687939746926
+FP-Growth,ABSNJZH__range=Elevated + MEANJZD__volatility=Low + R_VALUE__min=Low,3,8336,0.11477825051289466
+FP-Growth,ABSNJZH__range=Elevated + Class=FQ + R_VALUE__min=Low,3,11823,0.16279069767441862
+FP-Growth,ABSNJZH__range=Elevated + Outcome=Non-major + R_VALUE__min=Low,3,13300,0.1831274870227326
+FP-Growth,ABSNJZH__range=Elevated + MEANJZD__volatility=Low,2,16151,0.2223828603687334
+FP-Growth,ABSNJZH__range=Elevated + Class=FQ + MEANJZD__volatility=Low,3,13016,0.17921709557051785
+FP-Growth,ABSNJZH__range=Elevated + MEANJZD__volatility=Low + Outcome=Non-major,3,16098,0.2216531042174398
+FP-Growth,ABSNJZH__range=Elevated + Class=FQ,2,17972,0.2474561802084624
+FP-Growth,ABSNJZH__range=Elevated + Class=FQ + Outcome=Non-major,3,17972,0.2474561802084624
+FP-Growth,ABSNJZH__range=Elevated + Outcome=Non-major,2,21736,0.2992826359342944
+FP-Growth,R_VALUE__max=Elevated,1,21789,0.300012392085588
+FP-Growth,ABSNJZH__range=Low + R_VALUE__max=Elevated,2,5098,0.07019428036405194
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=Low + R_VALUE__max=Elevated,3,2086,0.028722100596197005
+FP-Growth,ABSNJZH__range=Low + R_VALUE__max=Elevated + R_VALUE__min=Low,3,4399,0.06056976055736847
+FP-Growth,ABSNJZH__range=Low + Class=FQ + R_VALUE__max=Elevated,3,4812,0.06625635094386385
+FP-Growth,ABSNJZH__range=Low + Outcome=Non-major + R_VALUE__max=Elevated,3,5098,0.07019428036405194
+FP-Growth,ABSNJZH__range=Elevated + R_VALUE__max=Elevated,2,12607,0.17358558111996916
+FP-Growth,ABSNJZH__range=Elevated + R_VALUE__max=Elevated + R_VALUE__min=Low,3,7919,0.10903658419045259
+FP-Growth,ABSNJZH__range=Elevated + MEANJZD__volatility=Low + R_VALUE__max=Elevated,3,9206,0.12675726658129896
+FP-Growth,ABSNJZH__range=Elevated + Class=FQ + R_VALUE__max=Elevated,3,10178,0.14014071901634378
+FP-Growth,ABSNJZH__range=Elevated + Outcome=Non-major + R_VALUE__max=Elevated,3,12585,0.17328266347226237
+FP-Growth,R_VALUE__max=Elevated + R_VALUE__min=Low,2,13551,0.18658350200338716
+FP-Growth,MEANJZD__volatility=Low + R_VALUE__max=Elevated + R_VALUE__min=Low,3,7689,0.10586971787351811
+FP-Growth,Class=FQ + R_VALUE__max=Elevated + R_VALUE__min=Low,3,11574,0.15936222066173736
+FP-Growth,Outcome=Non-major + R_VALUE__max=Elevated + R_VALUE__min=Low,3,13546,0.1865146570834538
+FP-Growth,MEANJZD__volatility=Low + R_VALUE__max=Elevated,2,14806,0.20386357690666007
+FP-Growth,Class=FQ + MEANJZD__volatility=Low + R_VALUE__max=Elevated,3,11382,0.1567185757362964
+FP-Growth,MEANJZD__volatility=Low + Outcome=Non-major + R_VALUE__max=Elevated,3,14764,0.20328527957921985
+FP-Growth,Class=FQ + R_VALUE__max=Elevated,2,17342,0.2387817202968593
+FP-Growth,Class=FQ + Outcome=Non-major + R_VALUE__max=Elevated,3,17342,0.2387817202968593
+FP-Growth,Outcome=Non-major + R_VALUE__max=Elevated,2,21747,0.2994340947581478
+FP-Growth,ABSNJZH__range=Low,1,36312,0.49997934652402
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=Low,2,6359,0.08755696917124485
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=Low + R_VALUE__min=Low,3,5544,0.07633524722210748
+FP-Growth,ABSNJZH__range=Low + Class=FQ + MEANJZD__volatility=Low,3,6179,0.08507855205364397
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=Low + Outcome=Non-major,3,6359,0.08755696917124485
+FP-Growth,ABSNJZH__range=Low + R_VALUE__min=Low,2,35302,0.48607267269748167
+FP-Growth,ABSNJZH__range=Low + Class=FQ + R_VALUE__min=Low,3,34837,0.47967009514367936
+FP-Growth,ABSNJZH__range=Low + Outcome=Non-major + R_VALUE__min=Low,3,35302,0.48607267269748167
+FP-Growth,ABSNJZH__range=Low + Class=FQ,2,35743,0.49214479463560384
+FP-Growth,ABSNJZH__range=Low + Class=FQ + Outcome=Non-major,3,35743,0.49214479463560384
+FP-Growth,ABSNJZH__range=Low + Outcome=Non-major,2,36312,0.49997934652402
+FP-Growth,R_VALUE__max=Low,1,36312,0.49997934652402
+FP-Growth,MEANJZD__volatility=Low + R_VALUE__max=Low,2,7191,0.09901276384815565
+FP-Growth,ABSNJZH__range=Low + MEANJZD__volatility=Low + R_VALUE__max=Low,3,3965,0.054594021507152986
+FP-Growth,Class=FQ + MEANJZD__volatility=Low + R_VALUE__max=Low,3,6979,0.09609373924298126
+FP-Growth,MEANJZD__volatility=Low + R_VALUE__max=Low + R_VALUE__min=Low,3,7186,0.09894391892822228
+FP-Growth,MEANJZD__volatility=Low + Outcome=Non-major + R_VALUE__max=Low,3,7191,0.09901276384815565
+FP-Growth,ABSNJZH__range=Low + R_VALUE__max=Low,2,30905,0.42553045010808654
+FP-Growth,ABSNJZH__range=Low + Class=FQ + R_VALUE__max=Low,3,30687,0.42252881159899214
+FP-Growth,ABSNJZH__range=Low + R_VALUE__max=Low + R_VALUE__min=Low,3,30903,0.42550291214011315
+FP-Growth,ABSNJZH__range=Low + Outcome=Non-major + R_VALUE__max=Low,3,30905,0.42553045010808654
+FP-Growth,Class=FQ + R_VALUE__max=Low,2,35894,0.49422391121759124
+FP-Growth,Class=FQ + R_VALUE__max=Low + R_VALUE__min=Low,3,35887,0.49412752832968454
+FP-Growth,Class=FQ + Outcome=Non-major + R_VALUE__max=Low,3,35894,0.49422391121759124
+FP-Growth,R_VALUE__max=Low + R_VALUE__min=Low,2,36305,0.4998829636361133
+FP-Growth,Outcome=Non-major + R_VALUE__max=Low + R_VALUE__min=Low,3,36305,0.4998829636361133
+FP-Growth,Outcome=Non-major + R_VALUE__max=Low,2,36312,0.49997934652402
+FP-Growth,MEANJZD__volatility=Low,1,36313,0.4999931155080067
+FP-Growth,MEANJZD__volatility=Low + R_VALUE__min=Low,2,14908,0.20526801327330058
+FP-Growth,Class=FQ + MEANJZD__volatility=Low + R_VALUE__min=Low,3,13457,0.18528921750864003
+FP-Growth,MEANJZD__volatility=Low + Outcome=Non-major + R_VALUE__min=Low,3,14903,0.2051991683533672
+FP-Growth,Class=FQ + MEANJZD__volatility=Low,2,24500,0.3373401076734548
+FP-Growth,Class=FQ + MEANJZD__volatility=Low + Outcome=Non-major,3,24500,0.3373401076734548
+FP-Growth,MEANJZD__volatility=Low + Outcome=Non-major,2,35158,0.4840899390034009
+FP-Growth,R_VALUE__min=Low,1,49910,0.6872099907747807
+FP-Growth,Class=FQ + R_VALUE__min=Low,2,47480,0.6537513596871687
+FP-Growth,Class=FQ + Outcome=Non-major + R_VALUE__min=Low,3,47480,0.6537513596871687
+FP-Growth,Outcome=Non-major + R_VALUE__min=Low,2,49905,0.6871411458548474
+FP-Growth,Class=FQ,1,59462,0.818731325815468
+FP-Growth,Class=FQ + Outcome=Non-major,2,59462,0.818731325815468
+FP-Growth,Outcome=Non-major,1,71465,0.9840004406074876

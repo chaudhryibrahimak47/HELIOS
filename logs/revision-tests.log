@@ -1,0 +1,40 @@
+2026-12-01 21:22:46.234 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-01 21:22:46.235 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+test_data_filters_and_density_clusters (test_app.ApplicationTests.test_data_filters_and_density_clusters) ... 2026-12-01 21:22:46.236 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_explanation_case_and_validation_curve (test_app.ApplicationTests.test_explanation_case_and_validation_curve) ... 2026-12-01 21:22:49.036 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-01 21:22:49.404 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_prediction_reveal_is_scoped_to_selected_window (test_app.ApplicationTests.test_prediction_reveal_is_scoped_to_selected_window) ... 2026-12-01 21:22:49.847 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-01 21:22:50.184 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_replay_serialization_and_explicit_reveal (test_app.ApplicationTests.test_replay_serialization_and_explicit_reveal) ... 2026-12-01 21:22:50.698 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-01 21:22:51.127 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_rule_display_filters (test_app.ApplicationTests.test_rule_display_filters) ... 2026-12-01 21:22:51.197 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_startup_and_all_routes (test_app.ApplicationTests.test_startup_and_all_routes) ... 2026-12-01 21:22:51.646 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_empty_state (test_app.MissingArtifactTests.test_empty_state) ... 2026-12-01 21:22:53.112 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_archive_stream_and_path_handling (test_core.IngestionTests.test_archive_stream_and_path_handling) ... ok
+test_benchmark_label_and_cadence (test_core.IngestionTests.test_benchmark_label_and_cadence) ... ok
+test_schema_quality_and_window_deduplication (test_core.IngestionTests.test_schema_quality_and_window_deduplication) ... ok
+test_window_statistics_preserve_time_gaps (test_core.IngestionTests.test_window_statistics_preserve_time_gaps) ... ok
+test_frequent_sets_include_distinct_prefixes (test_core.MiningAndProtocolTests.test_frequent_sets_include_distinct_prefixes) ... ok
+test_information_boundary_and_region_purge (test_core.MiningAndProtocolTests.test_information_boundary_and_region_purge) ... ok
+test_prefixspan_skips_and_counts_once (test_core.MiningAndProtocolTests.test_prefixspan_skips_and_counts_once) ... ok
+test_rule_metrics (test_core.MiningAndProtocolTests.test_rule_metrics) ... ok
+test_threshold_and_input_validation (test_core.MiningAndProtocolTests.test_threshold_and_input_validation) ... ok
+test_frozen_inference_matches_test_prediction (test_core.TrainedIntegrationTests.test_frozen_inference_matches_test_prediction) ... ok
+test_integrity_and_retained_split (test_core.TrainedIntegrationTests.test_integrity_and_retained_split) ... ok
+test_shap_additivity (test_core.TrainedIntegrationTests.test_shap_additivity) ... ok
+test_cross_split_verification_and_event_denominator (test_revision.ArtifactVerificationTests.test_cross_split_verification_and_event_denominator) ... ok
+test_frozen_model_bytes_match_audit (test_revision.ArtifactVerificationTests.test_frozen_model_bytes_match_audit) ... ok
+test_prediction_is_invariant_to_label_and_identifier_changes (test_revision.ArtifactVerificationTests.test_prediction_is_invariant_to_label_and_identifier_changes) ... ok
+test_future_measurements_rejected (test_revision.PlaybackBoundaryTests.test_future_measurements_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 7.549s
+
+OK

@@ -1,0 +1,4 @@
+exporting
+MONO_WASM: WebAssembly resource does not have the expected content type "application/wasm", so falling back to slower ArrayBuffer instantiation.
+Inspect result written to file: draft.pptx.inspect.ndjson
+draft ready

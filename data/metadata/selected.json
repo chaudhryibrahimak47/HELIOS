@@ -1,0 +1,23 @@
+{
+  "method": "SFS",
+  "features": [
+    "R_VALUE__min",
+    "MEANGBH__min",
+    "MEANGBH__max",
+    "EPSY__range",
+    "MEANJZD__max_step",
+    "EPSZ__max",
+    "EPSY__min",
+    "R_VALUE__max_step",
+    "MEANPOT__max_step",
+    "MEANPOT__max",
+    "MEANGAM__max_step",
+    "MEANGBZ__max"
+  ],
+  "inner_ap": 0.42626791489466753,
+  "linear_val_ap": 0.43717135996007644,
+  "tree_val_ap": 0.41536446982925856,
+  "unique_parameters": 8,
+  "dynamic_features": 5,
+  "max_abs_corr": 0.8483203183781737
+}

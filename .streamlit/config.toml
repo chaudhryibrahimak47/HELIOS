@@ -1,0 +1,20 @@
+[theme]
+base = "light"
+primaryColor = "#EA6A12"
+backgroundColor = "#FAF8F4"
+secondaryBackgroundColor = "#F2EDE4"
+textColor = "#0F1D36"
+font = "sans serif"
+borderColor = "#DDD4C6"
+dataframeBorderColor = "#DDD4C6"
+dataframeHeaderBackgroundColor = "#F3EEE6"
+chartCategoricalColors = ["#EA6A12", "#0D9488", "#1D4ED8", "#D97706", "#DC2626", "#6D28D9", "#0284C7"]
+
+[theme.sidebar]
+backgroundColor = "#F3EEE6"
+secondaryBackgroundColor = "#EAE2D5"
+textColor = "#0F1D36"
+borderColor = "#DDD4C6"
+
+[browser]
+gatherUsageStats = false

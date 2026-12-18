@@ -1,0 +1,20 @@
+[
+  {
+    "part": "word\\document.xml",
+    "tag": "",
+    "alias": "Title",
+    "text": "DATA MININGAssignment 01Chaudhry Ibrahim Asad Khan242879BSDS-V-ASUBMITTED TO:Dr. Faridoon KhanChaudhry Ibrahim Asad Khan242879BSDS-V-ASUBMITTED TO:Dr. Faridoon KhanAIR UNIVERSITY ISLAMABADAIR UNIVERSITY ISLAMABAD"
+  },
+  {
+    "part": "word\\document.xml",
+    "tag": "",
+    "alias": "Title",
+    "text": "DATA MINING"
+  },
+  {
+    "part": "word\\document.xml",
+    "tag": "",
+    "alias": "Subtitle",
+    "text": "Assignment 01"
+  }
+]

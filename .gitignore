@@ -1,0 +1,21 @@
+# Large SWAN-SF raw archives (6.1 GB) and processed Parquet files (1.1 GB)
+# Exceed GitHub's 100 MB per-file limit; reproduce via `python scripts/audit_dataset.py`
+data/raw/
+data/processed/
+data/interim/
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Runtime process IDs and temporary files
+logs/*.pid
+*.tmp
+.DS_Store
+Thumbs.db

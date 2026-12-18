@@ -1,0 +1,242 @@
+[audit] running
+Partition 1: verified checkpoint
+Partition 2: verified checkpoint
+Partition 3: verified checkpoint
+Partition 4: verified checkpoint
+Partition 5: verified checkpoint
+Traceback (most recent call last):
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\scripts\run_pipeline.py", line 130, in <module>
+    main()
+    ~~~~^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\scripts\run_pipeline.py", line 126, in main
+    execute(phase)
+    ~~~~~~~^^^^^^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\scripts\run_pipeline.py", line 94, in execute
+    execute(dependency)
+    ~~~~~~~^^^^^^^^^^^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\scripts\run_pipeline.py", line 94, in execute
+    execute(dependency)
+    ~~~~~~~^^^^^^^^^^^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\scripts\run_pipeline.py", line 94, in execute
+    execute(dependency)
+    ~~~~~~~^^^^^^^^^^^^
+  [Previous line repeated 1 more time]
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\scripts\run_pipeline.py", line 117, in execute
+    actions[phase]()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\scripts\run_pipeline.py", line 84, in <lambda>
+    actions = {"audit": lambda: audit_dataset(args.force and (not args.phase or "audit" in args.phase)),
+                                ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\src\ingestion.py", line 346, in audit_dataset
+    supplements = [inspect_supplement(stem, force) for stem in ("SWAN", "addenda")]
+                   ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\src\ingestion.py", line 318, in inspect_supplement
+    catalog = pd.read_csv(io.BytesIO(content.read()),
+                          names=line.split(","), usecols=[
+    ...<2 lines>...
+                              "secondary_verified",
+                          ], parse_dates=["start_time", "peak_time", "end_time"])
+  File "C:\Users\rashe\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\Users\rashe\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\Users\rashe\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\rashe\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\parsers\readers.py", line 1898, in _make_engine
+    return mapping[engine](f, **self.options)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rashe\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\parsers\c_parser_wrapper.py", line 140, in __init__
+    self._validate_usecols_names(usecols, self.orig_names)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rashe\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\parsers\base_parser.py", line 988, in _validate_usecols_names
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Usecols do not match columns, columns expected but not found: ['HARPNUM', 'secondary_verified', 'flare_id', 'primary_verified']
+[audit] running
+Partition 1: verified checkpoint
+Partition 2: verified checkpoint
+Partition 3: verified checkpoint
+Partition 4: verified checkpoint
+Partition 5: verified checkpoint
+addenda: 9 files verified
+[audit] complete in 0.7s
+[split] running
+Retained evaluation windows: {1: 72627, 2: 87789, 3: 41491, 4: 50732, 5: 75365}
+[split] complete in 0.6s
+[selection] running
+Traceback (most recent call last):
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\scripts\run_pipeline.py", line 130, in <module>
+    main()
+    ~~~~^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\scripts\run_pipeline.py", line 126, in main
+    execute(phase)
+    ~~~~~~~^^^^^^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\scripts\run_pipeline.py", line 94, in execute
+    execute(dependency)
+    ~~~~~~~^^^^^^^^^^^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\scripts\run_pipeline.py", line 94, in execute
+    execute(dependency)
+    ~~~~~~~^^^^^^^^^^^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\scripts\run_pipeline.py", line 117, in execute
+    actions[phase]()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\scripts\run_pipeline.py", line 85, in <lambda>
+    "split": prepare_splits, "selection": lambda: run_selection(budget), "patterns": run_patterns,
+                                                  ~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\src\selection.py", line 144, in run_selection
+    experiment("Chi-square", lambda: chi.loc[chi.assumptions_met, "feature"].head(12).tolist())
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\src\selection.py", line 136, in experiment
+    ap = score(columns)
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\src\selection.py", line 129, in score
+    model = classifier().fit(x[list(key)], y)
+  File "C:\Users\rashe\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\Users\rashe\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\linear_model\_logistic.py", line 1191, in fit
+    X, y = validate_data(
+           ~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<5 lines>...
+        accept_large_sparse=solver not in ["liblinear", "sag", "saga"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\rashe\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\utils\validation.py", line 2919, in validate_data
+    X, y = check_X_y(X, y, **check_params)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rashe\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\utils\validation.py", line 1314, in check_X_y
+    X = check_array(
+        X,
+    ...<12 lines>...
+        input_name="X",
+    )
+  File "C:\Users\rashe\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\utils\validation.py", line 898, in check_array
+    dtype_orig = np.result_type(*dtypes_orig)
+ValueError: at least one array or dtype is required
+[audit] checkpoint
+[split] checkpoint
+[selection] running
+Selected 12 features by Extra Trees, inner AP 0.4771
+[selection] complete in 23.4s
+[patterns] running
+Traceback (most recent call last):
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\scripts\run_pipeline.py", line 130, in <module>
+    main()
+    ~~~~^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\scripts\run_pipeline.py", line 126, in main
+    execute(phase)
+    ~~~~~~~^^^^^^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\scripts\run_pipeline.py", line 94, in execute
+    execute(dependency)
+    ~~~~~~~^^^^^^^^^^^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\scripts\run_pipeline.py", line 94, in execute
+    execute(dependency)
+    ~~~~~~~^^^^^^^^^^^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\scripts\run_pipeline.py", line 117, in execute
+    actions[phase]()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\src\patterns.py", line 217, in run_patterns
+    raise ValueError("Apriori and FP-Growth did not agree under equal settings")
+ValueError: Apriori and FP-Growth did not agree under equal settings
+[audit] checkpoint
+[split] checkpoint
+[selection] running
+Selected 12 features by Extra Trees, inner AP 0.4771
+[selection] complete in 22.7s
+[patterns] running
+Patterns: 436 unique rules, 75 sequences across methods
+[patterns] complete in 15.3s
+[regimes] running
+C:\Users\rashe\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\cluster\_hdbscan\hdbscan.py:722: FutureWarning: The default value of `copy` will change from False to True in 1.10. Explicitly set a value for `copy` to silence this warning.
+  warn(
+Regimes: 2 K-Means clusters, four algorithms evaluated
+[regimes] complete in 2.1s
+[train] running
+Majority class: validation AP 0.0212 (0.1s fit)
+Logistic regression: validation AP 0.4789 (0.4s fit)
+Logistic · Unweighted: validation AP 0.5082 (0.3s fit)
+Logistic · Undersampled: validation AP 0.4863 (0.0s fit)
+LDA: validation AP 0.5562 (0.2s fit)
+KNN: validation AP 0.4591 (0.0s fit)
+Decision tree: validation AP 0.3637 (0.6s fit)
+Random forest: validation AP 0.2437 (7.3s fit)
+SVM: validation AP 0.1690 (0.2s fit)
+XGBoost · Unweighted: validation AP 0.4309 (1.3s fit)
+XGBoost · Weighted: validation AP 0.4945 (0.7s fit)
+Model A · Conventional: validation AP 0.4945 (0.7s fit)
+Model B · Patterns: validation AP 0.4858 (0.9s fit)
+Model C · Integrated: validation AP 0.4702 (1.0s fit)
+Model comparison complete. Best validation average precision: LDA
+[train] complete in 28.1s
+[explain] running
+Exact TreeSHAP saved for 520 held-out windows, 12,677 catalog peaks verified
+[explain] complete in 0.2s
+[audit] checkpoint
+[split] checkpoint
+[selection] running
+Selected 12 features by Extra Trees, inner AP 0.4771
+[selection] complete in 23.1s
+[patterns] checkpoint
+[regimes] running
+Regimes: 2 K-Means clusters, four algorithms evaluated
+[regimes] complete in 4.5s
+[train] running
+Majority class: validation AP 0.0212 (0.1s fit)
+Logistic regression: validation AP 0.4789 (0.3s fit)
+Logistic · Unweighted: validation AP 0.5082 (0.3s fit)
+Logistic · Undersampled: validation AP 0.4863 (0.0s fit)
+LDA: validation AP 0.5562 (0.2s fit)
+KNN: validation AP 0.4041 (0.0s fit)
+Decision tree: validation AP 0.3637 (0.7s fit)
+Random forest: validation AP 0.2437 (7.1s fit)
+SVM: validation AP 0.1690 (1.1s fit)
+XGBoost · Unweighted: validation AP 0.4309 (1.3s fit)
+XGBoost · Weighted: validation AP 0.4945 (0.7s fit)
+Model A · Conventional: validation AP 0.4945 (0.7s fit)
+Model B · Patterns: validation AP 0.4858 (0.9s fit)
+Model C · Integrated: validation AP 0.5087 (1.0s fit)
+Model comparison complete. Best validation average precision: LDA
+[train] complete in 37.3s
+[explain] running
+Exact TreeSHAP saved for 519 held-out windows, 12,677 catalog peaks verified
+[explain] complete in 0.2s
+[audit] checkpoint
+[split] checkpoint
+[selection] checkpoint
+[patterns] checkpoint
+[regimes] running
+Regimes: 2 K-Means clusters, four algorithms evaluated
+[regimes] complete in 6.4s
+[train] running
+Majority class: validation AP 0.0212 (0.1s fit)
+Logistic regression: validation AP 0.4789 (0.4s fit)
+Logistic · Unweighted: validation AP 0.5082 (0.3s fit)
+Logistic · Undersampled: validation AP 0.4863 (0.0s fit)
+LDA: validation AP 0.5562 (0.2s fit)
+KNN: validation AP 0.4041 (0.0s fit)
+Decision tree: validation AP 0.3637 (0.7s fit)
+Random forest: validation AP 0.2437 (7.3s fit)
+SVM: validation AP 0.1690 (1.1s fit)
+XGBoost · Unweighted: validation AP 0.4309 (1.2s fit)
+XGBoost · Weighted: validation AP 0.4945 (0.7s fit)
+Model A · Conventional: validation AP 0.4945 (0.7s fit)
+Model B · Patterns: validation AP 0.4858 (1.3s fit)
+Model C · Integrated: validation AP 0.5087 (1.0s fit)
+Model comparison complete. Best validation average precision: LDA
+[train] complete in 38.2s
+[explain] running
+Exact TreeSHAP saved for 519 held-out windows, 12,677 catalog peaks verified
+[explain] complete in 0.2s
+[audit] checkpoint
+[split] checkpoint
+[selection] checkpoint
+[patterns] checkpoint
+[regimes] checkpoint
+[train] checkpoint
+[explain] checkpoint
+[report] running
+Research reports, figures and HARP-block ablation intervals written
+[report] complete in 10.0s

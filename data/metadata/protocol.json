@@ -1,0 +1,17 @@
+{
+  "roles": {
+    "1": "discovery",
+    "2": "fit_inner",
+    "3": "validation_inner",
+    "4": "validation",
+    "5": "test"
+  },
+  "counts": {
+    "1": 72627,
+    "2": 87789,
+    "3": 41491,
+    "4": 50732,
+    "5": 75365
+  },
+  "boundary": "Earlier prediction_end <= earliest original later observation start; no shared HARP"
+}

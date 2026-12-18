@@ -1,0 +1,11 @@
+{
+  "archive": "SWAN.tar.gz",
+  "compressed_bytes": 735206766,
+  "source_mtime_ns": 1796099212000000000,
+  "members": 4098,
+  "uncompressed_bytes": 1872602777,
+  "raw_rows": 2879658,
+  "md5": "379da8ba2920a82c81d1c4d3293fc709",
+  "sha256": "2f3871d7872a83ea78a1ba129a83400deb42b1a60621d04d89ff90b2ade7a9ae",
+  "integrity": "Dataverse MD5 and gzip CRC verified"
+}

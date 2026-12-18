@@ -1,0 +1,1122 @@
+<w:document xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex" xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex" xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex" xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex" xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink" xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:oel="http://schemas.microsoft.com/office/2019/extlst" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml" xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du" xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash" xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du wp14">
+  <w:body>
+    <w:sdt>
+      <w:sdtPr>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:eastAsiaTheme="minorHAnsi" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:color w:val="4472C4" w:themeColor="accent1"/>
+          <w:kern w:val="2"/>
+          <w14:ligatures w14:val="standardContextual"/>
+        </w:rPr>
+        <w:id w:val="-444010957"/>
+      </w:sdtPr>
+      <w:sdtEndPr>
+        <w:rPr>
+          <w:color w:val="auto"/>
+        </w:rPr>
+      </w:sdtEndPr>
+      <w:sdtContent>
+        <w:p w14:paraId="5FCB95C5" w14:textId="77777777" w:rsidR="001254D0" w:rsidRDefault="00000000">
+          <w:pPr>
+            <w:pStyle w:val="NoSpacing"/>
+            <w:spacing w:before="1540" w:after="240"/>
+            <w:jc w:val="center"/>
+            <w:rPr>
+              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+              <w:color w:val="4472C4" w:themeColor="accent1"/>
+            </w:rPr>
+          </w:pPr>
+          <w:r>
+            <w:rPr>
+              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+              <w:noProof/>
+              <w:color w:val="4472C4" w:themeColor="accent1"/>
+            </w:rPr>
+            <w:drawing>
+              <wp:inline distT="0" distB="0" distL="0" distR="0" wp14:anchorId="13D54D46" wp14:editId="79022C26">
+                <wp:extent cx="1417320" cy="750570"/>
+                <wp:effectExtent l="0" t="0" r="0" b="0"/>
+                <wp:docPr id="143" name="Picture 144"/>
+                <wp:cNvGraphicFramePr>
+                  <a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" noChangeAspect="1"/>
+                </wp:cNvGraphicFramePr>
+                <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                  <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                    <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                      <pic:nvPicPr>
+                        <pic:cNvPr id="143" name="Picture 144"/>
+                        <pic:cNvPicPr>
+                          <a:picLocks noChangeAspect="1"/>
+                        </pic:cNvPicPr>
+                      </pic:nvPicPr>
+                      <pic:blipFill>
+                        <a:blip r:embed="rId9" cstate="print">
+                          <a:duotone>
+                            <a:schemeClr val="accent1">
+                              <a:shade val="45000"/>
+                              <a:satMod val="135000"/>
+                            </a:schemeClr>
+                            <a:prstClr val="white"/>
+                          </a:duotone>
+                          <a:extLst>
+                            <a:ext uri="{28A0092B-C50C-407E-A947-70E740481C1C}">
+                              <a14:useLocalDpi xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main" val="0"/>
+                            </a:ext>
+                          </a:extLst>
+                        </a:blip>
+                        <a:stretch>
+                          <a:fillRect/>
+                        </a:stretch>
+                      </pic:blipFill>
+                      <pic:spPr>
+                        <a:xfrm>
+                          <a:off x="0" y="0"/>
+                          <a:ext cx="1417320" cy="750898"/>
+                        </a:xfrm>
+                        <a:prstGeom prst="rect">
+                          <a:avLst/>
+                        </a:prstGeom>
+                        <a:noFill/>
+                        <a:ln>
+                          <a:noFill/>
+                        </a:ln>
+                      </pic:spPr>
+                    </pic:pic>
+                  </a:graphicData>
+                </a:graphic>
+              </wp:inline>
+            </w:drawing>
+          </w:r>
+        </w:p>
+        <w:sdt>
+          <w:sdtPr>
+            <w:rPr>
+              <w:rFonts w:ascii="Times New Roman" w:eastAsiaTheme="majorEastAsia" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+              <w:caps/>
+              <w:color w:val="4472C4" w:themeColor="accent1"/>
+              <w:sz w:val="48"/>
+              <w:szCs w:val="48"/>
+            </w:rPr>
+            <w:alias w:val="Title"/>
+            <w:id w:val="1735040861"/>
+            <w:placeholder>
+              <w:docPart w:val="D0D843C352D048E5839198D0F90574CD"/>
+            </w:placeholder>
+            <w:dataBinding w:prefixMappings="xmlns:ns0='http://purl.org/dc/elements/1.1/' xmlns:ns1='http://schemas.openxmlformats.org/package/2006/metadata/core-properties' " w:xpath="/ns1:coreProperties[1]/ns0:title[1]" w:storeItemID="{6C3C8BC8-F283-45AE-878A-BAB7291924A1}"/>
+            <w:text/>
+          </w:sdtPr>
+          <w:sdtContent>
+            <w:p w14:paraId="203D8D5F" w14:textId="4855CF02" w:rsidR="001254D0" w:rsidRPr="00FF473C" w:rsidRDefault="00306296">
+              <w:pPr>
+                <w:pStyle w:val="NoSpacing"/>
+                <w:pBdr>
+                  <w:top w:val="single" w:sz="6" w:space="6" w:color="4472C4" w:themeColor="accent1"/>
+                  <w:bottom w:val="single" w:sz="6" w:space="6" w:color="4472C4" w:themeColor="accent1"/>
+                </w:pBdr>
+                <w:spacing w:after="240"/>
+                <w:jc w:val="center"/>
+                <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman" w:eastAsiaTheme="majorEastAsia" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                  <w:caps/>
+                  <w:color w:val="4472C4" w:themeColor="accent1"/>
+                  <w:sz w:val="40"/>
+                  <w:szCs w:val="40"/>
+                </w:rPr>
+              </w:pPr>
+              <w:r>
+                <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman" w:eastAsiaTheme="majorEastAsia" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                  <w:caps/>
+                  <w:color w:val="4472C4" w:themeColor="accent1"/>
+                  <w:sz w:val="48"/>
+                  <w:szCs w:val="48"/>
+                </w:rPr>
+                <w:t xml:space="preserve">DATA </w:t>
+              </w:r>
+              <w:r w:rsidR="00FC563E">
+                <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman" w:eastAsiaTheme="majorEastAsia" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                  <w:caps/>
+                  <w:color w:val="4472C4" w:themeColor="accent1"/>
+                  <w:sz w:val="48"/>
+                  <w:szCs w:val="48"/>
+                </w:rPr>
+                <w:t>MINING</w:t>
+              </w:r>
+            </w:p>
+          </w:sdtContent>
+        </w:sdt>
+        <w:sdt>
+          <w:sdtPr>
+            <w:rPr>
+              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+              <w:color w:val="4472C4" w:themeColor="accent1"/>
+              <w:sz w:val="28"/>
+              <w:szCs w:val="28"/>
+            </w:rPr>
+            <w:alias w:val="Subtitle"/>
+            <w:id w:val="328029620"/>
+            <w:placeholder>
+              <w:docPart w:val="6452A72CCFF342799638BB3C810E96DC"/>
+            </w:placeholder>
+            <w:dataBinding w:prefixMappings="xmlns:ns0='http://purl.org/dc/elements/1.1/' xmlns:ns1='http://schemas.openxmlformats.org/package/2006/metadata/core-properties' " w:xpath="/ns1:coreProperties[1]/ns0:subject[1]" w:storeItemID="{6C3C8BC8-F283-45AE-878A-BAB7291924A1}"/>
+            <w:text/>
+          </w:sdtPr>
+          <w:sdtContent>
+            <w:p w14:paraId="74653114" w14:textId="13977C9D" w:rsidR="001254D0" w:rsidRDefault="00306296">
+              <w:pPr>
+                <w:pStyle w:val="NoSpacing"/>
+                <w:jc w:val="center"/>
+                <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                  <w:color w:val="4472C4" w:themeColor="accent1"/>
+                  <w:sz w:val="28"/>
+                  <w:szCs w:val="28"/>
+                </w:rPr>
+              </w:pPr>
+              <w:r>
+                <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                  <w:color w:val="4472C4" w:themeColor="accent1"/>
+                  <w:sz w:val="28"/>
+                  <w:szCs w:val="28"/>
+                </w:rPr>
+                <w:t xml:space="preserve">Assignment </w:t>
+              </w:r>
+              <w:r w:rsidR="00410B62">
+                <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                  <w:color w:val="4472C4" w:themeColor="accent1"/>
+                  <w:sz w:val="28"/>
+                  <w:szCs w:val="28"/>
+                </w:rPr>
+                <w:t>0</w:t>
+              </w:r>
+              <w:r w:rsidR="00FC563E">
+                <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                  <w:color w:val="4472C4" w:themeColor="accent1"/>
+                  <w:sz w:val="28"/>
+                  <w:szCs w:val="28"/>
+                </w:rPr>
+                <w:t>1</w:t>
+              </w:r>
+            </w:p>
+          </w:sdtContent>
+        </w:sdt>
+        <w:p w14:paraId="6918B59D" w14:textId="77777777" w:rsidR="001254D0" w:rsidRDefault="00000000">
+          <w:pPr>
+            <w:pStyle w:val="NoSpacing"/>
+            <w:spacing w:before="480"/>
+            <w:jc w:val="center"/>
+            <w:rPr>
+              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+              <w:color w:val="4472C4" w:themeColor="accent1"/>
+            </w:rPr>
+          </w:pPr>
+          <w:r>
+            <w:rPr>
+              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+              <w:noProof/>
+              <w:color w:val="4472C4" w:themeColor="accent1"/>
+            </w:rPr>
+            <w:drawing>
+              <wp:inline distT="0" distB="0" distL="0" distR="0" wp14:anchorId="6364B712" wp14:editId="29D024C0">
+                <wp:extent cx="758825" cy="478790"/>
+                <wp:effectExtent l="0" t="0" r="3175" b="0"/>
+                <wp:docPr id="144" name="Picture 147"/>
+                <wp:cNvGraphicFramePr>
+                  <a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" noChangeAspect="1"/>
+                </wp:cNvGraphicFramePr>
+                <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                  <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                    <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                      <pic:nvPicPr>
+                        <pic:cNvPr id="144" name="Picture 147"/>
+                        <pic:cNvPicPr>
+                          <a:picLocks noChangeAspect="1"/>
+                        </pic:cNvPicPr>
+                      </pic:nvPicPr>
+                      <pic:blipFill>
+                        <a:blip r:embed="rId10" cstate="print">
+                          <a:duotone>
+                            <a:schemeClr val="accent1">
+                              <a:shade val="45000"/>
+                              <a:satMod val="135000"/>
+                            </a:schemeClr>
+                            <a:prstClr val="white"/>
+                          </a:duotone>
+                          <a:extLst>
+                            <a:ext uri="{28A0092B-C50C-407E-A947-70E740481C1C}">
+                              <a14:useLocalDpi xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main" val="0"/>
+                            </a:ext>
+                          </a:extLst>
+                        </a:blip>
+                        <a:stretch>
+                          <a:fillRect/>
+                        </a:stretch>
+                      </pic:blipFill>
+                      <pic:spPr>
+                        <a:xfrm>
+                          <a:off x="0" y="0"/>
+                          <a:ext cx="758952" cy="478932"/>
+                        </a:xfrm>
+                        <a:prstGeom prst="rect">
+                          <a:avLst/>
+                        </a:prstGeom>
+                      </pic:spPr>
+                    </pic:pic>
+                  </a:graphicData>
+                </a:graphic>
+              </wp:inline>
+            </w:drawing>
+          </w:r>
+        </w:p>
+        <w:p w14:paraId="4EB8A853" w14:textId="5F381105" w:rsidR="00F12005" w:rsidRPr="00410B62" w:rsidRDefault="00732C4C" w:rsidP="00410B62">
+          <w:pPr>
+            <w:jc w:val="center"/>
+            <w:rPr>
+              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+            </w:rPr>
+          </w:pPr>
+          <w:r>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+            <mc:AlternateContent>
+              <mc:Choice Requires="wps">
+                <w:drawing>
+                  <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0" relativeHeight="251662336" behindDoc="0" locked="0" layoutInCell="1" allowOverlap="1" wp14:anchorId="5ACEF7FA" wp14:editId="1A4C24C8">
+                    <wp:simplePos x="0" y="0"/>
+                    <wp:positionH relativeFrom="column">
+                      <wp:posOffset>1111250</wp:posOffset>
+                    </wp:positionH>
+                    <wp:positionV relativeFrom="paragraph">
+                      <wp:posOffset>1800860</wp:posOffset>
+                    </wp:positionV>
+                    <wp:extent cx="3619500" cy="2235200"/>
+                    <wp:effectExtent l="0" t="0" r="0" b="0"/>
+                    <wp:wrapNone/>
+                    <wp:docPr id="4" name="Text Box 4">
+                      <a:extLst xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                        <a:ext uri="{C183D7F6-B498-43B3-948B-1728B52AA6E4}">
+                          <adec:decorative xmlns:adec="http://schemas.microsoft.com/office/drawing/2017/decorative" val="1"/>
+                        </a:ext>
+                      </a:extLst>
+                    </wp:docPr>
+                    <wp:cNvGraphicFramePr/>
+                    <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                      <a:graphicData uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
+                        <wps:wsp>
+                          <wps:cNvSpPr txBox="1"/>
+                          <wps:spPr>
+                            <a:xfrm>
+                              <a:off x="0" y="0"/>
+                              <a:ext cx="3619500" cy="2235200"/>
+                            </a:xfrm>
+                            <a:prstGeom prst="rect">
+                              <a:avLst/>
+                            </a:prstGeom>
+                            <a:noFill/>
+                            <a:ln w="6350">
+                              <a:noFill/>
+                            </a:ln>
+                          </wps:spPr>
+                          <wps:style>
+                            <a:lnRef idx="0">
+                              <a:schemeClr val="accent1"/>
+                            </a:lnRef>
+                            <a:fillRef idx="0">
+                              <a:schemeClr val="accent1"/>
+                            </a:fillRef>
+                            <a:effectRef idx="0">
+                              <a:schemeClr val="accent1"/>
+                            </a:effectRef>
+                            <a:fontRef idx="minor">
+                              <a:schemeClr val="dk1"/>
+                            </a:fontRef>
+                          </wps:style>
+                          <wps:txbx>
+                            <w:txbxContent>
+                              <w:p w14:paraId="0FB45048" w14:textId="5876B88D" w:rsidR="001254D0" w:rsidRDefault="00E06C28" w:rsidP="00DD2FF8">
+                                <w:pPr>
+                                  <w:spacing w:line="240" w:lineRule="auto"/>
+                                  <w:jc w:val="center"/>
+                                  <w:rPr>
+                                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                                    <w:b/>
+                                    <w:bCs/>
+                                    <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                                    <w:sz w:val="24"/>
+                                    <w:szCs w:val="24"/>
+                                  </w:rPr>
+                                </w:pPr>
+                                <w:r>
+                                  <w:rPr>
+                                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                                    <w:b/>
+                                    <w:bCs/>
+                                    <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                                    <w:sz w:val="24"/>
+                                    <w:szCs w:val="24"/>
+                                  </w:rPr>
+                                  <w:t>Ch</w:t>
+                                </w:r>
+                                <w:r w:rsidR="00280D8E">
+                                  <w:rPr>
+                                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                                    <w:b/>
+                                    <w:bCs/>
+                                    <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                                    <w:sz w:val="24"/>
+                                    <w:szCs w:val="24"/>
+                                  </w:rPr>
+                                  <w:t>audhry</w:t>
+                                </w:r>
+                                <w:r>
+                                  <w:rPr>
+                                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                                    <w:b/>
+                                    <w:bCs/>
+                                    <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                                    <w:sz w:val="24"/>
+                                    <w:szCs w:val="24"/>
+                                  </w:rPr>
+                                  <w:t xml:space="preserve"> Ibrahim Asad Khan</w:t>
+                                </w:r>
+                              </w:p>
+                              <w:p w14:paraId="6E0D4815" w14:textId="62CFB849" w:rsidR="00DD2FF8" w:rsidRDefault="00E06C28" w:rsidP="00DD2FF8">
+                                <w:pPr>
+                                  <w:spacing w:line="240" w:lineRule="auto"/>
+                                  <w:jc w:val="center"/>
+                                  <w:rPr>
+                                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                                    <w:b/>
+                                    <w:bCs/>
+                                    <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                                    <w:sz w:val="24"/>
+                                    <w:szCs w:val="24"/>
+                                  </w:rPr>
+                                </w:pPr>
+                                <w:r>
+                                  <w:rPr>
+                                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                                    <w:b/>
+                                    <w:bCs/>
+                                    <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                                    <w:sz w:val="24"/>
+                                    <w:szCs w:val="24"/>
+                                  </w:rPr>
+                                  <w:t>242879</w:t>
+                                </w:r>
+                              </w:p>
+                              <w:p w14:paraId="551DE0C3" w14:textId="6A154A60" w:rsidR="00DD2FF8" w:rsidRDefault="00E06C28" w:rsidP="00DD2FF8">
+                                <w:pPr>
+                                  <w:spacing w:line="240" w:lineRule="auto"/>
+                                  <w:jc w:val="center"/>
+                                  <w:rPr>
+                                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                                    <w:b/>
+                                    <w:bCs/>
+                                    <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                                    <w:sz w:val="24"/>
+                                    <w:szCs w:val="24"/>
+                                  </w:rPr>
+                                </w:pPr>
+                                <w:r>
+                                  <w:rPr>
+                                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                                    <w:b/>
+                                    <w:bCs/>
+                                    <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                                    <w:sz w:val="24"/>
+                                    <w:szCs w:val="24"/>
+                                  </w:rPr>
+                                  <w:t>BSDS-</w:t>
+                                </w:r>
+                                <w:r w:rsidR="00410B62">
+                                  <w:rPr>
+                                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                                    <w:b/>
+                                    <w:bCs/>
+                                    <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                                    <w:sz w:val="24"/>
+                                    <w:szCs w:val="24"/>
+                                  </w:rPr>
+                                  <w:t>V</w:t>
+                                </w:r>
+                                <w:r>
+                                  <w:rPr>
+                                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                                    <w:b/>
+                                    <w:bCs/>
+                                    <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                                    <w:sz w:val="24"/>
+                                    <w:szCs w:val="24"/>
+                                  </w:rPr>
+                                  <w:t>-A</w:t>
+                                </w:r>
+                              </w:p>
+                              <w:p w14:paraId="1378A59D" w14:textId="77777777" w:rsidR="001254D0" w:rsidRDefault="001254D0">
+                                <w:pPr>
+                                  <w:spacing w:line="240" w:lineRule="auto"/>
+                                  <w:jc w:val="center"/>
+                                  <w:rPr>
+                                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                                    <w:b/>
+                                    <w:bCs/>
+                                    <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                                    <w:sz w:val="24"/>
+                                    <w:szCs w:val="24"/>
+                                  </w:rPr>
+                                </w:pPr>
+                              </w:p>
+                              <w:p w14:paraId="16762824" w14:textId="77777777" w:rsidR="001254D0" w:rsidRDefault="00000000">
+                                <w:pPr>
+                                  <w:spacing w:line="240" w:lineRule="auto"/>
+                                  <w:jc w:val="center"/>
+                                  <w:rPr>
+                                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                                    <w:b/>
+                                    <w:bCs/>
+                                    <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                                    <w:sz w:val="24"/>
+                                    <w:szCs w:val="24"/>
+                                  </w:rPr>
+                                </w:pPr>
+                                <w:r>
+                                  <w:rPr>
+                                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                                    <w:b/>
+                                    <w:bCs/>
+                                    <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                                    <w:sz w:val="24"/>
+                                    <w:szCs w:val="24"/>
+                                  </w:rPr>
+                                  <w:t>SUBMITTED TO:</w:t>
+                                </w:r>
+                              </w:p>
+                              <w:p w14:paraId="4DEEB815" w14:textId="60EB7BC3" w:rsidR="001254D0" w:rsidRDefault="00FC563E">
+                                <w:pPr>
+                                  <w:spacing w:line="240" w:lineRule="auto"/>
+                                  <w:jc w:val="center"/>
+                                  <w:rPr>
+                                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                                    <w:b/>
+                                    <w:bCs/>
+                                    <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                                    <w:sz w:val="24"/>
+                                    <w:szCs w:val="24"/>
+                                  </w:rPr>
+                                </w:pPr>
+                                <w:r>
+                                  <w:rPr>
+                                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                                    <w:b/>
+                                    <w:bCs/>
+                                    <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                                    <w:sz w:val="24"/>
+                                    <w:szCs w:val="24"/>
+                                  </w:rPr>
+                                  <w:t>Dr. Faridoon Khan</w:t>
+                                </w:r>
+                              </w:p>
+                            </w:txbxContent>
+                          </wps:txbx>
+                          <wps:bodyPr rot="0" spcFirstLastPara="0" vertOverflow="overflow" horzOverflow="overflow" vert="horz" wrap="square" lIns="91440" tIns="45720" rIns="91440" bIns="45720" numCol="1" spcCol="0" rtlCol="0" fromWordArt="0" anchor="t" anchorCtr="0" forceAA="0" compatLnSpc="1">
+                            <a:noAutofit/>
+                          </wps:bodyPr>
+                        </wps:wsp>
+                      </a:graphicData>
+                    </a:graphic>
+                    <wp14:sizeRelV relativeFrom="margin">
+                      <wp14:pctHeight>0</wp14:pctHeight>
+                    </wp14:sizeRelV>
+                  </wp:anchor>
+                </w:drawing>
+              </mc:Choice>
+              <mc:Fallback>
+                <w:pict>
+                  <v:shapetype w14:anchorId="5ACEF7FA" id="_x0000_t202" coordsize="21600,21600" o:spt="202" path="m,l,21600r21600,l21600,xe">
+                    <v:stroke joinstyle="miter"/>
+                    <v:path gradientshapeok="t" o:connecttype="rect"/>
+                  </v:shapetype>
+                  <v:shape id="Text Box 4" o:spid="_x0000_s1026" type="#_x0000_t202" alt="&quot;&quot;" style="position:absolute;left:0;text-align:left;margin-left:87.5pt;margin-top:141.8pt;width:285pt;height:176pt;z-index:251662336;visibility:visible;mso-wrap-style:square;mso-height-percent:0;mso-wrap-distance-left:9pt;mso-wrap-distance-top:0;mso-wrap-distance-right:9pt;mso-wrap-distance-bottom:0;mso-position-horizontal:absolute;mso-position-horizontal-relative:text;mso-position-vertical:absolute;mso-position-vertical-relative:text;mso-height-percent:0;mso-height-relative:margin;v-text-anchor:top" o:gfxdata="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&#10;BgAAAAAEAAQA8wAAALgFAAAAAA==&#10;" filled="f" stroked="f" strokeweight=".5pt">
+                    <v:textbox>
+                      <w:txbxContent>
+                        <w:p w14:paraId="0FB45048" w14:textId="5876B88D" w:rsidR="001254D0" w:rsidRDefault="00E06C28" w:rsidP="00DD2FF8">
+                          <w:pPr>
+                            <w:spacing w:line="240" w:lineRule="auto"/>
+                            <w:jc w:val="center"/>
+                            <w:rPr>
+                              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                              <w:b/>
+                              <w:bCs/>
+                              <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                              <w:sz w:val="24"/>
+                              <w:szCs w:val="24"/>
+                            </w:rPr>
+                          </w:pPr>
+                          <w:r>
+                            <w:rPr>
+                              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                              <w:b/>
+                              <w:bCs/>
+                              <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                              <w:sz w:val="24"/>
+                              <w:szCs w:val="24"/>
+                            </w:rPr>
+                            <w:t>Ch</w:t>
+                          </w:r>
+                          <w:r w:rsidR="00280D8E">
+                            <w:rPr>
+                              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                              <w:b/>
+                              <w:bCs/>
+                              <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                              <w:sz w:val="24"/>
+                              <w:szCs w:val="24"/>
+                            </w:rPr>
+                            <w:t>audhry</w:t>
+                          </w:r>
+                          <w:r>
+                            <w:rPr>
+                              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                              <w:b/>
+                              <w:bCs/>
+                              <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                              <w:sz w:val="24"/>
+                              <w:szCs w:val="24"/>
+                            </w:rPr>
+                            <w:t xml:space="preserve"> Ibrahim Asad Khan</w:t>
+                          </w:r>
+                        </w:p>
+                        <w:p w14:paraId="6E0D4815" w14:textId="62CFB849" w:rsidR="00DD2FF8" w:rsidRDefault="00E06C28" w:rsidP="00DD2FF8">
+                          <w:pPr>
+                            <w:spacing w:line="240" w:lineRule="auto"/>
+                            <w:jc w:val="center"/>
+                            <w:rPr>
+                              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                              <w:b/>
+                              <w:bCs/>
+                              <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                              <w:sz w:val="24"/>
+                              <w:szCs w:val="24"/>
+                            </w:rPr>
+                          </w:pPr>
+                          <w:r>
+                            <w:rPr>
+                              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                              <w:b/>
+                              <w:bCs/>
+                              <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                              <w:sz w:val="24"/>
+                              <w:szCs w:val="24"/>
+                            </w:rPr>
+                            <w:t>242879</w:t>
+                          </w:r>
+                        </w:p>
+                        <w:p w14:paraId="551DE0C3" w14:textId="6A154A60" w:rsidR="00DD2FF8" w:rsidRDefault="00E06C28" w:rsidP="00DD2FF8">
+                          <w:pPr>
+                            <w:spacing w:line="240" w:lineRule="auto"/>
+                            <w:jc w:val="center"/>
+                            <w:rPr>
+                              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                              <w:b/>
+                              <w:bCs/>
+                              <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                              <w:sz w:val="24"/>
+                              <w:szCs w:val="24"/>
+                            </w:rPr>
+                          </w:pPr>
+                          <w:r>
+                            <w:rPr>
+                              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                              <w:b/>
+                              <w:bCs/>
+                              <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                              <w:sz w:val="24"/>
+                              <w:szCs w:val="24"/>
+                            </w:rPr>
+                            <w:t>BSDS-</w:t>
+                          </w:r>
+                          <w:r w:rsidR="00410B62">
+                            <w:rPr>
+                              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                              <w:b/>
+                              <w:bCs/>
+                              <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                              <w:sz w:val="24"/>
+                              <w:szCs w:val="24"/>
+                            </w:rPr>
+                            <w:t>V</w:t>
+                          </w:r>
+                          <w:r>
+                            <w:rPr>
+                              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                              <w:b/>
+                              <w:bCs/>
+                              <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                              <w:sz w:val="24"/>
+                              <w:szCs w:val="24"/>
+                            </w:rPr>
+                            <w:t>-A</w:t>
+                          </w:r>
+                        </w:p>
+                        <w:p w14:paraId="1378A59D" w14:textId="77777777" w:rsidR="001254D0" w:rsidRDefault="001254D0">
+                          <w:pPr>
+                            <w:spacing w:line="240" w:lineRule="auto"/>
+                            <w:jc w:val="center"/>
+                            <w:rPr>
+                              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                              <w:b/>
+                              <w:bCs/>
+                              <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                              <w:sz w:val="24"/>
+                              <w:szCs w:val="24"/>
+                            </w:rPr>
+                          </w:pPr>
+                        </w:p>
+                        <w:p w14:paraId="16762824" w14:textId="77777777" w:rsidR="001254D0" w:rsidRDefault="00000000">
+                          <w:pPr>
+                            <w:spacing w:line="240" w:lineRule="auto"/>
+                            <w:jc w:val="center"/>
+                            <w:rPr>
+                              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                              <w:b/>
+                              <w:bCs/>
+                              <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                              <w:sz w:val="24"/>
+                              <w:szCs w:val="24"/>
+                            </w:rPr>
+                          </w:pPr>
+                          <w:r>
+                            <w:rPr>
+                              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                              <w:b/>
+                              <w:bCs/>
+                              <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                              <w:sz w:val="24"/>
+                              <w:szCs w:val="24"/>
+                            </w:rPr>
+                            <w:t>SUBMITTED TO:</w:t>
+                          </w:r>
+                        </w:p>
+                        <w:p w14:paraId="4DEEB815" w14:textId="60EB7BC3" w:rsidR="001254D0" w:rsidRDefault="00FC563E">
+                          <w:pPr>
+                            <w:spacing w:line="240" w:lineRule="auto"/>
+                            <w:jc w:val="center"/>
+                            <w:rPr>
+                              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                              <w:b/>
+                              <w:bCs/>
+                              <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                              <w:sz w:val="24"/>
+                              <w:szCs w:val="24"/>
+                            </w:rPr>
+                          </w:pPr>
+                          <w:r>
+                            <w:rPr>
+                              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                              <w:b/>
+                              <w:bCs/>
+                              <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                              <w:sz w:val="24"/>
+                              <w:szCs w:val="24"/>
+                            </w:rPr>
+                            <w:t>Dr. Faridoon Khan</w:t>
+                          </w:r>
+                        </w:p>
+                      </w:txbxContent>
+                    </v:textbox>
+                  </v:shape>
+                </w:pict>
+              </mc:Fallback>
+            </mc:AlternateContent>
+          </w:r>
+          <w:r>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+            <mc:AlternateContent>
+              <mc:Choice Requires="wps">
+                <w:drawing>
+                  <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0" relativeHeight="251663360" behindDoc="0" locked="0" layoutInCell="1" allowOverlap="1" wp14:anchorId="311EB337" wp14:editId="3481A225">
+                    <wp:simplePos x="0" y="0"/>
+                    <wp:positionH relativeFrom="column">
+                      <wp:posOffset>109220</wp:posOffset>
+                    </wp:positionH>
+                    <wp:positionV relativeFrom="paragraph">
+                      <wp:posOffset>4339590</wp:posOffset>
+                    </wp:positionV>
+                    <wp:extent cx="5765800" cy="393700"/>
+                    <wp:effectExtent l="0" t="0" r="0" b="0"/>
+                    <wp:wrapNone/>
+                    <wp:docPr id="5" name="Text Box 5">
+                      <a:extLst xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                        <a:ext uri="{C183D7F6-B498-43B3-948B-1728B52AA6E4}">
+                          <adec:decorative xmlns:adec="http://schemas.microsoft.com/office/drawing/2017/decorative" val="1"/>
+                        </a:ext>
+                      </a:extLst>
+                    </wp:docPr>
+                    <wp:cNvGraphicFramePr/>
+                    <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                      <a:graphicData uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
+                        <wps:wsp>
+                          <wps:cNvSpPr txBox="1"/>
+                          <wps:spPr>
+                            <a:xfrm>
+                              <a:off x="1023620" y="9107805"/>
+                              <a:ext cx="5765800" cy="393700"/>
+                            </a:xfrm>
+                            <a:prstGeom prst="rect">
+                              <a:avLst/>
+                            </a:prstGeom>
+                            <a:noFill/>
+                            <a:ln w="6350">
+                              <a:noFill/>
+                            </a:ln>
+                          </wps:spPr>
+                          <wps:style>
+                            <a:lnRef idx="0">
+                              <a:schemeClr val="accent1"/>
+                            </a:lnRef>
+                            <a:fillRef idx="0">
+                              <a:schemeClr val="accent1"/>
+                            </a:fillRef>
+                            <a:effectRef idx="0">
+                              <a:schemeClr val="accent1"/>
+                            </a:effectRef>
+                            <a:fontRef idx="minor">
+                              <a:schemeClr val="dk1"/>
+                            </a:fontRef>
+                          </wps:style>
+                          <wps:txbx>
+                            <w:txbxContent>
+                              <w:p w14:paraId="541BE6E8" w14:textId="77777777" w:rsidR="001254D0" w:rsidRDefault="00000000">
+                                <w:pPr>
+                                  <w:jc w:val="center"/>
+                                  <w:rPr>
+                                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                                    <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                                    <w:sz w:val="28"/>
+                                    <w:szCs w:val="28"/>
+                                  </w:rPr>
+                                </w:pPr>
+                                <w:r>
+                                  <w:rPr>
+                                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                                    <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                                    <w:sz w:val="28"/>
+                                    <w:szCs w:val="28"/>
+                                  </w:rPr>
+                                  <w:t>AIR UNIVERSITY ISLAMABAD</w:t>
+                                </w:r>
+                              </w:p>
+                            </w:txbxContent>
+                          </wps:txbx>
+                          <wps:bodyPr rot="0" spcFirstLastPara="0" vertOverflow="overflow" horzOverflow="overflow" vert="horz" wrap="square" lIns="91440" tIns="45720" rIns="91440" bIns="45720" numCol="1" spcCol="0" rtlCol="0" fromWordArt="0" anchor="t" anchorCtr="0" forceAA="0" compatLnSpc="1">
+                            <a:noAutofit/>
+                          </wps:bodyPr>
+                        </wps:wsp>
+                      </a:graphicData>
+                    </a:graphic>
+                  </wp:anchor>
+                </w:drawing>
+              </mc:Choice>
+              <mc:Fallback>
+                <w:pict>
+                  <v:shape w14:anchorId="311EB337" id="Text Box 5" o:spid="_x0000_s1027" type="#_x0000_t202" alt="&quot;&quot;" style="position:absolute;left:0;text-align:left;margin-left:8.6pt;margin-top:341.7pt;width:454pt;height:31pt;z-index:251663360;visibility:visible;mso-wrap-style:square;mso-wrap-distance-left:9pt;mso-wrap-distance-top:0;mso-wrap-distance-right:9pt;mso-wrap-distance-bottom:0;mso-position-horizontal:absolute;mso-position-horizontal-relative:text;mso-position-vertical:absolute;mso-position-vertical-relative:text;v-text-anchor:top" o:gfxdata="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&#10;" filled="f" stroked="f" strokeweight=".5pt">
+                    <v:textbox>
+                      <w:txbxContent>
+                        <w:p w14:paraId="541BE6E8" w14:textId="77777777" w:rsidR="001254D0" w:rsidRDefault="00000000">
+                          <w:pPr>
+                            <w:jc w:val="center"/>
+                            <w:rPr>
+                              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                              <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                              <w:sz w:val="28"/>
+                              <w:szCs w:val="28"/>
+                            </w:rPr>
+                          </w:pPr>
+                          <w:r>
+                            <w:rPr>
+                              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                              <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+                              <w:sz w:val="28"/>
+                              <w:szCs w:val="28"/>
+                            </w:rPr>
+                            <w:t>AIR UNIVERSITY ISLAMABAD</w:t>
+                          </w:r>
+                        </w:p>
+                      </w:txbxContent>
+                    </v:textbox>
+                  </v:shape>
+                </w:pict>
+              </mc:Fallback>
+            </mc:AlternateContent>
+          </w:r>
+          <w:r>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+            <mc:AlternateContent>
+              <mc:Choice Requires="wps">
+                <w:drawing>
+                  <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0" relativeHeight="251660288" behindDoc="0" locked="0" layoutInCell="1" allowOverlap="1" wp14:anchorId="6B71E7AE" wp14:editId="1E66CBE1">
+                    <wp:simplePos x="0" y="0"/>
+                    <wp:positionH relativeFrom="column">
+                      <wp:posOffset>2134870</wp:posOffset>
+                    </wp:positionH>
+                    <wp:positionV relativeFrom="paragraph">
+                      <wp:posOffset>39370</wp:posOffset>
+                    </wp:positionV>
+                    <wp:extent cx="1769745" cy="1421130"/>
+                    <wp:effectExtent l="0" t="0" r="0" b="0"/>
+                    <wp:wrapNone/>
+                    <wp:docPr id="1" name="Text Box 1">
+                      <a:extLst xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                        <a:ext uri="{C183D7F6-B498-43B3-948B-1728B52AA6E4}">
+                          <adec:decorative xmlns:adec="http://schemas.microsoft.com/office/drawing/2017/decorative" val="1"/>
+                        </a:ext>
+                      </a:extLst>
+                    </wp:docPr>
+                    <wp:cNvGraphicFramePr/>
+                    <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                      <a:graphicData uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
+                        <wps:wsp>
+                          <wps:cNvSpPr txBox="1"/>
+                          <wps:spPr>
+                            <a:xfrm>
+                              <a:off x="2874645" y="4807585"/>
+                              <a:ext cx="1769745" cy="1421130"/>
+                            </a:xfrm>
+                            <a:prstGeom prst="rect">
+                              <a:avLst/>
+                            </a:prstGeom>
+                            <a:noFill/>
+                            <a:ln w="6350">
+                              <a:noFill/>
+                            </a:ln>
+                          </wps:spPr>
+                          <wps:style>
+                            <a:lnRef idx="0">
+                              <a:schemeClr val="accent1"/>
+                            </a:lnRef>
+                            <a:fillRef idx="0">
+                              <a:schemeClr val="accent1"/>
+                            </a:fillRef>
+                            <a:effectRef idx="0">
+                              <a:schemeClr val="accent1"/>
+                            </a:effectRef>
+                            <a:fontRef idx="minor">
+                              <a:schemeClr val="dk1"/>
+                            </a:fontRef>
+                          </wps:style>
+                          <wps:txbx>
+                            <w:txbxContent>
+                              <w:p w14:paraId="0509540A" w14:textId="77777777" w:rsidR="001254D0" w:rsidRDefault="00000000">
+                                <w:r>
+                                  <w:rPr>
+                                    <w:noProof/>
+                                  </w:rPr>
+                                  <w:drawing>
+                                    <wp:inline distT="0" distB="0" distL="114300" distR="114300" wp14:anchorId="3D20F117" wp14:editId="07C29828">
+                                      <wp:extent cx="1495441" cy="1187450"/>
+                                      <wp:effectExtent l="0" t="0" r="9525" b="0"/>
+                                      <wp:docPr id="2" name="Picture 2" descr="Air-university-islamabad-logo"/>
+                                      <wp:cNvGraphicFramePr>
+                                        <a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" noChangeAspect="1"/>
+                                      </wp:cNvGraphicFramePr>
+                                      <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                                        <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                                          <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                                            <pic:nvPicPr>
+                                              <pic:cNvPr id="2" name="Picture 2" descr="Air-university-islamabad-logo"/>
+                                              <pic:cNvPicPr>
+                                                <a:picLocks noChangeAspect="1"/>
+                                              </pic:cNvPicPr>
+                                            </pic:nvPicPr>
+                                            <pic:blipFill>
+                                              <a:blip r:embed="rId11"/>
+                                              <a:stretch>
+                                                <a:fillRect/>
+                                              </a:stretch>
+                                            </pic:blipFill>
+                                            <pic:spPr>
+                                              <a:xfrm>
+                                                <a:off x="0" y="0"/>
+                                                <a:ext cx="1507288" cy="1196857"/>
+                                              </a:xfrm>
+                                              <a:prstGeom prst="rect">
+                                                <a:avLst/>
+                                              </a:prstGeom>
+                                            </pic:spPr>
+                                          </pic:pic>
+                                        </a:graphicData>
+                                      </a:graphic>
+                                    </wp:inline>
+                                  </w:drawing>
+                                </w:r>
+                              </w:p>
+                            </w:txbxContent>
+                          </wps:txbx>
+                          <wps:bodyPr rot="0" spcFirstLastPara="0" vertOverflow="overflow" horzOverflow="overflow" vert="horz" wrap="square" lIns="91440" tIns="45720" rIns="91440" bIns="45720" numCol="1" spcCol="0" rtlCol="0" fromWordArt="0" anchor="t" anchorCtr="0" forceAA="0" compatLnSpc="1">
+                            <a:noAutofit/>
+                          </wps:bodyPr>
+                        </wps:wsp>
+                      </a:graphicData>
+                    </a:graphic>
+                  </wp:anchor>
+                </w:drawing>
+              </mc:Choice>
+              <mc:Fallback>
+                <w:pict>
+                  <v:shape w14:anchorId="6B71E7AE" id="Text Box 1" o:spid="_x0000_s1028" type="#_x0000_t202" alt="&quot;&quot;" style="position:absolute;left:0;text-align:left;margin-left:168.1pt;margin-top:3.1pt;width:139.35pt;height:111.9pt;z-index:251660288;visibility:visible;mso-wrap-style:square;mso-wrap-distance-left:9pt;mso-wrap-distance-top:0;mso-wrap-distance-right:9pt;mso-wrap-distance-bottom:0;mso-position-horizontal:absolute;mso-position-horizontal-relative:text;mso-position-vertical:absolute;mso-position-vertical-relative:text;v-text-anchor:top" o:gfxdata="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&#10;" filled="f" stroked="f" strokeweight=".5pt">
+                    <v:textbox>
+                      <w:txbxContent>
+                        <w:p w14:paraId="0509540A" w14:textId="77777777" w:rsidR="001254D0" w:rsidRDefault="00000000">
+                          <w:r>
+                            <w:rPr>
+                              <w:noProof/>
+                            </w:rPr>
+                            <w:drawing>
+                              <wp:inline distT="0" distB="0" distL="114300" distR="114300" wp14:anchorId="3D20F117" wp14:editId="07C29828">
+                                <wp:extent cx="1495441" cy="1187450"/>
+                                <wp:effectExtent l="0" t="0" r="9525" b="0"/>
+                                <wp:docPr id="2" name="Picture 2" descr="Air-university-islamabad-logo"/>
+                                <wp:cNvGraphicFramePr>
+                                  <a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" noChangeAspect="1"/>
+                                </wp:cNvGraphicFramePr>
+                                <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                                  <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                                    <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                                      <pic:nvPicPr>
+                                        <pic:cNvPr id="2" name="Picture 2" descr="Air-university-islamabad-logo"/>
+                                        <pic:cNvPicPr>
+                                          <a:picLocks noChangeAspect="1"/>
+                                        </pic:cNvPicPr>
+                                      </pic:nvPicPr>
+                                      <pic:blipFill>
+                                        <a:blip r:embed="rId12"/>
+                                        <a:stretch>
+                                          <a:fillRect/>
+                                        </a:stretch>
+                                      </pic:blipFill>
+                                      <pic:spPr>
+                                        <a:xfrm>
+                                          <a:off x="0" y="0"/>
+                                          <a:ext cx="1507288" cy="1196857"/>
+                                        </a:xfrm>
+                                        <a:prstGeom prst="rect">
+                                          <a:avLst/>
+                                        </a:prstGeom>
+                                      </pic:spPr>
+                                    </pic:pic>
+                                  </a:graphicData>
+                                </a:graphic>
+                              </wp:inline>
+                            </w:drawing>
+                          </w:r>
+                        </w:p>
+                      </w:txbxContent>
+                    </v:textbox>
+                  </v:shape>
+                </w:pict>
+              </mc:Fallback>
+            </mc:AlternateContent>
+          </w:r>
+          <w:r>
+            <w:rPr>
+              <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+            </w:rPr>
+            <w:br w:type="page"/>
+          </w:r>
+        </w:p>
+      </w:sdtContent>
+    </w:sdt>
+    <w:p w14:paraId="23C26C95" w14:textId="5C81F352" w:rsidR="00306296" w:rsidRDefault="0045622C" w:rsidP="0045622C">
+      <w:pPr>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+          <w:sz w:val="48"/>
+          <w:szCs w:val="48"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+          <w:sz w:val="48"/>
+          <w:szCs w:val="48"/>
+        </w:rPr>
+        <w:lastRenderedPageBreak/>
+        <w:t>Heading</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6415FCAE" w14:textId="4F130B25" w:rsidR="00306296" w:rsidRPr="00FC563E" w:rsidRDefault="0045622C" w:rsidP="00FC563E">
+      <w:pPr>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+          <w:sz w:val="40"/>
+          <w:szCs w:val="40"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="2E74B5" w:themeColor="accent5" w:themeShade="BF"/>
+          <w:sz w:val="40"/>
+          <w:szCs w:val="40"/>
+        </w:rPr>
+        <w:t>Subheading</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6DBA2DF9" w14:textId="51F20FD2" w:rsidR="00114B2E" w:rsidRPr="00306296" w:rsidRDefault="0045622C" w:rsidP="0045622C">
+      <w:pPr>
+        <w:ind w:firstLine="720"/>
+        <w:rPr>
+          <w:rFonts w:cstheme="minorHAnsi"/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:cstheme="minorHAnsi"/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+        <w:t>Body</w:t>
+      </w:r>
+    </w:p>
+    <w:sectPr w:rsidR="00114B2E" w:rsidRPr="00306296">
+      <w:headerReference w:type="default" r:id="rId13"/>
+      <w:headerReference w:type="first" r:id="rId14"/>
+      <w:pgSz w:w="12240" w:h="15840"/>
+      <w:pgMar w:top="1440" w:right="1440" w:bottom="1440" w:left="1440" w:header="720" w:footer="720" w:gutter="0"/>
+      <w:pgBorders w:offsetFrom="page">
+        <w:top w:val="single" w:sz="18" w:space="24" w:color="4472C4" w:themeColor="accent1"/>
+        <w:left w:val="single" w:sz="18" w:space="24" w:color="4472C4" w:themeColor="accent1"/>
+        <w:bottom w:val="single" w:sz="18" w:space="24" w:color="4472C4" w:themeColor="accent1"/>
+        <w:right w:val="single" w:sz="18" w:space="24" w:color="4472C4" w:themeColor="accent1"/>
+      </w:pgBorders>
+      <w:pgNumType w:start="0"/>
+      <w:cols w:space="720"/>
+      <w:titlePg/>
+      <w:docGrid w:linePitch="360"/>
+    </w:sectPr>
+  </w:body>
+</w:document>

@@ -1,0 +1,19 @@
+Archive 331,185 windows, 6234 positives, 1.882332%, 53.1256 per positive. Verified major events 431. 19871100 slots, 917430 untrusted (4.617%).
+Dates 2010-05-01 12:00:00 to 2018-08-17 05:48:00. Retained 328004, purged 3181. M, X: 5689, 545.
+Window 5000332 shear n=59, min=36.2984, max=39.6312, mean=37.6545, range=3.3328.
+SFS 12/292 inputs, reduction 95.89041%, AP 0.4262679. Chi-square minimum adjusted p 0.372264039408867.
+Cluster positives {0: 71, 1: 93, 2: 0, 3: 0} / sizes {0: 1437, 1: 641, 2: 1881, 3: 2568}. Overall 164/6527 = 2.512640%. Map 3500 points. Median adjusted Rand 0.81202.
+Isolation Forest, above 0.506903: 678/4830 = 14.037267%
+Isolation Forest, within 0.506903: 398/45902 = 0.867065%
+Local Outlier Factor, above 1.227541: 625/15649 = 3.993865%
+Local Outlier Factor, within 1.227541: 451/35083 = 1.285523%
+Apriori validation 645/1650 confidence 39.090909%, lift 18.4309, support 1.271387%, matched regions 31.
+N-gram validation 410/1218 confidence 33.661741%, lift 15.8711, support 0.808168%, matched regions 16.
+Logistic · Unweighted validation AP 0.5369005. Test AP recomputed 0.5268317.
+5000332 raw score 0.44565219, label M8.1, top terms {'R_VALUE__min': 9.446621573630818, 'MEANGBZ__max': -1.7009995578734292, 'R_VALUE__max_step': -1.1936206789585442}.
+threshold 0.0452033, TN FP FN TP [70360, 4015, 120, 870], N 75365, precision 17.809621%, recall 87.878788%, F1 0.296170.
+hss_threshold 0.2393218, TN FP FN TP [74007, 368, 546, 444], N 75365, precision 54.679803%, recall 44.848485%, F1 0.492786.
+average_precision A B C = [0.5112287531505944, 0.5023188867465986, 0.5252744874166867]. C minus A +0.014046.
+precision_at_hss A B C = [0.5393013100436681, 0.4065040650406504, 0.3539769277474195]. C minus A -0.185324.
+AP interval -0.023098 to 0.052122, 250 draws, 758 HARP groups.
+Counts of saved sequences by algorithm {'N-gram': 29, 'PrefixSpan': 30}

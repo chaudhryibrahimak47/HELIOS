@@ -1,0 +1,3 @@
+algorithm,itemsets,rules,major_rules,best_major_lift,mining_seconds,itemsets_agree
+Apriori,517,256,11,20.597924290783105,0.7214749779996055,True
+FP-Growth,517,256,11,20.597924290783105,0.8520355680011562,True

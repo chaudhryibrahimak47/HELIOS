@@ -1,0 +1,22 @@
+Verified source archive partition1_instances.tar.gz
+Verified source archive partition2_instances.tar.gz
+Verified source archive partition3_instances.tar.gz
+Verified source archive partition4_instances.tar.gz
+Verified source archive partition5_instances.tar.gz
+Verified source archive SWAN.tar.gz
+Verified source archive addenda.tar.gz
+Verified predictions, metrics and fit boundaries for Majority class
+Verified predictions, metrics and fit boundaries for Logistic regression
+Verified predictions, metrics and fit boundaries for Logistic · Unweighted
+Verified predictions, metrics and fit boundaries for Logistic · Undersampled
+Verified predictions, metrics and fit boundaries for LDA
+Verified predictions, metrics and fit boundaries for KNN
+Verified predictions, metrics and fit boundaries for Decision tree
+Verified predictions, metrics and fit boundaries for Random forest
+Verified predictions, metrics and fit boundaries for SVM
+Verified predictions, metrics and fit boundaries for XGBoost · Unweighted
+Verified predictions, metrics and fit boundaries for XGBoost · Weighted
+Verified predictions, metrics and fit boundaries for Model A · Conventional
+Verified predictions, metrics and fit boundaries for Model B · Patterns
+Verified predictions, metrics and fit boundaries for Model C · Integrated
+Verification passed with all saved model bytes preserved

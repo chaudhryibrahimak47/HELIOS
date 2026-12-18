@@ -1,0 +1,6 @@
+[style_lint] direct run-formatting runs: 3
+[style_lint] direct paragraph-formatting paragraphs: 2
+[style_lint] top fonts by char count: Times New Roman(17)
+[style_lint] heading-like paragraphs not using Heading styles (first 10):
+  - #1: style='Normal' text='Heading'
+  - #2: style='Normal' text='Subheading'

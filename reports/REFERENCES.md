@@ -1,0 +1,16 @@
+# References
+
+- Angryk et al. (2020). *Multivariate time series dataset for space weather data analytics*. Scientific Data 7, 227. [Dataset descriptor](https://doi.org/10.1038/s41597-020-0548-x)
+- Angryk et al. (2020). *SWAN-SF*, version 1. Harvard Dataverse. [Benchmark data and archive manifest](https://doi.org/10.7910/DVN/EBCFKM)
+- Georgia State University Data Mining Lab (2020). *Space Weather Analytics for Solar Flares tutorial*. [Archive manifest and forecast settings](https://dmlab.cs.gsu.edu/bigdata/bigdata-tutorial-2020/BigData20_Tutorial_6_slides.pdf#page=78)
+- Bobra et al. (2014). *The Helioseismic and Magnetic Imager (HMI) Vector Magnetic Field Pipeline: SHARPs*. Solar Physics 289, 3549–3578. [SHARP definitions](https://doi.org/10.1007/s11207-014-0529-3)
+- Ahmadzadeh et al. (2021). *How to Train Your Flare Prediction Model: Revisiting Robust Sampling of Rare Events*. [Temporal coherence and imbalance](https://arxiv.org/abs/2103.07542)
+- Agrawal and Srikant (1994). *Fast Algorithms for Mining Association Rules*. [Apriori](https://www.vldb.org/conf/1994/P487.PDF)
+- Han, Pei and Yin (2000). *Mining Frequent Patterns without Candidate Generation*. [FP-Growth](https://doi.org/10.1145/342009.335372)
+- Pei et al. (2004). *Mining Sequential Patterns by Pattern-Growth: The PrefixSpan Approach*. [PrefixSpan](https://doi.org/10.1109/TKDE.2004.77)
+- Ester et al. (1996). *A Density-Based Algorithm for Discovering Clusters in Large Spatial Databases with Noise*. [DBSCAN](https://cdn.aaai.org/KDD/1996/KDD96-037.pdf)
+- Campello, Moulavi and Sander (2013). *Density-Based Clustering Based on Hierarchical Density Estimates*. [HDBSCAN](https://doi.org/10.1007/978-3-642-37456-2_14)
+- Breunig et al. (2000). *LOF: Identifying Density-Based Local Outliers*. [Local Outlier Factor](https://doi.org/10.1145/342893.342388)
+- Liu, Ting and Zhou (2008). *Isolation Forest*. [Isolation Forest](https://doi.org/10.1109/ICDM.2008.17)
+- Chen and Guestrin (2016). *XGBoost: A Scalable Tree Boosting System*. [XGBoost](https://doi.org/10.1145/2939672.2939785)
+- Lundberg et al. (2020). *From local explanations to global understanding with explainable AI for trees*. [TreeSHAP](https://doi.org/10.1038/s42256-019-0138-9)

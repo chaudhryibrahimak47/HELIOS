@@ -1,0 +1,15 @@
+feature,signature
+rule_01,ABSNJZH__range=Extreme + R_VALUE__min=Extreme
+rule_02,ABSNJZH__range=Extreme + R_VALUE__max=Extreme
+rule_03,ABSNJZH__range=Extreme + MEANJZD__volatility=Low
+rule_04,R_VALUE__max=Extreme + R_VALUE__min=Extreme
+rule_05,MEANJZD__volatility=Low + R_VALUE__max=Extreme
+rule_06,MEANJZD__volatility=Low + R_VALUE__min=Extreme
+rule_07,ABSNJZH__range=Extreme
+rule_08,R_VALUE__max=Extreme
+sequence_01,Helicity:High/Shear:Low → Helicity:High/Shear:High
+sequence_02,Helicity:Low/Shear:High → Helicity:High/Shear:High
+sequence_03,Helicity:Extreme/Shear:Extreme → Helicity:Extreme/Shear:Extreme
+sequence_04,Helicity:Extreme/Shear:Extreme → Helicity:Extreme/Shear:Extreme → Helicity:Extreme/Shear:Extreme
+sequence_05,Helicity:Extreme/Shear:High → Helicity:Extreme/Shear:High
+sequence_06,Helicity:Extreme/Shear:High → Helicity:Extreme/Shear:High → Helicity:Extreme/Shear:High

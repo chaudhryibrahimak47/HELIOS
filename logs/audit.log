@@ -1,0 +1,144 @@
+Partition 1: 4,000 windows
+Partition 1: 8,000 windows
+Partition 1: 12,000 windows
+Partition 1: 16,000 windows
+Partition 1: 20,000 windows
+Partition 1: 24,000 windows
+Partition 1: 28,000 windows
+Partition 1: 32,000 windows
+Partition 1: 36,000 windows
+Partition 1: 40,000 windows
+Partition 1: 44,000 windows
+Partition 1: 48,000 windows
+Partition 1: 52,000 windows
+Partition 1: 56,000 windows
+Partition 1: 60,000 windows
+Partition 1: 64,000 windows
+Partition 1: 68,000 windows
+Partition 1: 72,000 windows
+Partition 1: 73,492 windows verified and saved
+Partition 2: 4,000 windows
+Partition 2: 8,000 windows
+Partition 2: 12,000 windows
+Partition 2: 16,000 windows
+Partition 2: 20,000 windows
+Partition 2: 24,000 windows
+Partition 2: 28,000 windows
+Partition 2: 32,000 windows
+Partition 2: 36,000 windows
+Partition 2: 40,000 windows
+Partition 2: 44,000 windows
+Partition 2: 48,000 windows
+Partition 2: 52,000 windows
+Partition 2: 56,000 windows
+Partition 2: 60,000 windows
+Partition 2: 64,000 windows
+Partition 2: 68,000 windows
+Partition 2: 72,000 windows
+Partition 2: 76,000 windows
+Partition 2: 80,000 windows
+Partition 2: 84,000 windows
+Partition 2: 88,000 windows
+Partition 2: 88,557 windows verified and saved
+Partition 3: 4,000 windows
+Partition 3: 8,000 windows
+Partition 3: 12,000 windows
+Partition 3: 16,000 windows
+Partition 3: 20,000 windows
+Partition 3: 24,000 windows
+Partition 3: 28,000 windows
+Partition 3: 32,000 windows
+Partition 3: 36,000 windows
+Partition 3: 40,000 windows
+Partition 3: 42,510 windows verified and saved
+Partition 4: 4,000 windows
+Partition 4: 8,000 windows
+Partition 4: 12,000 windows
+Partition 4: 16,000 windows
+Partition 4: 20,000 windows
+Partition 4: 24,000 windows
+Partition 4: 28,000 windows
+Partition 4: 32,000 windows
+Partition 4: 36,000 windows
+Partition 4: 40,000 windows
+Partition 4: 44,000 windows
+Partition 4: 48,000 windows
+Traceback (most recent call last):
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\scripts\audit_dataset.py", line 15, in <module>
+    audit_dataset(parser.parse_args().force)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\src\ingestion.py", line 345, in audit_dataset
+    partitions = [ingest_partition(partition, force) for partition in range(1, 6)]
+                  ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\src\ingestion.py", line 266, in ingest_partition
+    integrity = verify_hash(stem, reader)
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\src\ingestion.py", line 209, in verify_hash
+    raise ValueError(f"Dataverse MD5 mismatch for {stem}: {actual}")
+ValueError: Dataverse MD5 mismatch for partition4_instances: f0cee52b3e5346eaaa5a2fc6bc05bd64
+Partition 1: verified checkpoint
+Partition 2: verified checkpoint
+Partition 3: verified checkpoint
+Partition 4: 4,000 windows
+Partition 4: 8,000 windows
+Partition 4: 12,000 windows
+Partition 4: 16,000 windows
+Partition 4: 20,000 windows
+Partition 4: 24,000 windows
+Partition 4: 28,000 windows
+Partition 4: 32,000 windows
+Partition 4: 36,000 windows
+Partition 4: 40,000 windows
+Partition 4: 44,000 windows
+Partition 4: 48,000 windows
+Partition 4: 51,261 windows verified and saved
+Partition 5: 4,000 windows
+Partition 5: 8,000 windows
+Partition 5: 12,000 windows
+Partition 5: 16,000 windows
+Partition 5: 20,000 windows
+Partition 5: 24,000 windows
+Partition 5: 28,000 windows
+Partition 5: 32,000 windows
+Partition 5: 36,000 windows
+Partition 5: 40,000 windows
+Partition 5: 44,000 windows
+Partition 5: 48,000 windows
+Partition 5: 52,000 windows
+Partition 5: 56,000 windows
+Partition 5: 60,000 windows
+Partition 5: 64,000 windows
+Partition 5: 68,000 windows
+Partition 5: 72,000 windows
+Partition 5: 75,365 windows verified and saved
+SWAN: 4,098 files verified
+Traceback (most recent call last):
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\scripts\audit_dataset.py", line 15, in <module>
+    audit_dataset(parser.parse_args().force)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\src\ingestion.py", line 346, in audit_dataset
+    supplements = [inspect_supplement(stem, force) for stem in ("SWAN", "addenda")]
+                   ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Files\BSDS-A-F24\5th Senester\Data Mining\Final Project\src\ingestion.py", line 318, in inspect_supplement
+    catalog = pd.read_csv(io.BytesIO(content.read()),
+                          names=line.split(","), usecols=[
+    ...<2 lines>...
+                              "secondary_verified",
+                          ], parse_dates=["start_time", "peak_time", "end_time"])
+  File "C:\Users\rashe\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\Users\rashe\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\Users\rashe\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\rashe\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\parsers\readers.py", line 1898, in _make_engine
+    return mapping[engine](f, **self.options)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rashe\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\parsers\c_parser_wrapper.py", line 140, in __init__
+    self._validate_usecols_names(usecols, self.orig_names)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rashe\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\parsers\base_parser.py", line 988, in _validate_usecols_names
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Usecols do not match columns, columns expected but not found: ['flare_id', 'HARPNUM', 'primary_verified', 'secondary_verified']

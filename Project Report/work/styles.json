@@ -1,0 +1,55 @@
+{
+  "input": "C:\\Files\\BSDS-A-F24\\5th Senester\\Data Mining\\Helios\\Project Report\\work\\template-copy.docx",
+  "fonts_by_char_count": {
+    "Times New Roman": 17
+  },
+  "direct_run_formatting_runs": 3,
+  "direct_paragraph_formatting_paragraphs": 2,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 1,
+      "text": "Heading",
+      "style": "Normal"
+    },
+    {
+      "para_index": 2,
+      "text": "Subheading",
+      "style": "Normal"
+    }
+  ],
+  "examples": {
+    "direct_run_formatting": [
+      {
+        "para_index": 1,
+        "run_text": "Heading",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "run_text": "Subheading",
+        "style": "Normal"
+      },
+      {
+        "para_index": 3,
+        "run_text": "Body",
+        "style": "Normal"
+      }
+    ],
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 3,
+        "text": "Body",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "text": "Data Mining\t                                 17-OCT-2026\t                                                               ",
+        "style": "Header"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

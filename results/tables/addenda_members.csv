@@ -1,0 +1,10 @@
+member,bytes,header,rows
+XRS_data/fixed_all_xrs_Jun19.csv,169316710,"Timestamp,B_AVG",
+NOAA_AR/MU_noaa_ars_plages.csv,825716,",year,month,day,noaa_ar_no,central_meridian_dist,latitude,carrington_longitude,corr_whole_spot_area,mcintosh,LL,number_of_spots,greenwich,original_central_meridian_dist,original_latitude",
+non_matched_flares/non_matched_flares_using_noaa.csv,274363,"flare_id,end_time,event_date,goes_class,goes_location,noaa_active_region,peak_time,start_time,y,x,centroids,x_hpc,y_hpc,ssw_flare_id,min_ssw_dist,ssw_x_hpc,ssw_y_hpc,ssw_ar,hinode_flare_id,min_hinode_dist,hinode_x_hpc,hinode_y_hpc,hinode_ar,ssw_hinode_dist,ssw_verified,hinode_verified,primary_verified,secondary_verified,fl_location,fl_lon,fl_lat,fl_loc_src,candidate_ars,HARPNUM",
+base_flare_data/goes_flares_052010_122018_ar_hpc.csv,2736368,"end_time,event_date,goes_class,goes_location,noaa_active_region,peak_time,start_time,fl_location,y,x,centroids,fl_lat,fl_lon,x_hpc,y_hpc",
+base_flare_data/ssw_hpc.csv,2492736,"id,start_time,peak_time,end_time,goes_class,ssw_location,noaa_active_region,fl_location,fl_lat,fl_lon,x_hpc,y_hpc",
+base_flare_data/Hinode_all_fromXRT.csv,1844279,Event number	start_time	peak_time	end_time	goes_class	noaa_active_region	ar_location	fl_lat	fl_lon	x_hpc	y_hpc,
+integrated_flare_data/goes_flares_integrated.csv,5221350,"flare_id,end_time,event_date,goes_class,goes_location,noaa_active_region,peak_time,start_time,y,x,centroids,x_hpc,y_hpc,ssw_flare_id,min_ssw_dist,ssw_x_hpc,ssw_y_hpc,ssw_ar,hinode_flare_id,min_hinode_dist,hinode_x_hpc,hinode_y_hpc,hinode_ar,ssw_hinode_dist,ssw_verified,hinode_verified,primary_verified,secondary_verified,fl_location,fl_lon,fl_lat,fl_loc_src,candidate_ars",14401.0
+distance_filter_justification/18_X_class_flares.xlsx,21387,,
+distance_filter_justification/66_M_class_flares.xlsx,203141,,

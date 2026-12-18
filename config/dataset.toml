@@ -1,0 +1,16 @@
+observation_hours = 12
+prediction_hours = 24
+cadence_minutes = 12
+batch_windows = 192
+min_trusted_points = 15
+training = [1, 2, 3]
+validation = 4
+testing = 5
+magnetic = [
+    "USFLUX", "TOTUSJH", "TOTPOT", "TOTUSJZ", "MEANSHR", "MEANGAM", "MEANGBT", "R_VALUE",
+    "TOTBSQ", "ABSNJZH", "SAVNCPP", "TOTFZ", "MEANPOT", "EPSZ", "SHRGT45", "MEANGBZ",
+    "MEANGBH", "MEANJZH", "TOTFY", "MEANJZD", "MEANALP", "TOTFX", "EPSY", "EPSX",
+]
+display_magnetic = ["USFLUX", "TOTUSJH", "TOTPOT", "TOTUSJZ", "MEANSHR", "MEANGAM", "MEANGBT", "R_VALUE"]
+geo = ["HC_ANGLE"]
+sequence = ["USFLUX", "MEANSHR", "TOTUSJH", "R_VALUE"]

@@ -1,0 +1,23 @@
+seed = 42
+max_threads = 4
+rule_min_support = 0.002
+rule_min_confidence = 0.05
+rule_max_itemset = 3
+pattern_features = 8
+sequential_min_support = 0.005
+
+[full]
+selection_sample = 16000
+expensive_sample = 16000
+cluster_sample = 6500
+visualization_sample = 3500
+explanation_sample = 500
+trees = 240
+
+[fast]
+selection_sample = 4500
+expensive_sample = 4500
+cluster_sample = 2000
+visualization_sample = 1300
+explanation_sample = 180
+trees = 80

@@ -1,0 +1,12 @@
+numpy==2.3.4
+pandas==2.3.3
+pyarrow==22.0.0
+scipy==1.16.3
+scikit-learn==1.8.0
+xgboost==3.2.0
+joblib==1.5.3
+streamlit==1.67.0
+plotly==6.5.0
+matplotlib==3.10.8
+threadpoolctl==3.6.0
+pillow==12.0.0

@@ -1,0 +1,42 @@
+[audit] running
+Partition 1: verified checkpoint
+Partition 2: verified checkpoint
+Partition 3: verified checkpoint
+Partition 4: verified checkpoint
+Partition 5: verified checkpoint
+[audit] complete in 0.0s
+[split] running
+Retained evaluation windows: {1: 72627, 2: 87789, 3: 41491, 4: 50732, 5: 75365}
+[split] complete in 0.5s
+[selection] running
+Selected 12 features by Extra Trees, inner AP 0.4771
+[selection] complete in 23.2s
+[patterns] running
+Patterns: 436 unique rules, 75 sequences across methods
+[patterns] complete in 15.9s
+[regimes] running
+Regimes: 2 K-Means clusters, four algorithms evaluated
+[regimes] complete in 6.2s
+[train] running
+Majority class: validation AP 0.0212 (0.1s fit)
+Logistic regression: validation AP 0.4789 (0.3s fit)
+Logistic · Unweighted: validation AP 0.5082 (0.3s fit)
+Logistic · Undersampled: validation AP 0.4863 (0.0s fit)
+LDA: validation AP 0.5562 (0.2s fit)
+KNN: validation AP 0.4041 (0.0s fit)
+Decision tree: validation AP 0.3637 (0.6s fit)
+Random forest: validation AP 0.2437 (7.0s fit)
+SVM: validation AP 0.1690 (1.1s fit)
+XGBoost · Unweighted: validation AP 0.4309 (0.8s fit)
+XGBoost · Weighted: validation AP 0.4945 (0.7s fit)
+Model A · Conventional: validation AP 0.4945 (0.7s fit)
+Model B · Patterns: validation AP 0.4858 (1.0s fit)
+Model C · Integrated: validation AP 0.5087 (1.0s fit)
+Model comparison complete. Best validation average precision: LDA
+[train] complete in 36.7s
+[explain] running
+Exact TreeSHAP saved for 519 held-out windows, 12,677 catalog peaks verified
+[explain] complete in 0.2s
+[report] running
+Research reports, figures and HARP-block ablation intervals written
+[report] complete in 9.7s

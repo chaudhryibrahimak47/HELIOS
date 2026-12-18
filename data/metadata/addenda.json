@@ -1,0 +1,11 @@
+{
+  "archive": "addenda.tar.gz",
+  "compressed_bytes": 34042374,
+  "source_mtime_ns": 1796098150000000000,
+  "members": 9,
+  "uncompressed_bytes": 182936050,
+  "raw_rows": 14401,
+  "md5": "82c4ab7d6593cb34dfb4d9c216767eae",
+  "sha256": "06c6bd67f70174e63be385429c0c96e74158d3f6b2633db20d0fde0958605a93",
+  "integrity": "Dataverse MD5 and gzip CRC verified"
+}
